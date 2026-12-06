@@ -1,0 +1,370 @@
+{
+  "repository": "Denis-Liang/caffeine-journey",
+  "tag": "humanistic-studio-v3.3",
+  "sourceCommit": "0bba0debc3d4352c900c4167f5fe688e9da93df7",
+  "scriptLoadOrder": [
+    "language.js",
+    "meshopt-simplifier.js",
+    "studio-radiance.js",
+    "studio-cube-maps.js",
+    "studio-room-probes.js",
+    "studio-cube-probe.js",
+    "studio-probes.js",
+    "studio-metal-values.js",
+    "studio-surface.js",
+    "studio-microsurface.js",
+    "studio-grip-light.js",
+    "studio-lod.js",
+    "studio-layer-cache.js",
+    "studio-optics.js",
+    "engine3d.js",
+    "model-exhibits.js",
+    "studio-roasting-pan.js",
+    "studio-kyoto-set.js",
+    "v2-tea-meshes.js",
+    "v2-london-models.js",
+    "v2-city-assets.js",
+    "studio-occlusion.js",
+    "atelier-objects.js",
+    "studio-jiangnan-yard.js",
+    "landscapes3d.js",
+    "interiors3d.js",
+    "model-hands.js",
+    "figure-meshes.js",
+    "studio-reader-dress.js",
+    "studio-cast-bake.js",
+    "studio-cast-shading.js",
+    "studio-yarn-maps.js",
+    "studio-textiles.js",
+    "studio-travel-pack.js",
+    "studio-cafe-people.js",
+    "studio-hair-light.js",
+    "cast3d.js",
+    "studio-walker.js",
+    "bench3d.js",
+    "specimen.js",
+    "narrative-sets.js",
+    "narrative-table.js",
+    "narrative-materials.js",
+    "atelier-surfaces.js",
+    "studio-world.js",
+    "narrative-blocking.js",
+    "narrative-camera.js",
+    "human-salon.js",
+    "v2-city.js",
+    "v2-london.js",
+    "v2-london-room.js",
+    "human-coffee.js",
+    "v2-journey.js",
+    "v2-molecule.js",
+    "human-ending.js",
+    "garden-trail.js",
+    "pan-work.js",
+    "narrative-stage.js",
+    "v2-tea.js",
+    "narrative-tea.js",
+    "human-records.js",
+    "dossier-reader.js",
+    "atelier-portrait.js",
+    "narrative.js",
+    "expedition-controls.js"
+  ],
+  "sceneNamespaces": [
+    {
+      "file": "narrative-tea.js",
+      "namespace": "TeaScenes"
+    },
+    {
+      "file": "human-salon.js",
+      "namespace": "HumanSalon.scenes"
+    },
+    {
+      "file": "v2-london.js",
+      "namespace": "V2London.scenes"
+    },
+    {
+      "file": "human-coffee.js",
+      "namespace": "HumanCoffee.scenes"
+    },
+    {
+      "file": "v2-molecule.js",
+      "namespace": "V2Molecule.scenes"
+    },
+    {
+      "file": "human-ending.js",
+      "namespace": "HumanEnding.scenes"
+    }
+  ],
+  "keyFiles": [
+    {
+      "file": "game/index.html",
+      "sha256": "55fe186a9cd6bbb83a9b257df90fd7a44a3b756d0055f7d57e3ccf7582609e4e"
+    },
+    {
+      "file": "game/narrative.js",
+      "sha256": "15bd77d9404845c860e04dce128df3b917449cf9c306b62bb344b1cb312800c9"
+    },
+    {
+      "file": "game/v2-journey.js",
+      "sha256": "02c34f36ad4efe5ae209129e96ee784eb20a0de414760bf5950828dccebeb9e0"
+    },
+    {
+      "file": "game/human-records.js",
+      "sha256": "22e7b4de001f2df804a6724a7d01f3aa3d9b4d1672e045888c7694b876d40d14"
+    },
+    {
+      "file": "game/dossier-reader.js",
+      "sha256": "19e542bcea94ef49b210a10b5da0aba3edeac1ae5798bea84e43488956f9f3f6"
+    },
+    {
+      "file": "game/narrative-tea.js",
+      "sha256": "8e566875a370d4933688317e935db854e7163a4ac2e3148d0374373efce23b4b"
+    },
+    {
+      "file": "game/human-salon.js",
+      "sha256": "b0db32ba9d01c0571f392802a13ed4b66c336e54b34e1414c68aacbec4db435f"
+    },
+    {
+      "file": "game/v2-london.js",
+      "sha256": "4ad2c69742272cfdd8508d38acad58c8b18b8ccbaa7fec9d575d5c8aa06eb5ce"
+    },
+    {
+      "file": "game/human-coffee.js",
+      "sha256": "722df761e32033597bd6a5bddbade96886f85d853986a8b4fbe70be5d175b627"
+    },
+    {
+      "file": "game/v2-molecule.js",
+      "sha256": "cc17988d9f65cae2c33cfc7aae34a5dac66e2a09a089e599207d33dedc8ae24d"
+    },
+    {
+      "file": "game/human-ending.js",
+      "sha256": "65f191660c8816274e857900ed6a58a1bf98080e073320e1de39f642bd6dce12"
+    },
+    {
+      "file": "game/garden-trail.js",
+      "sha256": "c90319617fd64b855d207e1822309f1f166a78bcce22175aaf22bac90096bcae"
+    },
+    {
+      "file": "game/pan-work.js",
+      "sha256": "60040089ce88f8bf478c8cdf62aca9783f4ea706fd7d82524834c085a721aea3"
+    },
+    {
+      "file": "game/v2-tea.js",
+      "sha256": "0affd3e56c8486c874a5d9abe47a1630171a06c81618114ef5d665e1bab0a31a"
+    },
+    {
+      "file": "game/v2-city.js",
+      "sha256": "964ebac26892bc590b731b599e46377d7a167ba5539fdc6c7ade88b5a2c50bc4"
+    },
+    {
+      "file": "game/expedition-controls.js",
+      "sha256": "ea38a66ce3b811360fdfb8f27323036667fb42bca1d75bbee169c8c6ddabd97a"
+    }
+  ],
+  "archiveElements": [
+    "vienna-reading.webp",
+    "scenic-garden.webp",
+    "scenic-kyoto.webp",
+    "caffeine.svg",
+    "cabinet.webp"
+  ],
+  "behaviors": [
+    {
+      "id": "slot",
+      "file": "game/narrative.js",
+      "entry": "initialBeat",
+      "note": "personal/classroom → molecule; kyoto → kyotoArrival"
+    },
+    {
+      "id": "handoff",
+      "file": "game/narrative.js",
+      "entry": "take",
+      "note": "Require possession of widget.key before placing, then commit after animation."
+    },
+    {
+      "id": "gardenWalk",
+      "file": "game/garden-trail.js",
+      "entry": "route",
+      "note": "basketWalk, jarWalk and salonCarryWalk have stations and docking radii."
+    },
+    {
+      "id": "panWork",
+      "file": "game/pan-work.js",
+      "entry": "operation",
+      "note": "roastTurn → turnPan and roastScorch → removePinch require two committed pan turns."
+    },
+    {
+      "id": "compareTea",
+      "file": "game/v2-tea.js",
+      "entry": "widget",
+      "note": "Two observations; compare only when both short and long samples are marked."
+    },
+    {
+      "id": "kyotoCheckpoint",
+      "file": "game/narrative.js",
+      "entry": "replayPreparedTea",
+      "note": "Save marks, walk, seen, completedRecords and evidence at a reached kyotoReady; replay with elapsed clock."
+    },
+    {
+      "id": "kyotoOverride",
+      "file": "game/narrative.js",
+      "entry": "take",
+      "note": "keepBowl in Kyoto-only slot reaches kyotoRevisitEnd."
+    },
+    {
+      "id": "archive",
+      "file": "game/dossier-reader.js",
+      "entry": "ending",
+      "note": "On a story transition consult the exact edge; mark completed and open reader; return to original beat."
+    },
+    {
+      "id": "archiveCabinet",
+      "file": "game/human-ending.js",
+      "entry": "cabinetWidget",
+      "note": "finishVisit completes cabinet; original opens it only if a case object is selected."
+    },
+    {
+      "id": "cabinetCases",
+      "file": "game/human-ending.js",
+      "entry": "acquired",
+      "note": "Require actual sketch and/or bowl, submitted copy/slip, or the appropriate urban vessel."
+    },
+    {
+      "id": "cabinetChoice",
+      "file": "game/human-ending.js",
+      "entry": "cabinetWidget",
+      "note": "45-degree rotate; choose first, reorder, per-object captions/drafts and history; compare when all cases acquired."
+    },
+    {
+      "id": "draft",
+      "file": "game/v2-london.js",
+      "entry": "custom",
+      "note": "Trim text; empty custom reply returns to revision, no publication outcome."
+    },
+    {
+      "id": "read-aloud",
+      "file": "game/v2-journey.js",
+      "entry": "stops",
+      "note": "Classroom questions are bound to the chapter stops."
+    },
+    {
+      "id": "city-menu",
+      "file": "game/v2-city.js",
+      "entry": "menuWidget",
+      "note": "1986 source menu annotations for Solo/Doppio and the Seattle breakfast with newspaper."
+    },
+    {
+      "id": "receptor-legend",
+      "file": "game/v2-molecule.js",
+      "entry": "legend",
+      "note": "Keep the receptor occupancy schematic and source limits. Both observations required."
+    }
+  ],
+  "reachability": {
+    "method": "Graph edges with at least one guard witness plus native Kyoto keepBowl override",
+    "reachable": [
+      "addLeaves",
+      "afterSip",
+      "basketWalk",
+      "cabinetArrival",
+      "carbonylStudy",
+      "chemArrival",
+      "chemIdentical",
+      "chemOffset",
+      "cupCompared",
+      "cupLens",
+      "decantTea",
+      "dryLeaves",
+      "firstBreath1",
+      "firstBreath2",
+      "firstBreath3",
+      "gardenArrival",
+      "gatherExtra",
+      "harvest",
+      "jarLeaves",
+      "jarWalk",
+      "kyotoArrival",
+      "kyotoBook",
+      "kyotoFirst",
+      "kyotoGuests",
+      "kyotoPack",
+      "kyotoPoured",
+      "kyotoPrepare",
+      "kyotoReady",
+      "kyotoRevisitEnd",
+      "kyotoSecond",
+      "kyotoSteep",
+      "kyotoVerse",
+      "leafCompare",
+      "leafGesture",
+      "leafInspect",
+      "leafReveal",
+      "londonBlankReply",
+      "londonBrewed",
+      "londonCoffeeArrival",
+      "londonCoffeePrep",
+      "londonDiscussion",
+      "londonDraft",
+      "londonGround",
+      "londonGroundsInPot",
+      "londonInfusing",
+      "londonPoured",
+      "londonPublicSheet",
+      "londonReadAlone",
+      "londonReadShared",
+      "londonSubmitted",
+      "merchantWater",
+      "milanArrival",
+      "milanBar",
+      "milanCheck",
+      "milanCup",
+      "milanDiluted",
+      "milanDose",
+      "milanDosed",
+      "milanLocked",
+      "milanMenu",
+      "milanMenuRead",
+      "milanRunning",
+      "milanSamples",
+      "milanStopped",
+      "molecule",
+      "nitrogenStudy",
+      "offerCup",
+      "openLeaves",
+      "potFirst",
+      "returnTea",
+      "roastLift",
+      "roastScorch",
+      "roastTurn",
+      "salonArrival",
+      "salonCarryWalk",
+      "salonCompose",
+      "salonCup",
+      "salonDesk",
+      "salonHeld",
+      "salonMade",
+      "salonPaper",
+      "salonSheetHeld",
+      "seatFirst",
+      "seattleArrival",
+      "seattleGo",
+      "seattleMismatch",
+      "seattleOrder",
+      "seattlePickup",
+      "seattleReady",
+      "seattleRepeat",
+      "seattleStay",
+      "seattleWork",
+      "secondBreath1",
+      "secondBreath2",
+      "secondBreath3",
+      "shootInHand",
+      "signalAdenosine",
+      "signalArrival",
+      "signalCaffeine",
+      "teaDoor",
+      "workshop"
+    ],
+    "unreached": []
+  }
+}

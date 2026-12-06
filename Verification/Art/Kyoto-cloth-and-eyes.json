@@ -1,0 +1,55 @@
+{
+  "engine": "5.2.5 LTS",
+  "sleeves": {
+    "L": [
+      0.8032,
+      0.9736,
+      0.9549
+    ],
+    "R": [
+      0.8032,
+      0.9736,
+      0.9549
+    ]
+  },
+  "lapels": {
+    "Underlap": 0.8949,
+    "RobeFacing": 0.8766,
+    "FacingPiping": 0.8955
+  },
+  "eyes": {
+    "0": {
+      "openFrontmostAtEyeCenterlineMm": {
+        "-5.0": "LowerLid",
+        "-3.0": "LowerLid",
+        "0": "Pupil",
+        "3.0": "UpperLid",
+        "5.0": "UpperLid"
+      },
+      "closedFrontmostAtEyeCenterlineMm": {
+        "-5.0": "LowerLid",
+        "-3.0": "LowerLid",
+        "0": "UpperLid",
+        "3.0": "UpperLid",
+        "5.0": "UpperLid"
+      }
+    },
+    "1": {
+      "openFrontmostAtEyeCenterlineMm": {
+        "-5.0": "LowerLid",
+        "-3.0": "LowerLid",
+        "0": "Pupil",
+        "3.0": "UpperLid",
+        "5.0": "UpperLid"
+      },
+      "closedFrontmostAtEyeCenterlineMm": {
+        "-5.0": "LowerLid",
+        "-3.0": "LowerLid",
+        "0": "UpperLid",
+        "3.0": "UpperLid",
+        "5.0": "UpperLid"
+      }
+    }
+  },
+  "passed": true
+}

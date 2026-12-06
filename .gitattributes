@@ -1,0 +1,4 @@
+/Production/**/*.blend binary
+/UnityRemake/Assets/**/*.fbx binary
+/UnityRemake/Assets/**/*.wav binary
+*.mp4 binary

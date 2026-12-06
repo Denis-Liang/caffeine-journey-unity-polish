@@ -1,0 +1,27 @@
+{
+  "nodes": 101,
+  "reachable": 101,
+  "actions": 146,
+  "transitionVariants": 151,
+  "sources": 18,
+  "archives": 7,
+  "recordTabs": 32,
+  "automaticRecordEdges": 10,
+  "widgets": [
+    "rotate",
+    "brewCompare",
+    "handoff",
+    "text",
+    "cityMenu",
+    "signalLegend",
+    "cabinet"
+  ],
+  "moduleCounts": {
+    "narrative-tea.js": 49,
+    "human-salon.js": 9,
+    "v2-london.js": 14,
+    "human-coffee.js": 22,
+    "v2-molecule.js": 3,
+    "human-ending.js": 4
+  }
+}

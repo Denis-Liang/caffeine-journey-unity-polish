@@ -1,0 +1,169 @@
+{
+  "verification": "Opened each source with Blender 5.2.5 LTS and resolved referenced images and external libraries.",
+  "sources": [
+    {
+      "source": "Production/Characters/KyotoHost.blend",
+      "activeFileImages": 6,
+      "packedFileImages": 6,
+      "missingFileReferences": [],
+      "armatures": [
+        {
+          "name": "HostRig",
+          "bones": 47
+        }
+      ]
+    },
+    {
+      "source": "Production/TeaService/KyotoPour.blend",
+      "activeFileImages": 10,
+      "packedFileImages": 10,
+      "missingFileReferences": [],
+      "armatures": [
+        {
+          "name": "HostRig",
+          "bones": 47
+        }
+      ]
+    },
+    {
+      "source": "Production/TeaService/KyotoTeaVessels.blend",
+      "activeFileImages": 0,
+      "packedFileImages": 0,
+      "missingFileReferences": [],
+      "armatures": []
+    },
+    {
+      "source": "Production/Characters/Stations/AHePick.blend",
+      "activeFileImages": 11,
+      "packedFileImages": 11,
+      "missingFileReferences": [],
+      "armatures": [
+        {
+          "name": "AHePickRig",
+          "bones": 47
+        }
+      ]
+    },
+    {
+      "source": "Production/Characters/Stations/HuishanCompanion.blend",
+      "activeFileImages": 3,
+      "packedFileImages": 3,
+      "missingFileReferences": [],
+      "armatures": [
+        {
+          "name": "HuishanCompanionRig",
+          "bones": 47
+        }
+      ]
+    },
+    {
+      "source": "Production/Characters/Stations/LondonCompanion.blend",
+      "activeFileImages": 11,
+      "packedFileImages": 11,
+      "missingFileReferences": [],
+      "armatures": [
+        {
+          "name": "LondonCompanionRig",
+          "bones": 47
+        }
+      ]
+    },
+    {
+      "source": "Production/Characters/Stations/LondonKeeperPour.blend",
+      "activeFileImages": 11,
+      "packedFileImages": 11,
+      "missingFileReferences": [],
+      "armatures": [
+        {
+          "name": "LondonKeeperPourRig",
+          "bones": 47
+        }
+      ]
+    },
+    {
+      "source": "Production/Characters/Stations/LondonReaderPost.blend",
+      "activeFileImages": 11,
+      "packedFileImages": 11,
+      "missingFileReferences": [],
+      "armatures": [
+        {
+          "name": "LondonReaderPostRig",
+          "bones": 47
+        }
+      ]
+    },
+    {
+      "source": "Production/Characters/Stations/MilanBaristaLock.blend",
+      "activeFileImages": 9,
+      "packedFileImages": 9,
+      "missingFileReferences": [],
+      "armatures": [
+        {
+          "name": "MilanBaristaLockRig",
+          "bones": 47
+        }
+      ]
+    },
+    {
+      "source": "Production/Characters/Stations/Observer.blend",
+      "activeFileImages": 11,
+      "packedFileImages": 11,
+      "missingFileReferences": [],
+      "armatures": [
+        {
+          "name": "ObserverRig",
+          "bones": 47
+        }
+      ]
+    },
+    {
+      "source": "Production/Characters/Stations/SeattleBarista.blend",
+      "activeFileImages": 9,
+      "packedFileImages": 9,
+      "missingFileReferences": [],
+      "armatures": [
+        {
+          "name": "SeattleBaristaRig",
+          "bones": 47
+        }
+      ]
+    },
+    {
+      "source": "Production/Characters/Stations/SeattleGuest.blend",
+      "activeFileImages": 9,
+      "packedFileImages": 9,
+      "missingFileReferences": [],
+      "armatures": [
+        {
+          "name": "SeattleGuestRig",
+          "bones": 47
+        }
+      ]
+    },
+    {
+      "source": "Production/Characters/Stations/TeaInnMerchant.blend",
+      "activeFileImages": 3,
+      "packedFileImages": 3,
+      "missingFileReferences": [],
+      "armatures": [
+        {
+          "name": "TeaInnMerchantRig",
+          "bones": 47
+        }
+      ]
+    },
+    {
+      "source": "Production/Characters/Stations/TeaMakerRoast.blend",
+      "activeFileImages": 11,
+      "packedFileImages": 11,
+      "missingFileReferences": [],
+      "armatures": [
+        {
+          "name": "TeaMakerRoastRig",
+          "bones": 47
+        }
+      ]
+    }
+  ],
+  "missingReferences": []
+}

@@ -1,0 +1,75 @@
+{
+  "capture": "cj-presentation-C-final",
+  "recordingComplete": {
+    "node": "carbonylStudy",
+    "frames": "4004",
+    "seconds": "167.603"
+  },
+  "native_resolution_px": [
+    1280,
+    720
+  ],
+  "source_time_unit": "wall-clock seconds since presentation capture started",
+  "processing": "One vertical flip. No retouching or interpolation. PNG encodes the original JPEG pixels losslessly after orientation/crop.",
+  "files": {
+    "01267.jpg": {
+      "file": "01267.jpg",
+      "elapsed": "53.21405",
+      "node": "kyotoReady",
+      "source_sha256": "6b424b588fcb5593db0576410e86b2414fd2db7d34235bd619fc9b0f3f995227"
+    },
+    "00362.jpg": {
+      "file": "00362.jpg",
+      "elapsed": "15.26590",
+      "node": "basketWalk",
+      "source_sha256": "091437370b2cd03e652a6c7298d928647950f2469ede86d21b024e23f0d755a0"
+    },
+    "01225.jpg": {
+      "file": "01225.jpg",
+      "elapsed": "51.42017",
+      "node": "kyotoReady",
+      "source_sha256": "e4f574dd24148b47bc40b3bf46304a6ac2a2866a165b393c05e2e11523a25c5e"
+    },
+    "01228.jpg": {
+      "file": "01228.jpg",
+      "elapsed": "51.55720",
+      "node": "kyotoReady",
+      "source_sha256": "9456169143bbdb97a9a1456f0cc0b128a455be4f9919cec6fef06d24816dfb2e"
+    },
+    "01232.jpg": {
+      "file": "01232.jpg",
+      "elapsed": "51.70927",
+      "node": "kyotoReady",
+      "source_sha256": "1771dac6e9229b16c1d1ef57b6454508a7d9a709240dd7b1d27aa3972bce9eec"
+    }
+  },
+  "pour": {
+    "source": "01267.jpg",
+    "actionStartSeconds": 50.84278,
+    "sampleSeconds": 53.21405,
+    "estimatedSourceFrame": 57.91
+  },
+  "strap": {
+    "source": "00362.jpg",
+    "crop_px": [
+      280,
+      12,
+      825,
+      672
+    ]
+  },
+  "blink": {
+    "sources": [
+      "01225.jpg",
+      "01228.jpg",
+      "01232.jpg"
+    ],
+    "crop_each_px": [
+      409,
+      3,
+      675,
+      209
+    ],
+    "arrangement": "left to right in time order"
+  }
+}

@@ -1,0 +1,113 @@
+[
+  {
+    "asset": "kloofendal_48d_partly_cloudy_puresky",
+    "name": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+    "authors": {
+      "Greg Zaal": "Original",
+      "Jarod Guest": "Sky edits"
+    },
+    "dimensions_mm": [],
+    "page": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+    "license": "CC0-1.0",
+    "licenseURL": "https://polyhaven.com/license",
+    "files": [
+      {
+        "file": "MorningSky.hdr",
+        "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloofendal_48d_partly_cloudy_puresky_2k.hdr",
+        "md5": "2eba3a4d7eeb23cbfbeca364c97e7980",
+        "sha256": "5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198",
+        "size": 5451493
+      }
+    ]
+  },
+  {
+    "asset": "dirt_floor",
+    "name": "Dirt Floor",
+    "authors": {
+      "eye-candy.xyz": "All"
+    },
+    "dimensions_mm": [
+      2069.9996948242188,
+      2069.9996948242188
+    ],
+    "page": "https://polyhaven.com/a/dirt_floor",
+    "license": "CC0-1.0",
+    "licenseURL": "https://polyhaven.com/license",
+    "files": [
+      {
+        "file": "RoadEarth.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirt_floor/dirt_floor_diff_1k.jpg",
+        "md5": "8cc8bfdfb74fd7761c6d518d13dc4e45",
+        "sha256": "6c2e7f1c5eab8239fec561f255c607d0e3a86046925ba3a8b9340805efc1ab62",
+        "size": 903417
+      },
+      {
+        "file": "RoadEarth_n.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirt_floor/dirt_floor_nor_gl_1k.jpg",
+        "md5": "c0af23552b3c47498bec6ee9ff9fe194",
+        "sha256": "9481dc2cee97b240ca10dc1cd60fec834a85e455aaa7d2a584396ea10210c2c0",
+        "size": 1167485
+      }
+    ]
+  },
+  {
+    "asset": "plastered_wall_02",
+    "name": "Plastered Wall 02",
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "dimensions_mm": [
+      2229.999542236328,
+      2229.999542236328
+    ],
+    "page": "https://polyhaven.com/a/plastered_wall_02",
+    "license": "CC0-1.0",
+    "licenseURL": "https://polyhaven.com/license",
+    "files": [
+      {
+        "file": "LimePlaster.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall_02/plastered_wall_02_diff_1k.jpg",
+        "md5": "3ca0d02e87ad5c6eb21efa4b05b7748e",
+        "sha256": "0a316ffd3f953a902325c06afb5a5863bbf71d13a353f9d85378562adca79603",
+        "size": 436395
+      },
+      {
+        "file": "LimePlaster_n.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall_02/plastered_wall_02_nor_gl_1k.jpg",
+        "md5": "5419137dd937f95a849b884258fb8bb5",
+        "sha256": "0f1b4ea0c4707ea133f133c020923bddd8610a43a153281dad15d49f39ad9624",
+        "size": 960241
+      }
+    ]
+  },
+  {
+    "asset": "red_brick_03",
+    "name": "Red Brick 03",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "dimensions_mm": [
+      1000,
+      1000
+    ],
+    "page": "https://polyhaven.com/a/red_brick_03",
+    "license": "CC0-1.0",
+    "licenseURL": "https://polyhaven.com/license",
+    "files": [
+      {
+        "file": "FiredBrick.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick_03/red_brick_03_diff_1k.jpg",
+        "md5": "d157c6d6dd774762b4269927a87fe9b5",
+        "sha256": "9c58254c099b2d211478f50a427fcdde622af24249ff2e94da41fb836f8c857f",
+        "size": 694500
+      },
+      {
+        "file": "FiredBrick_n.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick_03/red_brick_03_nor_gl_1k.jpg",
+        "md5": "e89ce432d9160edb7c902f901756865f",
+        "sha256": "9bfd45e24720d851017c1e1678b70219c72239b2ac6b25e11d57d458bdab8503",
+        "size": 955430
+      }
+    ]
+  }
+]

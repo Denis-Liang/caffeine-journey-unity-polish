@@ -1,0 +1,54 @@
+{
+  "animatedReader": {
+    "meshesBeforeAfter": [
+      91,
+      24
+    ],
+    "maxNodeErrorM": 0,
+    "maxAngularErrorRadians": 0,
+    "maxSkinSampleErrorM": 0,
+    "frames": [
+      2,
+      24,
+      54,
+      78,
+      93,
+      120
+    ]
+  },
+  "staticObserver": [
+    {
+      "file": "Observer.fbx",
+      "meshes": 96,
+      "rigBones": 47,
+      "bodyVerts": 89691,
+      "bodyGroups": 39,
+      "weightTravel": 0.12587167001865368,
+      "extents": [
+        -0.4415,
+        -0.1798,
+        0.7117,
+        0.4414,
+        0.0707,
+        1.6844
+      ]
+    },
+    {
+      "file": "Observer-optimized.fbx",
+      "meshes": 21,
+      "rigBones": 47,
+      "bodyVerts": 89691,
+      "bodyGroups": 39,
+      "weightTravel": 0.12587167001865368,
+      "extents": [
+        -0.4415,
+        -0.1798,
+        0.7117,
+        0.4414,
+        0.0707,
+        1.6844
+      ]
+    }
+  ],
+  "mode": "Blender 5.2.5 FBX reimport after render batching"
+}

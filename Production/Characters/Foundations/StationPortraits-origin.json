@@ -1,0 +1,246 @@
+{
+  "baseObjSHA256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+  "packSHA256": "b542127a8e25547c7c29c19f2d1d2adb9a664c80396ecd694095dbc8028a0107",
+  "roles": {
+    "AHePick": {
+      "shape": "asian-female-young",
+      "textureInOfficialCC0Pack": "skins/middleage_asian_female/middleage_lightskinned_female_diffuse2.png",
+      "cropPx": [
+        16,
+        45,
+        2043,
+        2032
+      ],
+      "supportProjection": {
+        "eyeReferenceInOriginalUnits": [
+          0.27571666666666683,
+          5.793916666666669,
+          1.10155
+        ],
+        "metresPerUnit": [
+          0.1190715106087166,
+          0.108,
+          0.103
+        ]
+      },
+      "sourceTextureSHA256": "39c505ca224387bef0b20cd2bf513c3997c27c7e7434447228c9991b87cb8d01",
+      "morphSHA256": "ee17da733288434e5b6fa120497f1fa6e72bf7faad5d694b0431d7275139170d"
+    },
+    "TeaMakerRoast": {
+      "shape": "asian-male-old",
+      "textureInOfficialCC0Pack": "skins/middleage_asian_male/middleage_lightskinned_male_diffuse2.png",
+      "cropPx": [
+        16,
+        45,
+        2043,
+        2032
+      ],
+      "supportProjection": {
+        "eyeReferenceInOriginalUnits": [
+          0.28982777777777785,
+          6.653944444444445,
+          1.0949388888888891
+        ],
+        "metresPerUnit": [
+          0.11327416665069291,
+          0.108,
+          0.103
+        ]
+      },
+      "sourceTextureSHA256": "e897c4cc1b6ad5d10a7d2b2be92402feda4e772e6582dfaf0a1e8fc4621d8097",
+      "morphSHA256": "8f931e96529904375a442c77be0c31d60ace6c0461645ed7ab1a43a3c378a247"
+    },
+    "HuishanCompanion": {
+      "shape": "asian-male-young",
+      "textureInOfficialCC0Pack": "skins/young_asian_male/young_lightskinned_male_diffuse3.png",
+      "cropPx": [
+        16,
+        45,
+        2043,
+        2032
+      ],
+      "supportProjection": {
+        "eyeReferenceInOriginalUnits": [
+          0.2931194444444444,
+          7.0198750000000025,
+          1.1823555555555556
+        ],
+        "metresPerUnit": [
+          0.11200212275996704,
+          0.108,
+          0.103
+        ]
+      },
+      "sourceTextureSHA256": "f50016a5507fc687dc8df06599c8ea48de950cd185de33a71cafc1319ddab4d5",
+      "morphSHA256": "0928ed8b9f08f60afb9884cf9e9f33a939ed3a85d7f136de9ccc88a76981d6d7"
+    },
+    "TeaInnMerchant": {
+      "shape": "asian-male-old",
+      "textureInOfficialCC0Pack": "skins/old_asian_male/old_lightskinned_male_diffuse2.png",
+      "cropPx": [
+        16,
+        45,
+        2043,
+        2032
+      ],
+      "supportProjection": {
+        "eyeReferenceInOriginalUnits": [
+          0.28982777777777785,
+          6.653944444444445,
+          1.0949388888888891
+        ],
+        "metresPerUnit": [
+          0.11327416665069291,
+          0.108,
+          0.103
+        ]
+      },
+      "sourceTextureSHA256": "8b3232676c5b271b4f44ead68845155d93f15de641b6819561781e16701a6c59",
+      "morphSHA256": "8f931e96529904375a442c77be0c31d60ace6c0461645ed7ab1a43a3c378a247"
+    },
+    "LondonKeeperPour": {
+      "shape": "caucasian-male-old",
+      "textureInOfficialCC0Pack": "skins/middleage_caucasian_male/middleage_lightskinned_male_diffuse.png",
+      "cropPx": [
+        16,
+        45,
+        2043,
+        2032
+      ],
+      "supportProjection": {
+        "eyeReferenceInOriginalUnits": [
+          0.2929111111111113,
+          7.855013888888889,
+          1.2155916666666666
+        ],
+        "metresPerUnit": [
+          0.11208178438661702,
+          0.108,
+          0.103
+        ]
+      },
+      "sourceTextureSHA256": "3f94f3f6a5cab92dedf5cce392a87332312fc435f1cb44c6e7b897daef9a5fbb",
+      "morphSHA256": "123cb7758c86aa2aa71d80ea0c8f5f4b3e96f394180edc1682e34720c4949df6"
+    },
+    "LondonReaderPost": {
+      "shape": "caucasian-male-young",
+      "textureInOfficialCC0Pack": "skins/young_caucasian_male2/young_lightskinned_male_diffuse2.png",
+      "cropPx": [
+        16,
+        45,
+        2043,
+        2032
+      ],
+      "supportProjection": {
+        "eyeReferenceInOriginalUnits": [
+          0.2930777777777779,
+          8.221944444444443,
+          1.3040083333333337
+        ],
+        "metresPerUnit": [
+          0.11201804602494593,
+          0.108,
+          0.103
+        ]
+      },
+      "sourceTextureSHA256": "03efe1f6b0ae52429649dcefc9dcaef6058032f874a251169cc3e2ed473c3874",
+      "morphSHA256": "ffe69537e53148edff2776204ba48cf3bf1f3cbc72966592c8a562ab80b07333"
+    },
+    "LondonCompanion": {
+      "shape": "caucasian-male-old",
+      "textureInOfficialCC0Pack": "skins/old_caucasian_male/old_lightskinned_male_diffuse.png",
+      "cropPx": [
+        16,
+        45,
+        2043,
+        2032
+      ],
+      "supportProjection": {
+        "eyeReferenceInOriginalUnits": [
+          0.2929111111111113,
+          7.855013888888889,
+          1.2155916666666666
+        ],
+        "metresPerUnit": [
+          0.11208178438661702,
+          0.108,
+          0.103
+        ]
+      },
+      "sourceTextureSHA256": "dfb2310ed3e0ad024ea7a3ad321215e2e9e2994cca64043d9f3d07c6543ec847",
+      "morphSHA256": "123cb7758c86aa2aa71d80ea0c8f5f4b3e96f394180edc1682e34720c4949df6"
+    },
+    "MilanBaristaLock": {
+      "shape": "caucasian-female-young",
+      "textureInOfficialCC0Pack": "skins/middleage_caucasian_female/middleage_lightskinned_female_diffuse.png",
+      "cropPx": [
+        16,
+        45,
+        2043,
+        2032
+      ],
+      "supportProjection": {
+        "eyeReferenceInOriginalUnits": [
+          0.2882722222222222,
+          6.795805555555556,
+          1.1150916666666668
+        ],
+        "metresPerUnit": [
+          0.11388540923895238,
+          0.108,
+          0.103
+        ]
+      },
+      "sourceTextureSHA256": "bcb9c2c8ace23880bc4407602a249abbcf4608b6ba0894e423b031913012a363",
+      "morphSHA256": "e9d6212373ac5f1e2c596fa145e363385f4d169c3c6c88ede3bab93b681af041"
+    },
+    "SeattleBarista": {
+      "shape": "caucasian-male-young",
+      "textureInOfficialCC0Pack": "skins/young_caucasian_male/young_lightskinned_male_diffuse.png",
+      "cropPx": [
+        16,
+        45,
+        2043,
+        2032
+      ],
+      "supportProjection": {
+        "eyeReferenceInOriginalUnits": [
+          0.2930777777777779,
+          8.221944444444443,
+          1.3040083333333337
+        ],
+        "metresPerUnit": [
+          0.11201804602494593,
+          0.108,
+          0.103
+        ]
+      },
+      "sourceTextureSHA256": "862a26e335e958b70534cb5f0d7c47ef30ab148a56c42b3e9da969cf76f12963",
+      "morphSHA256": "ffe69537e53148edff2776204ba48cf3bf1f3cbc72966592c8a562ab80b07333"
+    },
+    "SeattleGuest": {
+      "shape": "caucasian-female-young",
+      "textureInOfficialCC0Pack": "skins/young_caucasian_female2/young_lightskinned_female_diffuse2.png",
+      "cropPx": [
+        16,
+        45,
+        2043,
+        2032
+      ],
+      "supportProjection": {
+        "eyeReferenceInOriginalUnits": [
+          0.2882722222222222,
+          6.795805555555556,
+          1.1150916666666668
+        ],
+        "metresPerUnit": [
+          0.11388540923895238,
+          0.108,
+          0.103
+        ]
+      },
+      "sourceTextureSHA256": "8d1fb3ceedf142fad32a3504eca1feb4539aecca6de66acde1514b9a61fc7ba0",
+      "morphSHA256": "e9d6212373ac5f1e2c596fa145e363385f4d169c3c6c88ede3bab93b681af041"
+    }
+  }
+}

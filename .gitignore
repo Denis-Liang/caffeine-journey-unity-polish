@@ -1,0 +1,32 @@
+/UnityRemake/Library/
+/UnityRemake/Logs/
+/UnityRemake/Temp/
+/UnityRemake/UserSettings/
+/UnityRemake/obj/
+/UnityRemake/.vs/
+/UnityRemake/*.csproj
+/UnityRemake/*.sln*
+/UnityRemake/Builds/
+/Delivery/
+/Production/**/*.blend1
+**/__pycache__/
+/Evidence/Windows/**/frames.csv
+/Evidence/Windows/**/player.log
+
+# Local captures from intermediate Windows builds. The shipped mouse traces are in Final.
+/Evidence/ClickReview/A/
+/Evidence/ClickReview/B/*
+!/Evidence/ClickReview/B/Controls/
+/Evidence/ClickReview/C/
+/Evidence/ClickReview/D/
+/Evidence/ClickReview/0.3.2/
+
+
+# Local launcher and logs for this polish round
+opencode.jsonc
+/editor-import.log
+/*.log
+/Captures/
+/Delivery/
+/Builds/
+

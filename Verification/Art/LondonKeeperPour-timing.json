@@ -1,0 +1,20 @@
+{
+  "take": "LondonKeeperPour",
+  "fps": 24,
+  "firstFrame": 1,
+  "lastFrame": 121,
+  "driver": "ServicePropDrive",
+  "sourceObject": "CopperPot",
+  "actionFrames": [
+    25,
+    98
+  ],
+  "reviewFrame": 61,
+  "maxActiveArmReachShortfallM": 0.038581,
+  "worstFrame": 55,
+  "worstSide": "R",
+  "flowInclusive": [
+    54,
+    76
+  ]
+}

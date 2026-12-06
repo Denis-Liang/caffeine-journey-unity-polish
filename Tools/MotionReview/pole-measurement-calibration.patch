@@ -1,0 +1,111 @@
+diff --git a/UnityRemake/Assets/Scripts/Journey/BowlHandSurface.Pole.cs b/UnityRemake/Assets/Scripts/Journey/BowlHandSurface.Pole.cs
+index 144b7d8..4ed2f93 100644
+--- a/UnityRemake/Assets/Scripts/Journey/BowlHandSurface.Pole.cs
++++ b/UnityRemake/Assets/Scripts/Journey/BowlHandSurface.Pole.cs
+@@ -10,6 +10,63 @@ namespace CaffeineJourney.Remake
+             new(-.8660254f,-.5f), new(0,-1), new(.8660254f,-.5f)
+         };
+         bool[] thumbBones;
++        [System.Serializable] struct RigidReference { public int index,bone; public Vector3 vertex; }
++        [SerializeField] RigidReference[] rigidReferences;
++#if UNITY_EDITOR
++        void CaptureRigidReferences(Vector3[] vertices,BoneWeight[] weights)
++        {
++            var picked=new System.Collections.Generic.List<RigidReference>();
++            // Unmixed vertices have an exact world position given by one skinning
++            // matrix. Pick widely separated points to resolve a non-uniform parent
++            // scale without fitting to the hand or the bamboo.
++            for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)for(int z=-1;z<=1;z++){
++                if(x==0&&y==0&&z==0)continue;
++                var direction=new Vector3(x,y,z);float best=float.NegativeInfinity;int at=-1;
++                for(int i=0;i<vertices.Length;i++){
++                    if(weights[i].weight0<.99999f)continue;
++                    float score=Vector3.Dot(vertices[i],direction);
++                    if(score>best){best=score;at=i;}
++                }
++                if(at>=0&&!picked.Exists(r=>r.index==at))
++                    picked.Add(new RigidReference{index=at,bone=weights[at].boneIndex0,vertex=vertices[at]});
++            }
++            rigidReferences=picked.ToArray();
++        }
++#endif
++        Vector3[] measured,rigidWorld;
++        public Matrix4x4 SkinSurveyMatrix(System.Collections.Generic.List<Vector3> baked,out float originalError,out float calibratedError)
++        {
++            var ordinary=skin.transform.localToWorldMatrix;
++            originalError=calibratedError=float.NaN;
++            if(rigidReferences==null||rigidReferences.Length<6)return ordinary;
++            if(bones==null){bones=skin.bones;binds=skin.sharedMesh.bindposes;pose=new Matrix4x4[bones.Length];}
++            int n=rigidReferences.Length;
++            if(measured==null){measured=new Vector3[n];rigidWorld=new Vector3[n];}
++            float initial=0;
++            for(int i=0;i<n;i++){
++                var r=rigidReferences[i];measured[i]=baked[r.index];
++                rigidWorld[i]=(bones[r.bone].localToWorldMatrix*binds[r.bone]).MultiplyPoint3x4(r.vertex);
++                initial=Mathf.Max(initial,Vector3.Distance(rigidWorld[i],ordinary.MultiplyPoint3x4(measured[i])));
++            }
++            originalError=initial;
++            if(initial<.00025f){calibratedError=initial;return ordinary;}
++            int i1=0,i2=0,i3=0;float best=0;
++            for(int i=1;i<n;i++){float v=(measured[i]-measured[0]).sqrMagnitude;if(v>best){best=v;i1=i;}}
++            var axis=(measured[i1]-measured[0]).normalized;best=0;
++            for(int i=1;i<n;i++){float v=Vector3.Cross(axis,measured[i]-measured[0]).sqrMagnitude;if(v>best){best=v;i2=i;}}
++            var normal=Vector3.Cross(axis,measured[i2]-measured[0]).normalized;best=0;
++            for(int i=1;i<n;i++){float v=Mathf.Abs(Vector3.Dot(normal,measured[i]-measured[0]));if(v>best){best=v;i3=i;}}
++            Matrix4x4 Frame(Vector3[] v){
++                var m=Matrix4x4.identity;
++                m.SetColumn(0,v[i1]-v[0]);m.SetColumn(1,v[i2]-v[0]);m.SetColumn(2,v[i3]-v[0]);
++                m.SetColumn(3,new Vector4(v[0].x,v[0].y,v[0].z,1));return m;
++            }
++            var fitted=Frame(rigidWorld)*Frame(measured).inverse;
++            float residual=0;
++            for(int i=0;i<n;i++)residual=Mathf.Max(residual,Vector3.Distance(fitted.MultiplyPoint3x4(measured[i]),rigidWorld[i]));
++            calibratedError=residual;
++            return residual<.002f?fitted:ordinary;
++        }
+         public float PoleClearance(Vector3 centre,Vector3 rail,Vector3 up,Vector3 outward,Vector3 grip,
+             out Vector3 thumbSkin,out float thumbGap)
+         {
+diff --git a/UnityRemake/Assets/Scripts/Journey/BowlHandSurface.cs b/UnityRemake/Assets/Scripts/Journey/BowlHandSurface.cs
+index 1e6178c..7c4e44e 100644
+--- a/UnityRemake/Assets/Scripts/Journey/BowlHandSurface.cs
++++ b/UnityRemake/Assets/Scripts/Journey/BowlHandSurface.cs
+@@ -26,6 +26,7 @@ namespace CaffeineJourney.Remake
+             var mesh=skin.sharedMesh;
+             var vertices=mesh.vertices;
+             var weights=mesh.boneWeights;
++            CaptureRigidReferences(vertices,weights);
+             var joints=skin.bones;
+             var picked=new[]{new List<Point>(),new List<Point>()};
+             var cells=new[]{new HashSet<Vector3Int>(),new HashSet<Vector3Int>()};
+diff --git a/UnityRemake/Assets/Scripts/Journey/PoleHandSurvey.cs b/UnityRemake/Assets/Scripts/Journey/PoleHandSurvey.cs
+index accd6e0..33f0235 100644
+--- a/UnityRemake/Assets/Scripts/Journey/PoleHandSurvey.cs
++++ b/UnityRemake/Assets/Scripts/Journey/PoleHandSurvey.cs
+@@ -21,7 +21,7 @@ namespace CaffeineJourney.Remake
+             string path = Path.Combine(dir, "kyoto-pole-skin.tsv");
+             bool first = !File.Exists(path);
+             writer = new StreamWriter(new FileStream(path, FileMode.Append, FileAccess.Write, FileShare.ReadWrite));
+-            if (first) writer.WriteLine("frame\ttime_s\tnode\tactor\tweight\tskin_vertices\tmin_surface_m\tnearest_abs_surface_m\tvertices_inside_2mm\tthumb_region_vertices\tthumb_min_surface_m");
++            if (first) writer.WriteLine("frame\ttime_s\tnode\tactor\tweight\tskin_vertices\tmin_surface_m\tnearest_abs_surface_m\tvertices_inside_2mm\tthumb_region_vertices\tthumb_min_surface_m\trigid_raw_error_m\trigid_fit_error_m");
+         }
+ 
+         internal void Sample(KyotoGuestSequence.Figure actor, string node, float weight, Vector3 origin, Vector3 axis, Vector3 up)
+@@ -47,7 +47,7 @@ namespace CaffeineJourney.Remake
+                 workingVertices.Add(skin, handIndices);
+             }
+             if (handIndices.Count == 0) return;
+-            var matrix = skin.transform.localToWorldMatrix;
++            var matrix = actor.RegisteredSkin.SkinSurveyMatrix(vertices,out float rawError,out float fitError);
+             var knuckle = actor.Knuckle(1);
+             var wrist = actor.Wrist(1);
+             var palmDirection = (knuckle - wrist).normalized;
+@@ -79,7 +79,7 @@ namespace CaffeineJourney.Remake
+                     thumbMin = Mathf.Min(thumbMin, surface);
+                 }
+             }
+-            writer.WriteLine(FormattableString.Invariant($"{Time.frameCount}\t{Time.realtimeSinceStartup:F4}\t{node}\t{actor.Root.name}\t{weight:F3}\t{hand}\t{min:F5}\t{closest:F5}\t{inside}\t{thumb}\t{thumbMin:F5}"));
++            writer.WriteLine(FormattableString.Invariant($"{Time.frameCount}\t{Time.realtimeSinceStartup:F4}\t{node}\t{actor.Root.name}\t{weight:F3}\t{hand}\t{min:F5}\t{closest:F5}\t{inside}\t{thumb}\t{thumbMin:F5}\t{rawError:F6}\t{fitError:F6}"));
+         }
+ 
+         static float BambooSurface(Vector3 p, Vector3 axis, Vector3 up, Vector3 transverse)

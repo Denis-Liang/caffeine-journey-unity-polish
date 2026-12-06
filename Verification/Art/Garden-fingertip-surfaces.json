@@ -1,0 +1,99 @@
+{
+  "method": "Nearest deformed, digit-weighted skin face to the authored stem or pinch centre, in millimetres. Positive is outside the finger; negative is inside. These are centre distances, not a force model.",
+  "takes": [
+    {
+      "role": "AHePick",
+      "samples": [
+        {
+          "sourceFrame": 31,
+          "signedPivotToSkinMm": {
+            "Thumb": 0.073,
+            "Index": 2.296
+          }
+        },
+        {
+          "sourceFrame": 40,
+          "signedPivotToSkinMm": {
+            "Thumb": -0.13,
+            "Index": 2.226
+          }
+        },
+        {
+          "sourceFrame": 48,
+          "signedPivotToSkinMm": {
+            "Thumb": -0.454,
+            "Index": 2.085
+          }
+        },
+        {
+          "sourceFrame": 62,
+          "signedPivotToSkinMm": {
+            "Thumb": -0.038,
+            "Index": 2.277
+          }
+        },
+        {
+          "sourceFrame": 77,
+          "signedPivotToSkinMm": {
+            "Thumb": 0.367,
+            "Index": 2.59
+          }
+        },
+        {
+          "sourceFrame": 87,
+          "signedPivotToSkinMm": {
+            "Thumb": -0.128,
+            "Index": 2.383
+          }
+        }
+      ]
+    },
+    {
+      "role": "TeaMakerRoast",
+      "samples": [
+        {
+          "sourceFrame": 31,
+          "signedPivotToSkinMm": {
+            "Thumb": 0.306,
+            "Index": 1.443
+          }
+        },
+        {
+          "sourceFrame": 40,
+          "signedPivotToSkinMm": {
+            "Thumb": 0.317,
+            "Index": 1.443
+          }
+        },
+        {
+          "sourceFrame": 48,
+          "signedPivotToSkinMm": {
+            "Thumb": 0.547,
+            "Index": 1.521
+          }
+        },
+        {
+          "sourceFrame": 62,
+          "signedPivotToSkinMm": {
+            "Thumb": 0.508,
+            "Index": 1.386
+          }
+        },
+        {
+          "sourceFrame": 77,
+          "signedPivotToSkinMm": {
+            "Thumb": -0.017,
+            "Index": 0.856
+          }
+        },
+        {
+          "sourceFrame": 87,
+          "signedPivotToSkinMm": {
+            "Thumb": 0.087,
+            "Index": 0.769
+          }
+        }
+      ]
+    }
+  ]
+}

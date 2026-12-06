@@ -1,0 +1,387 @@
+{
+  "engine": "Blender 5.2.5 LTS",
+  "method": "Fresh FBX reimport for each entry. Clip times are sampled after FBX import. The Windows player is evaluated separately.",
+  "actors": [
+    {
+      "role": "KyotoPour",
+      "path": "UnityRemake/Assets/Art/Kyoto/TeaService/KyotoPour.fbx",
+      "sha256": "b909a4c11f17ac57b402de6c775c7122bd46e5a50b7eef226f36141ae8119ff7",
+      "bytes": 11949804,
+      "meshRenderers": 76,
+      "bones": 47,
+      "blinkMeshes": [
+        "UpperLid0",
+        "UpperLid1"
+      ],
+      "posteriorCapFaces": 689,
+      "outwardCapFaces": 689,
+      "sourceFrameCount": 145,
+      "reimportedTakeRange": [
+        2.0,
+        146.0
+      ],
+      "observedDriverTravelM": 0.333847,
+      "materials": [
+        "AshGlaze",
+        "Biscuit",
+        "BrushIndigo",
+        "Cedar",
+        "CedarEnd",
+        "Cord",
+        "EyeWhite",
+        "Hair",
+        "Indigo",
+        "Iris",
+        "IronClay",
+        "IronSlip",
+        "KyotoCrop",
+        "Lip",
+        "Nail",
+        "Parchment",
+        "Porcelain",
+        "Pupil",
+        "Rush",
+        "SilverStrand",
+        "Skin"
+      ]
+    },
+    {
+      "role": "Observer",
+      "path": "UnityRemake/Assets/Art/Characters/Observer.fbx",
+      "sha256": "f311a686bc2772c3c28714b759d721baf6c7971f2d5ed4e7814c859a8a761c4a",
+      "bytes": 9368828,
+      "meshRenderers": 28,
+      "bones": 47,
+      "blinkMeshes": [
+        "UpperLid0",
+        "UpperLid1"
+      ],
+      "posteriorCapFaces": 524,
+      "outwardCapFaces": 524,
+      "sourceFrameCount": 0,
+      "reimportedTakeRange": [
+        0.0,
+        0.0
+      ],
+      "observedDriverTravelM": 0.0,
+      "materials": [
+        "BaristaTrousers",
+        "ChestnutHair",
+        "ChestnutHairLight",
+        "CounterShirt",
+        "EyeWhite",
+        "Hair",
+        "Iris",
+        "LinenStitch",
+        "Lip",
+        "Nail",
+        "OiledLeather",
+        "PolishedBrass",
+        "Pupil",
+        "Skin",
+        "TravellerOchreCanvas"
+      ]
+    },
+    {
+      "role": "LondonKeeperPour",
+      "path": "UnityRemake/Assets/Art/Stations/Performers/LondonKeeperPour.fbx",
+      "sha256": "23f917e7dd6b75e519015553af8e4d9b6ace181adbe0118d149c2681db6b5d9f",
+      "bytes": 10235196,
+      "meshRenderers": 32,
+      "bones": 47,
+      "blinkMeshes": [
+        "UpperLid0",
+        "UpperLid1"
+      ],
+      "posteriorCapFaces": 512,
+      "outwardCapFaces": 512,
+      "sourceFrameCount": 121,
+      "reimportedTakeRange": [
+        2.0,
+        122.0
+      ],
+      "observedDriverTravelM": 0.324911,
+      "materials": [
+        "ChestnutHairLight",
+        "CoffeeKeeperTwill",
+        "EyeWhite",
+        "Hair",
+        "Iris",
+        "KeeperHair",
+        "KnitStocking",
+        "LinenApron",
+        "LinenStitch",
+        "Lip",
+        "Nail",
+        "OiledLeather",
+        "PolishedBrass",
+        "Pupil",
+        "Skin",
+        "UnbleachedLinen",
+        "WoolBreeches"
+      ]
+    },
+    {
+      "role": "LondonReaderPost",
+      "path": "UnityRemake/Assets/Art/Stations/Performers/LondonReaderPost.fbx",
+      "sha256": "269cca52c8d60c2d1cdf947e6604d66f064aea03a61fcc1cb3b67ae08f2ce84a",
+      "bytes": 10748124,
+      "meshRenderers": 30,
+      "bones": 47,
+      "blinkMeshes": [
+        "UpperLid0",
+        "UpperLid1"
+      ],
+      "posteriorCapFaces": 462,
+      "outwardCapFaces": 462,
+      "sourceFrameCount": 121,
+      "reimportedTakeRange": [
+        2.0,
+        122.0
+      ],
+      "observedDriverTravelM": 0.346185,
+      "materials": [
+        "ChestnutHair",
+        "ChestnutHairLight",
+        "CoffeehouseBrocade",
+        "EyeWhite",
+        "Hair",
+        "Iris",
+        "KnitStocking",
+        "LinenStitch",
+        "Lip",
+        "Nail",
+        "OiledLeather",
+        "PolishedBrass",
+        "Pupil",
+        "ReaderBlueWool",
+        "Skin",
+        "UnbleachedLinen",
+        "WoolBreeches"
+      ]
+    },
+    {
+      "role": "MilanBaristaLock",
+      "path": "UnityRemake/Assets/Art/Stations/Performers/MilanBaristaLock.fbx",
+      "sha256": "e4b15956374112f849e2c939e2e9e211518f1f90aa039505fa1ac3abc629784d",
+      "bytes": 10039100,
+      "meshRenderers": 29,
+      "bones": 47,
+      "blinkMeshes": [
+        "UpperLid0",
+        "UpperLid1"
+      ],
+      "posteriorCapFaces": 513,
+      "outwardCapFaces": 513,
+      "sourceFrameCount": 145,
+      "reimportedTakeRange": [
+        2.0,
+        146.0
+      ],
+      "observedDriverTravelM": 0.339772,
+      "materials": [
+        "BaristaTrousers",
+        "CanvasApron",
+        "ChestnutHair",
+        "ChestnutHairLight",
+        "CounterShirt",
+        "EyeWhite",
+        "Hair",
+        "Iris",
+        "LinenStitch",
+        "Lip",
+        "Nail",
+        "OiledLeather",
+        "PolishedBrass",
+        "Pupil",
+        "Skin"
+      ]
+    },
+    {
+      "role": "LondonCompanion",
+      "path": "UnityRemake/Assets/Art/Stations/Performers/LondonCompanion.fbx",
+      "sha256": "00395a3ff796fd5a15ef554daa90d6df0d886ecbd6da426d90c3019fd564ee04",
+      "bytes": 10022572,
+      "meshRenderers": 30,
+      "bones": 47,
+      "blinkMeshes": [
+        "UpperLid0",
+        "UpperLid1"
+      ],
+      "posteriorCapFaces": 462,
+      "outwardCapFaces": 462,
+      "sourceFrameCount": 0,
+      "reimportedTakeRange": [
+        0.0,
+        0.0
+      ],
+      "observedDriverTravelM": 0.0,
+      "materials": [
+        "ChestnutHairLight",
+        "CoffeehouseBrocade",
+        "CompanionRusset",
+        "EyeWhite",
+        "Hair",
+        "Iris",
+        "KnitStocking",
+        "LinenStitch",
+        "Lip",
+        "Nail",
+        "OiledLeather",
+        "PolishedBrass",
+        "PowderedChestnut",
+        "Pupil",
+        "Skin",
+        "UnbleachedLinen",
+        "WoolBreeches"
+      ]
+    },
+    {
+      "role": "SeattleBarista",
+      "path": "UnityRemake/Assets/Art/Stations/Performers/SeattleBarista.fbx",
+      "sha256": "a79f3b0238f8a68ce6733609ff7e4ea0f2d3f0a4714decccfedc74eab697193d",
+      "bytes": 9202796,
+      "meshRenderers": 28,
+      "bones": 47,
+      "blinkMeshes": [
+        "UpperLid0",
+        "UpperLid1"
+      ],
+      "posteriorCapFaces": 524,
+      "outwardCapFaces": 524,
+      "sourceFrameCount": 0,
+      "reimportedTakeRange": [
+        0.0,
+        0.0
+      ],
+      "observedDriverTravelM": 0.0,
+      "materials": [
+        "BaristaTrousers",
+        "ChestnutHair",
+        "ChestnutHairLight",
+        "EyeWhite",
+        "FirCanvas",
+        "Hair",
+        "Iris",
+        "LinenStitch",
+        "Lip",
+        "Nail",
+        "OiledLeather",
+        "PolishedBrass",
+        "Pupil",
+        "SeattleChambray",
+        "Skin"
+      ]
+    },
+    {
+      "role": "SeattleGuest",
+      "path": "UnityRemake/Assets/Art/Stations/Performers/SeattleGuest.fbx",
+      "sha256": "4853994f4ff28f4e422a54e15f08e22a91a4935723993c8d5725dcf6c18758e9",
+      "bytes": 9409580,
+      "meshRenderers": 28,
+      "bones": 47,
+      "blinkMeshes": [
+        "UpperLid0",
+        "UpperLid1"
+      ],
+      "posteriorCapFaces": 513,
+      "outwardCapFaces": 513,
+      "sourceFrameCount": 0,
+      "reimportedTakeRange": [
+        0.0,
+        0.0
+      ],
+      "observedDriverTravelM": 0.0,
+      "materials": [
+        "BaristaTrousers",
+        "ChestnutHair",
+        "ChestnutHairLight",
+        "CityCardigan",
+        "CityJersey",
+        "EyeWhite",
+        "Hair",
+        "Iris",
+        "LinenStitch",
+        "Lip",
+        "Nail",
+        "OiledLeather",
+        "PolishedBrass",
+        "Pupil",
+        "Skin"
+      ]
+    },
+    {
+      "role": "AHePick",
+      "path": "UnityRemake/Assets/Art/Stations/Performers/AHePick.fbx",
+      "sha256": "33db7e51b73032701c8d1d57dfddb88b578e210dc02c4cab9ad00263a1f68bcf",
+      "bytes": 12489020,
+      "meshRenderers": 31,
+      "bones": 47,
+      "blinkMeshes": [
+        "UpperLid0",
+        "UpperLid1"
+      ],
+      "posteriorCapFaces": 513,
+      "outwardCapFaces": 513,
+      "sourceFrameCount": 109,
+      "reimportedTakeRange": [
+        2.0,
+        110.0
+      ],
+      "observedDriverTravelM": 0.211882,
+      "materials": [
+        "BaristaTrousers",
+        "ChestnutHair",
+        "ChestnutHairLight",
+        "Cord",
+        "DyersResidue",
+        "EyeWhite",
+        "Hair",
+        "Iris",
+        "LinenStitch",
+        "Lip",
+        "Pupil",
+        "Rush",
+        "Skin",
+        "TeaWorkApron"
+      ]
+    },
+    {
+      "role": "TeaMakerRoast",
+      "path": "UnityRemake/Assets/Art/Stations/Performers/TeaMakerRoast.fbx",
+      "sha256": "d6f91e5e30356c827511985135d5daa949e6b0224e33143a6e3cd26c2514073e",
+      "bytes": 12499244,
+      "meshRenderers": 31,
+      "bones": 47,
+      "blinkMeshes": [
+        "UpperLid0",
+        "UpperLid1"
+      ],
+      "posteriorCapFaces": 524,
+      "outwardCapFaces": 524,
+      "sourceFrameCount": 109,
+      "reimportedTakeRange": [
+        2.0,
+        110.0
+      ],
+      "observedDriverTravelM": 0.270762,
+      "materials": [
+        "BaristaTrousers",
+        "ChestnutHair",
+        "ChestnutHairLight",
+        "Cord",
+        "EyeWhite",
+        "Hair",
+        "Iris",
+        "LinenStitch",
+        "Lip",
+        "PondFlax",
+        "Pupil",
+        "Rush",
+        "Skin",
+        "TeaWorkApronDark"
+      ]
+    }
+  ],
+  "issues": []
+}

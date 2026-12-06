@@ -1,0 +1,53 @@
+{
+  "source": "0bba0debc3d4352c900c4167f5fe688e9da93df7",
+  "probe": true,
+  "cases": [
+    {
+      "steps": [
+        {
+          "node": "londonReadShared",
+          "action": "hearReader",
+          "to": "londonDiscussion",
+          "set": [
+            {
+              "key": "londonDiscussed",
+              "value": "true"
+            }
+          ],
+          "evidence": ""
+        },
+        {
+          "node": "londonDiscussion",
+          "action": "replyOwn",
+          "to": "londonDraft",
+          "set": [
+            {
+              "key": "londonReplyKind",
+              "value": "own"
+            }
+          ],
+          "evidence": "",
+          "draft": "  留给下一位读者 | A reply from this visit.  "
+        },
+        {
+          "node": "londonDraft",
+          "action": "submitReply",
+          "to": "londonSubmitted",
+          "set": [
+            {
+              "key": "londonSubmission",
+              "value": "pending"
+            },
+            {
+              "key": "europeObject",
+              "value": "issueAndSlip"
+            }
+          ],
+          "evidence": ""
+        }
+      ],
+      "mode": "classroom",
+      "name": "Timed spoken handoff to editable London response"
+    }
+  ]
+}

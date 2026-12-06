@@ -1,0 +1,18 @@
+{
+  "take": "LondonReaderPost",
+  "fps": 24,
+  "firstFrame": 1,
+  "lastFrame": 121,
+  "driver": "ServicePropDrive",
+  "sourceObject": "ReplySheet",
+  "actionFrames": [
+    25,
+    91
+  ],
+  "reviewFrame": 75,
+  "maxActiveArmReachShortfallM": 0.0,
+  "worstFrame": 27,
+  "worstSide": "L",
+  "leadingEdgeEnters": 77,
+  "retainedInBox": 94
+}

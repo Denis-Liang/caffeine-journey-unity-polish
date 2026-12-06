@@ -1,0 +1,21 @@
+{
+  "take": "TeaMakerRoast",
+  "driver": "ServicePropDrive",
+  "sourceObject": "ScorchedPinch",
+  "firstFrame": 1,
+  "lastFrame": 109,
+  "fps": 24,
+  "pinchCloses": 31,
+  "detachFrame": 45,
+  "releaseFrame": 88,
+  "reviewFrame": 62,
+  "maxActiveArmReachShortfallM": 0.0,
+  "maxDistalBonePadTargetMissM": 4e-06,
+  "worstTip": "Index",
+  "bindPointWorldBlender": [
+    -0.054999999701976776,
+    -0.03700000047683716,
+    0.8109999895095825
+  ],
+  "note": "Keep original group transform when attaching the movable tip. The plant stays rooted."
+}

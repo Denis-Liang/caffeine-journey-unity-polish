@@ -1,0 +1,7604 @@
+{
+  "method": "Each Blender file is staged under a different temporary root and reopened with Blender 5.2.5 LTS, with Python execution disabled. Packed image payloads are decoded. Required inputs, output paths and weak append provenance are classified separately.",
+  "scope": "Hydrated tracked Production blend files selected by the source packager; validate the final ZIP manifest against these SHA-256 values.",
+  "blendFiles": 36,
+  "fileImages": 899,
+  "decodedPackedImages": 899,
+  "strongLibraries": 0,
+  "relativeRequiredMembers": [],
+  "filesWithAbsoluteAppendProvenance": [
+    "Production/Characters/Stations/AHePick.blend",
+    "Production/Characters/Stations/LondonKeeperPour.blend",
+    "Production/Characters/Stations/LondonReaderPost.blend",
+    "Production/Characters/Stations/MilanBaristaLock.blend",
+    "Production/Characters/Stations/TeaMakerRoast.blend",
+    "Production/TeaService/KyotoPour.blend"
+  ],
+  "issues": [],
+  "sources": [
+    {
+      "source": "Production/BarImplements/LondonBrewTools.blend",
+      "sha256": "0b596a7e4d7e70c7cfaec6c8b6331ac38a895fdb4f902a367d83c386f69d6ea5",
+      "meshObjects": 29,
+      "strongLibraryCount": 0,
+      "embeddedImages": [],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/BarImplements/MilanBrewTools.blend",
+      "sha256": "3915fcabc543649c12a2314e4c34695828ef2b6ab372f8d457869dc2ffc3a1c5",
+      "meshObjects": 11,
+      "strongLibraryCount": 0,
+      "embeddedImages": [],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Characters/FacialPerformances.blend",
+      "sha256": "de44b66799a3ea25a7c2f0af19dd353fcfc3f27d547ed6e540d3b2bd7fb5f5e9",
+      "meshObjects": 14,
+      "strongLibraryCount": 0,
+      "embeddedImages": [],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Characters/HumanFoundation.blend",
+      "sha256": "a714aac58ebcdb2aec30b5e03d811a1f100534ee1945b3634bd6c70c2bd23aec",
+      "meshObjects": 3,
+      "strongLibraryCount": 0,
+      "embeddedImages": [],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Characters/KyotoHost.blend",
+      "sha256": "815e402edec221138af871ef01b85f2cdc9cbe4cf12510783e0e3c333e3a23c1",
+      "meshObjects": 57,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "Cord.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 174996
+        },
+        {
+          "name": "Indigo.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 234567
+        },
+        {
+          "name": "KyoAizome.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 531287
+        },
+        {
+          "name": "KyoAizome_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749580
+        },
+        {
+          "name": "KyoAizome_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoIndigoBinding.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 483746
+        },
+        {
+          "name": "KyoIndigoBinding_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749541
+        },
+        {
+          "name": "KyoIndigoBinding_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoObi.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 577867
+        },
+        {
+          "name": "KyoObi_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749445
+        },
+        {
+          "name": "KyoObi_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoRiceLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 686930
+        },
+        {
+          "name": "KyoRiceLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoRiceLinen_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSeamThread.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 641064
+        },
+        {
+          "name": "KyoSeamThread_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSeamThread_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSellerFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 1423226
+        },
+        {
+          "name": "KyoSellerFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 354192
+        },
+        {
+          "name": "KyoSellerFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 124955
+        },
+        {
+          "name": "KyoSplitHakama.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 495418
+        },
+        {
+          "name": "KyoSplitHakama_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSplitHakama_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyotoCrop.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 191922
+        },
+        {
+          "name": "KyoWashedCloth.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 562047
+        },
+        {
+          "name": "KyoWashedCloth_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoWashedCloth_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "Parchment.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 293463
+        },
+        {
+          "name": "SilverStrand.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 192086
+        },
+        {
+          "name": "Skin.png",
+          "pixels": [
+            1024,
+            3072
+          ],
+          "packedBytes": 3087247
+        },
+        {
+          "name": "WorkshopWorkingHands.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 880314
+        },
+        {
+          "name": "WorkshopWorkingHands_n.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 1382073
+        },
+        {
+          "name": "WorkshopWorkingHands_spec.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 171850
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Characters/KyotoPoet.blend",
+      "sha256": "1b4eb0f55ebe4f33a5a56b8e93a97cf8259dc7e6daae9360fb89e6e81684cce5",
+      "meshObjects": 60,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "Cord.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 174996
+        },
+        {
+          "name": "JourneyCombedHair.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 287081
+        },
+        {
+          "name": "JourneyCombedHair_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 363306
+        },
+        {
+          "name": "JourneyCombedHair_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 84443
+        },
+        {
+          "name": "KyoAizome.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 531287
+        },
+        {
+          "name": "KyoAizome_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749580
+        },
+        {
+          "name": "KyoAizome_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoIndigoBinding.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 483746
+        },
+        {
+          "name": "KyoIndigoBinding_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749541
+        },
+        {
+          "name": "KyoIndigoBinding_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoObi.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 577867
+        },
+        {
+          "name": "KyoObi_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749445
+        },
+        {
+          "name": "KyoObi_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoPoetCotton.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 548854
+        },
+        {
+          "name": "KyoPoetCotton_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749498
+        },
+        {
+          "name": "KyoPoetCotton_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoPoetFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 920143
+        },
+        {
+          "name": "KyoPoetFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 283153
+        },
+        {
+          "name": "KyoPoetFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 84101
+        },
+        {
+          "name": "KyoRiceLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 686930
+        },
+        {
+          "name": "KyoRiceLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoRiceLinen_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSeamThread.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 641064
+        },
+        {
+          "name": "KyoSeamThread_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSeamThread_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSellerFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 1423226
+        },
+        {
+          "name": "KyoSellerFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 354192
+        },
+        {
+          "name": "KyoSellerFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 124955
+        },
+        {
+          "name": "KyoSplitHakama.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 495418
+        },
+        {
+          "name": "KyoSplitHakama_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSplitHakama_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoWashedCloth.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 562047
+        },
+        {
+          "name": "KyoWashedCloth_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoWashedCloth_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "Skin.png",
+          "pixels": [
+            1024,
+            3072
+          ],
+          "packedBytes": 3087247
+        },
+        {
+          "name": "WorkshopWorkingHands.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 880314
+        },
+        {
+          "name": "WorkshopWorkingHands_n.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 1382073
+        },
+        {
+          "name": "WorkshopWorkingHands_spec.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 171850
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Characters/KyotoPorter.blend",
+      "sha256": "fd684f26d51ab81d56fef41f24ad702d51837495e4c374f85f90f111078212b6",
+      "meshObjects": 164,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "Cord.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 174996
+        },
+        {
+          "name": "JourneyCombedHair.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 287081
+        },
+        {
+          "name": "JourneyCombedHair_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 363306
+        },
+        {
+          "name": "JourneyCombedHair_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 84443
+        },
+        {
+          "name": "KyoAizome.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 531287
+        },
+        {
+          "name": "KyoAizome_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749580
+        },
+        {
+          "name": "KyoAizome_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoMossBinding.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 484509
+        },
+        {
+          "name": "KyoMossBinding_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoMossBinding_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoObi.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 577867
+        },
+        {
+          "name": "KyoObi_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749445
+        },
+        {
+          "name": "KyoObi_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoPorterFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 921306
+        },
+        {
+          "name": "KyoPorterFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 290410
+        },
+        {
+          "name": "KyoPorterFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 86102
+        },
+        {
+          "name": "KyoPorterFlax.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 565315
+        },
+        {
+          "name": "KyoPorterFlax_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749558
+        },
+        {
+          "name": "KyoPorterFlax_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoPorterTrousers.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 454929
+        },
+        {
+          "name": "KyoPorterTrousers_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoPorterTrousers_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoRiceLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 686930
+        },
+        {
+          "name": "KyoRiceLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoRiceLinen_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSeamThread.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 641064
+        },
+        {
+          "name": "KyoSeamThread_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSeamThread_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSellerFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 1423226
+        },
+        {
+          "name": "KyoSellerFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 354192
+        },
+        {
+          "name": "KyoSellerFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 124955
+        },
+        {
+          "name": "KyoSplitHakama.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 495418
+        },
+        {
+          "name": "KyoSplitHakama_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSplitHakama_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoWashedCloth.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 562047
+        },
+        {
+          "name": "KyoWashedCloth_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoWashedCloth_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "Skin.png",
+          "pixels": [
+            1024,
+            3072
+          ],
+          "packedBytes": 3087247
+        },
+        {
+          "name": "WorkshopWorkingHands.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 880314
+        },
+        {
+          "name": "WorkshopWorkingHands_n.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 1382073
+        },
+        {
+          "name": "WorkshopWorkingHands_spec.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 171850
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Characters/Stations/AHePick.blend",
+      "sha256": "3cb7809734246c87980508fbd24f39030bd5f8e3dbceaa34f18ef010e620fb8d",
+      "meshObjects": 235,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "AHeBias.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 282813
+        },
+        {
+          "name": "AHeBias_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 614791
+        },
+        {
+          "name": "AHeBias_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 80952
+        },
+        {
+          "name": "AHeFace.png",
+          "pixels": [
+            1536,
+            1506
+          ],
+          "packedBytes": 626474
+        },
+        {
+          "name": "AHeFace_n.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 130590
+        },
+        {
+          "name": "AHeFace_spec.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 47752
+        },
+        {
+          "name": "AHemp.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 222706
+        },
+        {
+          "name": "AHemp_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 352561
+        },
+        {
+          "name": "AHemp_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 78436
+        },
+        {
+          "name": "BaristaTrousers.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 178190
+        },
+        {
+          "name": "ChestnutHair.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 126487
+        },
+        {
+          "name": "ChestnutHairLight.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 152459
+        },
+        {
+          "name": "Cord.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 174996
+        },
+        {
+          "name": "EastBark.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 291679
+        },
+        {
+          "name": "EastBark_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1347005
+        },
+        {
+          "name": "EastClay.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 373266
+        },
+        {
+          "name": "EastClay_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1512774
+        },
+        {
+          "name": "EastMoss.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 334581
+        },
+        {
+          "name": "EastMoss_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1552746
+        },
+        {
+          "name": "EastPineSprays.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1404543
+        },
+        {
+          "name": "EastReed.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 272542
+        },
+        {
+          "name": "EastReed_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1179973
+        },
+        {
+          "name": "EastRoof.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 310226
+        },
+        {
+          "name": "EastRoof_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1433980
+        },
+        {
+          "name": "EastStone.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 373343
+        },
+        {
+          "name": "EastStone_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1479996
+        },
+        {
+          "name": "EastTeaSprigs.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 490663
+        },
+        {
+          "name": "EastTimber.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 259006
+        },
+        {
+          "name": "EastTimber_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1195465
+        },
+        {
+          "name": "EastWall.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 211029
+        },
+        {
+          "name": "EastWall_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 919083
+        },
+        {
+          "name": "JourneyCombedHair.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 287081
+        },
+        {
+          "name": "JourneyCombedHair_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 363306
+        },
+        {
+          "name": "JourneyCombedHair_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 84443
+        },
+        {
+          "name": "KyoAizome.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 531287
+        },
+        {
+          "name": "KyoAizome_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749580
+        },
+        {
+          "name": "KyoAizome_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoIndigoBinding.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 483746
+        },
+        {
+          "name": "KyoIndigoBinding_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749541
+        },
+        {
+          "name": "KyoIndigoBinding_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoObi.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 577867
+        },
+        {
+          "name": "KyoObi_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749445
+        },
+        {
+          "name": "KyoObi_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoRiceLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 686930
+        },
+        {
+          "name": "KyoRiceLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoRiceLinen_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSeamThread.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 641064
+        },
+        {
+          "name": "KyoSeamThread_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSeamThread_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSellerFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 1423226
+        },
+        {
+          "name": "KyoSellerFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 354192
+        },
+        {
+          "name": "KyoSellerFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 124955
+        },
+        {
+          "name": "KyoSplitHakama.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 495418
+        },
+        {
+          "name": "KyoSplitHakama_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSplitHakama_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoWashedCloth.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 562047
+        },
+        {
+          "name": "KyoWashedCloth_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoWashedCloth_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "Skin.png",
+          "pixels": [
+            1024,
+            3072
+          ],
+          "packedBytes": 3087247
+        },
+        {
+          "name": "TeaInnFlax.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 245513
+        },
+        {
+          "name": "TeaInnFlax_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 352344
+        },
+        {
+          "name": "TeaInnFlax_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 78218
+        },
+        {
+          "name": "WorkshopWorkingHands.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 880314
+        },
+        {
+          "name": "WorkshopWorkingHands_n.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 1382073
+        },
+        {
+          "name": "WorkshopWorkingHands_spec.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 171850
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": [
+        {
+          "sourceMember": "Production/HistoricalRooms/garden.blend",
+          "localDatablocks": 98
+        },
+        {
+          "sourceMember": "Delivery/OverlapWork/M-FittedFinal/ColourStudies/AHePick.blend",
+          "localDatablocks": 9
+        },
+        {
+          "sourceMember": "Production/Science/TeaBud.blend",
+          "localDatablocks": 108
+        }
+      ]
+    },
+    {
+      "source": "Production/Characters/Stations/HuishanCompanion.blend",
+      "sha256": "137a868d392add8f6543693d6219c76adb452a303b524f21212ff31011f48400",
+      "meshObjects": 63,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "HuishanBrocade.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 236728
+        },
+        {
+          "name": "HuishanBrocade_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 593214
+        },
+        {
+          "name": "HuishanBrocade_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 63824
+        },
+        {
+          "name": "HuishanPainterFace.png",
+          "pixels": [
+            1536,
+            1506
+          ],
+          "packedBytes": 772209
+        },
+        {
+          "name": "HuishanPainterFace_n.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 151042
+        },
+        {
+          "name": "HuishanPainterFace_spec.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 46476
+        },
+        {
+          "name": "HuishanSilk.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 252804
+        },
+        {
+          "name": "HuishanSilk_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 352219
+        },
+        {
+          "name": "HuishanSilk_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 53910
+        },
+        {
+          "name": "JourneyCombedHair.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 287081
+        },
+        {
+          "name": "JourneyCombedHair_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 363306
+        },
+        {
+          "name": "JourneyCombedHair_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 84443
+        },
+        {
+          "name": "KyoAizome.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 531287
+        },
+        {
+          "name": "KyoAizome_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749580
+        },
+        {
+          "name": "KyoAizome_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoObi.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 577867
+        },
+        {
+          "name": "KyoObi_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749445
+        },
+        {
+          "name": "KyoObi_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoRiceLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 686930
+        },
+        {
+          "name": "KyoRiceLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoRiceLinen_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSeamThread.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 641064
+        },
+        {
+          "name": "KyoSeamThread_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSeamThread_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSellerFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 1423226
+        },
+        {
+          "name": "KyoSellerFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 354192
+        },
+        {
+          "name": "KyoSellerFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 124955
+        },
+        {
+          "name": "KyoSplitHakama.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 495418
+        },
+        {
+          "name": "KyoSplitHakama_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSplitHakama_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoWashedCloth.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 562047
+        },
+        {
+          "name": "KyoWashedCloth_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoWashedCloth_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "Skin.png",
+          "pixels": [
+            1024,
+            3072
+          ],
+          "packedBytes": 3087247
+        },
+        {
+          "name": "WorkshopWorkingHands.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 880314
+        },
+        {
+          "name": "WorkshopWorkingHands_n.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 1382073
+        },
+        {
+          "name": "WorkshopWorkingHands_spec.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 171850
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Characters/Stations/LondonCompanion.blend",
+      "sha256": "58909cd8cf67652ea857f3f61387e21f9f8a39dd28dff0ba9a9ee6992bbc1ac6",
+      "meshObjects": 39,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "BookGoldBraid.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 250101
+        },
+        {
+          "name": "BookGoldBraid_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 593257
+        },
+        {
+          "name": "BookGoldBraid_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 64109
+        },
+        {
+          "name": "ChestnutHairLight.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 152459
+        },
+        {
+          "name": "Cord.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 174996
+        },
+        {
+          "name": "KnitStocking.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 262850
+        },
+        {
+          "name": "KyoAizome.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 531287
+        },
+        {
+          "name": "KyoAizome_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749580
+        },
+        {
+          "name": "KyoAizome_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoIndigoBinding.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 483746
+        },
+        {
+          "name": "KyoIndigoBinding_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749541
+        },
+        {
+          "name": "KyoIndigoBinding_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoObi.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 577867
+        },
+        {
+          "name": "KyoObi_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749445
+        },
+        {
+          "name": "KyoObi_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoRiceLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 686930
+        },
+        {
+          "name": "KyoRiceLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoRiceLinen_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSeamThread.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 641064
+        },
+        {
+          "name": "KyoSeamThread_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSeamThread_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSellerFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 1423226
+        },
+        {
+          "name": "KyoSellerFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 354192
+        },
+        {
+          "name": "KyoSellerFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 124955
+        },
+        {
+          "name": "KyoSplitHakama.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 495418
+        },
+        {
+          "name": "KyoSplitHakama_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSplitHakama_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoWashedCloth.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 562047
+        },
+        {
+          "name": "KyoWashedCloth_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoWashedCloth_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "LondonCompanionFace.png",
+          "pixels": [
+            1536,
+            1506
+          ],
+          "packedBytes": 1006379
+        },
+        {
+          "name": "LondonCompanionFace_n.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 201197
+        },
+        {
+          "name": "LondonCompanionFace_spec.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 71161
+        },
+        {
+          "name": "LondonPowderWig.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 204963
+        },
+        {
+          "name": "LondonPowderWig_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 345658
+        },
+        {
+          "name": "LondonPowderWig_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 58983
+        },
+        {
+          "name": "PowderedChestnut.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 173575
+        },
+        {
+          "name": "ReaderMadderWool.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 226587
+        },
+        {
+          "name": "ReaderMadderWool_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 614555
+        },
+        {
+          "name": "ReaderMadderWool_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 80404
+        },
+        {
+          "name": "Skin.png",
+          "pixels": [
+            1024,
+            3072
+          ],
+          "packedBytes": 3087247
+        },
+        {
+          "name": "UnbleachedLinen.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 282942
+        },
+        {
+          "name": "WoolBreeches.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 213795
+        },
+        {
+          "name": "WorkshopWorkingHands.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 880314
+        },
+        {
+          "name": "WorkshopWorkingHands_n.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 1382073
+        },
+        {
+          "name": "WorkshopWorkingHands_spec.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 171850
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Characters/Stations/LondonKeeperPour.blend",
+      "sha256": "f1a99434a3aed24faa01e308e438bcf85079ffb433909381f67d125467741fe8",
+      "meshObjects": 512,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "ChestnutHairLight.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 152459
+        },
+        {
+          "name": "CoffeeEtching.png",
+          "pixels": [
+            768,
+            512
+          ],
+          "packedBytes": 265168
+        },
+        {
+          "name": "Cord.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 174996
+        },
+        {
+          "name": "FrenchPolish.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1069428
+        },
+        {
+          "name": "JourneyCombedHair.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 287081
+        },
+        {
+          "name": "JourneyCombedHair_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 363306
+        },
+        {
+          "name": "JourneyCombedHair_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 84443
+        },
+        {
+          "name": "KeeperCapLinen.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 281488
+        },
+        {
+          "name": "KeeperCapLinen_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 352236
+        },
+        {
+          "name": "KeeperCapLinen_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 78045
+        },
+        {
+          "name": "KeeperHair.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 147300
+        },
+        {
+          "name": "KeeperSerge.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 240710
+        },
+        {
+          "name": "KeeperSerge_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 614623
+        },
+        {
+          "name": "KeeperSerge_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 80458
+        },
+        {
+          "name": "KnitStocking.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 262850
+        },
+        {
+          "name": "KyoAizome.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 531287
+        },
+        {
+          "name": "KyoAizome_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749580
+        },
+        {
+          "name": "KyoAizome_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoIndigoBinding.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 483746
+        },
+        {
+          "name": "KyoIndigoBinding_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749541
+        },
+        {
+          "name": "KyoIndigoBinding_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoObi.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 577867
+        },
+        {
+          "name": "KyoObi_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749445
+        },
+        {
+          "name": "KyoObi_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoRiceLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 686930
+        },
+        {
+          "name": "KyoRiceLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoRiceLinen_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSeamThread.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 641064
+        },
+        {
+          "name": "KyoSeamThread_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSeamThread_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSellerFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 1423226
+        },
+        {
+          "name": "KyoSellerFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 354192
+        },
+        {
+          "name": "KyoSellerFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 124955
+        },
+        {
+          "name": "KyoSplitHakama.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 495418
+        },
+        {
+          "name": "KyoSplitHakama_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSplitHakama_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoWashedCloth.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 562047
+        },
+        {
+          "name": "KyoWashedCloth_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoWashedCloth_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "LinenApron.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 266669
+        },
+        {
+          "name": "LondonKeeperFace.png",
+          "pixels": [
+            1536,
+            1506
+          ],
+          "packedBytes": 606570
+        },
+        {
+          "name": "LondonKeeperFace_n.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 129124
+        },
+        {
+          "name": "LondonKeeperFace_spec.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 44781
+        },
+        {
+          "name": "PubElm.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1345844
+        },
+        {
+          "name": "Skin.png",
+          "pixels": [
+            1024,
+            3072
+          ],
+          "packedBytes": 3087247
+        },
+        {
+          "name": "UnbleachedLinen.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 282942
+        },
+        {
+          "name": "VellumBroadside.png",
+          "pixels": [
+            768,
+            1024
+          ],
+          "packedBytes": 552540
+        },
+        {
+          "name": "WoolBreeches.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 213795
+        },
+        {
+          "name": "WorkshopWorkingHands.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 880314
+        },
+        {
+          "name": "WorkshopWorkingHands_n.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 1382073
+        },
+        {
+          "name": "WorkshopWorkingHands_spec.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 171850
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": [
+        {
+          "sourceMember": "Production/HistoricalRooms/londonCoffee.blend",
+          "localDatablocks": 493
+        }
+      ]
+    },
+    {
+      "source": "Production/Characters/Stations/LondonReaderPost.blend",
+      "sha256": "e325d2c0dc8b3db1dce5c7916a1047f52fa08d6eaa99a70052888fa980166ca0",
+      "meshObjects": 472,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "BookGoldBraid.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 250101
+        },
+        {
+          "name": "BookGoldBraid_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 593257
+        },
+        {
+          "name": "BookGoldBraid_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 64109
+        },
+        {
+          "name": "ChestnutHair.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 126487
+        },
+        {
+          "name": "ChestnutHairLight.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 152459
+        },
+        {
+          "name": "CoffeeEtching.png",
+          "pixels": [
+            768,
+            512
+          ],
+          "packedBytes": 265168
+        },
+        {
+          "name": "Cord.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 174996
+        },
+        {
+          "name": "FrenchPolish.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1069428
+        },
+        {
+          "name": "KnitStocking.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 262850
+        },
+        {
+          "name": "KyoAizome.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 531287
+        },
+        {
+          "name": "KyoAizome_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749580
+        },
+        {
+          "name": "KyoAizome_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoIndigoBinding.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 483746
+        },
+        {
+          "name": "KyoIndigoBinding_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749541
+        },
+        {
+          "name": "KyoIndigoBinding_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoObi.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 577867
+        },
+        {
+          "name": "KyoObi_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749445
+        },
+        {
+          "name": "KyoObi_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoRiceLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 686930
+        },
+        {
+          "name": "KyoRiceLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoRiceLinen_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSeamThread.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 641064
+        },
+        {
+          "name": "KyoSeamThread_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSeamThread_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSellerFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 1423226
+        },
+        {
+          "name": "KyoSellerFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 354192
+        },
+        {
+          "name": "KyoSellerFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 124955
+        },
+        {
+          "name": "KyoSplitHakama.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 495418
+        },
+        {
+          "name": "KyoSplitHakama_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSplitHakama_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoWashedCloth.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 562047
+        },
+        {
+          "name": "KyoWashedCloth_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoWashedCloth_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "LondonChestnutWig.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 165093
+        },
+        {
+          "name": "LondonChestnutWig_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 345813
+        },
+        {
+          "name": "LondonChestnutWig_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 59318
+        },
+        {
+          "name": "LondonReaderFace.png",
+          "pixels": [
+            1536,
+            1506
+          ],
+          "packedBytes": 767510
+        },
+        {
+          "name": "LondonReaderFace_n.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 149708
+        },
+        {
+          "name": "LondonReaderFace_spec.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 45928
+        },
+        {
+          "name": "PubElm.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1345844
+        },
+        {
+          "name": "ReaderStormWool.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 222965
+        },
+        {
+          "name": "ReaderStormWool_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 614757
+        },
+        {
+          "name": "ReaderStormWool_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 80975
+        },
+        {
+          "name": "Skin.png",
+          "pixels": [
+            1024,
+            3072
+          ],
+          "packedBytes": 3087247
+        },
+        {
+          "name": "UnbleachedLinen.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 282942
+        },
+        {
+          "name": "VellumBroadside.png",
+          "pixels": [
+            768,
+            1024
+          ],
+          "packedBytes": 552540
+        },
+        {
+          "name": "WoolBreeches.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 213795
+        },
+        {
+          "name": "WorkshopWorkingHands.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 880314
+        },
+        {
+          "name": "WorkshopWorkingHands_n.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 1382073
+        },
+        {
+          "name": "WorkshopWorkingHands_spec.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 171850
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": [
+        {
+          "sourceMember": "Production/HistoricalRooms/londonCoffee.blend",
+          "localDatablocks": 489
+        }
+      ]
+    },
+    {
+      "source": "Production/Characters/Stations/MilanBaristaLock.blend",
+      "sha256": "cf2de88e01845d46d557749d0aca9b7a1ad6378fdb6645e1f7265a2476dbfbf2",
+      "meshObjects": 361,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "BarGraniglia.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 2319284
+        },
+        {
+          "name": "BaristaTrousers.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 178190
+        },
+        {
+          "name": "ChestnutHair.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 126487
+        },
+        {
+          "name": "ChestnutHairLight.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 152459
+        },
+        {
+          "name": "Cord.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 174996
+        },
+        {
+          "name": "CounterMarble.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1217946
+        },
+        {
+          "name": "CounterTowel.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 300615
+        },
+        {
+          "name": "CounterTowel_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 512410
+        },
+        {
+          "name": "CounterTowel_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 87081
+        },
+        {
+          "name": "EnamelDial.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 195382
+        },
+        {
+          "name": "FirFloor.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1302965
+        },
+        {
+          "name": "FrenchPolish.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1069428
+        },
+        {
+          "name": "KyoAizome.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 531287
+        },
+        {
+          "name": "KyoAizome_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749580
+        },
+        {
+          "name": "KyoAizome_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoIndigoBinding.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 483746
+        },
+        {
+          "name": "KyoIndigoBinding_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749541
+        },
+        {
+          "name": "KyoIndigoBinding_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoObi.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 577867
+        },
+        {
+          "name": "KyoObi_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749445
+        },
+        {
+          "name": "KyoObi_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoRiceLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 686930
+        },
+        {
+          "name": "KyoRiceLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoRiceLinen_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSeamThread.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 641064
+        },
+        {
+          "name": "KyoSeamThread_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSeamThread_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSellerFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 1423226
+        },
+        {
+          "name": "KyoSellerFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 354192
+        },
+        {
+          "name": "KyoSellerFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 124955
+        },
+        {
+          "name": "KyoSplitHakama.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 495418
+        },
+        {
+          "name": "KyoSplitHakama_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSplitHakama_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoWashedCloth.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 562047
+        },
+        {
+          "name": "KyoWashedCloth_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoWashedCloth_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "LondonChestnutWig.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 165093
+        },
+        {
+          "name": "LondonChestnutWig_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 345813
+        },
+        {
+          "name": "LondonChestnutWig_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 59318
+        },
+        {
+          "name": "MilanBaristaFace.png",
+          "pixels": [
+            1536,
+            1506
+          ],
+          "packedBytes": 625516
+        },
+        {
+          "name": "MilanBaristaFace_n.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 130590
+        },
+        {
+          "name": "MilanBaristaFace_spec.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 47038
+        },
+        {
+          "name": "MilanCafeFascia.png",
+          "pixels": [
+            1024,
+            256
+          ],
+          "packedBytes": 185113
+        },
+        {
+          "name": "MilanDrill.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 234798
+        },
+        {
+          "name": "MilanDrill_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 614664
+        },
+        {
+          "name": "MilanDrill_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 81060
+        },
+        {
+          "name": "MilanHerringbone.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 320282
+        },
+        {
+          "name": "MilanHerringbone_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 654103
+        },
+        {
+          "name": "MilanHerringbone_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 91510
+        },
+        {
+          "name": "Skin.png",
+          "pixels": [
+            1024,
+            3072
+          ],
+          "packedBytes": 3087247
+        },
+        {
+          "name": "WorkshopWorkingHands.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 880314
+        },
+        {
+          "name": "WorkshopWorkingHands_n.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 1382073
+        },
+        {
+          "name": "WorkshopWorkingHands_spec.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 171850
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": [
+        {
+          "sourceMember": "Production/HistoricalRooms/milan.blend",
+          "localDatablocks": 343
+        }
+      ]
+    },
+    {
+      "source": "Production/Characters/Stations/Observer.blend",
+      "sha256": "ab1dae838003d0b63e69fb7d94431f1b76e48f0e24191298aac1b6ce66b59dbd",
+      "meshObjects": 77,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "BaristaTrousers.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 178190
+        },
+        {
+          "name": "ChestnutHair.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 126487
+        },
+        {
+          "name": "ChestnutHairLight.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 152459
+        },
+        {
+          "name": "Cord.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 174996
+        },
+        {
+          "name": "CounterShirt.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 240880
+        },
+        {
+          "name": "JourneyCombedHair.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 287081
+        },
+        {
+          "name": "JourneyCombedHair_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 363306
+        },
+        {
+          "name": "JourneyCombedHair_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 84443
+        },
+        {
+          "name": "JourneyDarkCanvas.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 537468
+        },
+        {
+          "name": "JourneyDarkCanvas_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "JourneyDarkCanvas_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "JourneyFieldCanvas.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 618933
+        },
+        {
+          "name": "JourneyFieldCanvas_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "JourneyFieldCanvas_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "JourneyObserverFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 901760
+        },
+        {
+          "name": "JourneyObserverFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 283775
+        },
+        {
+          "name": "JourneyObserverFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 84136
+        },
+        {
+          "name": "KyoAizome.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 531287
+        },
+        {
+          "name": "KyoAizome_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749580
+        },
+        {
+          "name": "KyoAizome_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoIndigoBinding.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 483746
+        },
+        {
+          "name": "KyoIndigoBinding_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749541
+        },
+        {
+          "name": "KyoIndigoBinding_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoObi.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 577867
+        },
+        {
+          "name": "KyoObi_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749445
+        },
+        {
+          "name": "KyoObi_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoRiceLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 686930
+        },
+        {
+          "name": "KyoRiceLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoRiceLinen_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSeamThread.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 641064
+        },
+        {
+          "name": "KyoSeamThread_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSeamThread_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSellerFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 1423226
+        },
+        {
+          "name": "KyoSellerFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 354192
+        },
+        {
+          "name": "KyoSellerFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 124955
+        },
+        {
+          "name": "KyoSplitHakama.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 495418
+        },
+        {
+          "name": "KyoSplitHakama_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSplitHakama_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoWashedCloth.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 562047
+        },
+        {
+          "name": "KyoWashedCloth_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoWashedCloth_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "Skin.png",
+          "pixels": [
+            1024,
+            3072
+          ],
+          "packedBytes": 3087247
+        },
+        {
+          "name": "TravellerOchreCanvas.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 253409
+        },
+        {
+          "name": "WorkshopWorkingHands.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 880314
+        },
+        {
+          "name": "WorkshopWorkingHands_n.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 1382073
+        },
+        {
+          "name": "WorkshopWorkingHands_spec.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 171850
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Characters/Stations/SeattleBarista.blend",
+      "sha256": "e70f4a60bd1d09d323966c3c03647a64d49ea28a60fc8b2c029ebeac6aefe0c2",
+      "meshObjects": 68,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "BaristaTrousers.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 178190
+        },
+        {
+          "name": "CafeChambray.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 239608
+        },
+        {
+          "name": "CafeChambray_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 352348
+        },
+        {
+          "name": "CafeChambray_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 78992
+        },
+        {
+          "name": "ChestnutHair.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 126487
+        },
+        {
+          "name": "ChestnutHairLight.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 152459
+        },
+        {
+          "name": "Cord.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 174996
+        },
+        {
+          "name": "CounterTowel.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 300615
+        },
+        {
+          "name": "CounterTowel_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 512410
+        },
+        {
+          "name": "CounterTowel_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 87081
+        },
+        {
+          "name": "FirDenim.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 228110
+        },
+        {
+          "name": "FirDenim_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 614877
+        },
+        {
+          "name": "FirDenim_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 80476
+        },
+        {
+          "name": "JourneyCombedHair.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 287081
+        },
+        {
+          "name": "JourneyCombedHair_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 363306
+        },
+        {
+          "name": "JourneyCombedHair_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 84443
+        },
+        {
+          "name": "KyoAizome.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 531287
+        },
+        {
+          "name": "KyoAizome_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749580
+        },
+        {
+          "name": "KyoAizome_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoIndigoBinding.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 483746
+        },
+        {
+          "name": "KyoIndigoBinding_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749541
+        },
+        {
+          "name": "KyoIndigoBinding_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoObi.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 577867
+        },
+        {
+          "name": "KyoObi_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749445
+        },
+        {
+          "name": "KyoObi_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoRiceLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 686930
+        },
+        {
+          "name": "KyoRiceLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoRiceLinen_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSeamThread.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 641064
+        },
+        {
+          "name": "KyoSeamThread_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSeamThread_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSellerFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 1423226
+        },
+        {
+          "name": "KyoSellerFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 354192
+        },
+        {
+          "name": "KyoSellerFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 124955
+        },
+        {
+          "name": "KyoSplitHakama.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 495418
+        },
+        {
+          "name": "KyoSplitHakama_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSplitHakama_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoWashedCloth.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 562047
+        },
+        {
+          "name": "KyoWashedCloth_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoWashedCloth_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "SeattleBaristaFace.png",
+          "pixels": [
+            1536,
+            1506
+          ],
+          "packedBytes": 620880
+        },
+        {
+          "name": "SeattleBaristaFace_n.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 132549
+        },
+        {
+          "name": "SeattleBaristaFace_spec.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 45645
+        },
+        {
+          "name": "Skin.png",
+          "pixels": [
+            1024,
+            3072
+          ],
+          "packedBytes": 3087247
+        },
+        {
+          "name": "WorkshopWorkingHands.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 880314
+        },
+        {
+          "name": "WorkshopWorkingHands_n.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 1382073
+        },
+        {
+          "name": "WorkshopWorkingHands_spec.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 171850
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Characters/Stations/SeattleGuest.blend",
+      "sha256": "37d2fb35e577f46fdf4084d9f177309950d288e3279ed113febd3469f5da385c",
+      "meshObjects": 72,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "BaristaTrousers.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 178190
+        },
+        {
+          "name": "ChestnutHair.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 126487
+        },
+        {
+          "name": "ChestnutHairLight.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 152459
+        },
+        {
+          "name": "Cord.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 174996
+        },
+        {
+          "name": "KyoAizome.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 531287
+        },
+        {
+          "name": "KyoAizome_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749580
+        },
+        {
+          "name": "KyoAizome_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoIndigoBinding.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 483746
+        },
+        {
+          "name": "KyoIndigoBinding_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749541
+        },
+        {
+          "name": "KyoIndigoBinding_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoObi.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 577867
+        },
+        {
+          "name": "KyoObi_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749445
+        },
+        {
+          "name": "KyoObi_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoRiceLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 686930
+        },
+        {
+          "name": "KyoRiceLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoRiceLinen_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSeamThread.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 641064
+        },
+        {
+          "name": "KyoSeamThread_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSeamThread_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSellerFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 1423226
+        },
+        {
+          "name": "KyoSellerFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 354192
+        },
+        {
+          "name": "KyoSellerFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 124955
+        },
+        {
+          "name": "KyoSplitHakama.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 495418
+        },
+        {
+          "name": "KyoSplitHakama_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSplitHakama_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoWashedCloth.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 562047
+        },
+        {
+          "name": "KyoWashedCloth_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoWashedCloth_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "LondonChestnutWig.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 165093
+        },
+        {
+          "name": "LondonChestnutWig_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 345813
+        },
+        {
+          "name": "LondonChestnutWig_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 59318
+        },
+        {
+          "name": "SeattleGuestFace.png",
+          "pixels": [
+            1536,
+            1506
+          ],
+          "packedBytes": 592580
+        },
+        {
+          "name": "SeattleGuestFace_n.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 124142
+        },
+        {
+          "name": "SeattleGuestFace_spec.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 44362
+        },
+        {
+          "name": "SeattlePurl.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 210075
+        },
+        {
+          "name": "SeattlePurl_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 458073
+        },
+        {
+          "name": "SeattlePurl_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 78221
+        },
+        {
+          "name": "SeattleWale.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 228857
+        },
+        {
+          "name": "SeattleWale_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 458254
+        },
+        {
+          "name": "SeattleWale_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 78685
+        },
+        {
+          "name": "Skin.png",
+          "pixels": [
+            1024,
+            3072
+          ],
+          "packedBytes": 3087247
+        },
+        {
+          "name": "WorkshopWorkingHands.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 880314
+        },
+        {
+          "name": "WorkshopWorkingHands_n.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 1382073
+        },
+        {
+          "name": "WorkshopWorkingHands_spec.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 171850
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Characters/Stations/TeaInnMerchant.blend",
+      "sha256": "de3b80977fc4c97307186e376fb0dee38b196d66a6a8d4d62894e60172dc2ace",
+      "meshObjects": 36,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "JourneyCombedHair.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 287081
+        },
+        {
+          "name": "JourneyCombedHair_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 363306
+        },
+        {
+          "name": "JourneyCombedHair_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 84443
+        },
+        {
+          "name": "KyoAizome.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 531287
+        },
+        {
+          "name": "KyoAizome_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749580
+        },
+        {
+          "name": "KyoAizome_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoObi.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 577867
+        },
+        {
+          "name": "KyoObi_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749445
+        },
+        {
+          "name": "KyoObi_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoRiceLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 686930
+        },
+        {
+          "name": "KyoRiceLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoRiceLinen_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSeamThread.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 641064
+        },
+        {
+          "name": "KyoSeamThread_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSeamThread_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSellerFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 1423226
+        },
+        {
+          "name": "KyoSellerFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 354192
+        },
+        {
+          "name": "KyoSellerFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 124955
+        },
+        {
+          "name": "KyoSplitHakama.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 495418
+        },
+        {
+          "name": "KyoSplitHakama_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSplitHakama_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoWashedCloth.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 562047
+        },
+        {
+          "name": "KyoWashedCloth_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoWashedCloth_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "Skin.png",
+          "pixels": [
+            1024,
+            3072
+          ],
+          "packedBytes": 3087247
+        },
+        {
+          "name": "TeaInnBinding.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 236523
+        },
+        {
+          "name": "TeaInnBinding_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 614773
+        },
+        {
+          "name": "TeaInnBinding_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 81032
+        },
+        {
+          "name": "TeaInnFlax.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 245513
+        },
+        {
+          "name": "TeaInnFlax_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 352344
+        },
+        {
+          "name": "TeaInnFlax_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 78218
+        },
+        {
+          "name": "TeaInnHostFace.png",
+          "pixels": [
+            1536,
+            1506
+          ],
+          "packedBytes": 640099
+        },
+        {
+          "name": "TeaInnHostFace_n.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 139614
+        },
+        {
+          "name": "TeaInnHostFace_spec.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 45459
+        },
+        {
+          "name": "WorkshopWorkingHands.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 880314
+        },
+        {
+          "name": "WorkshopWorkingHands_n.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 1382073
+        },
+        {
+          "name": "WorkshopWorkingHands_spec.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 171850
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Characters/Stations/TeaMakerRoast.blend",
+      "sha256": "4ec4dce6f768fec2f3794b4292e5e8e908bc26a965d00f4146d8aebcb4a7ee15",
+      "meshObjects": 126,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "AHeBias.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 282813
+        },
+        {
+          "name": "AHeBias_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 614791
+        },
+        {
+          "name": "AHeBias_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 80952
+        },
+        {
+          "name": "BaristaTrousers.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 178190
+        },
+        {
+          "name": "ChestnutHair.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 126487
+        },
+        {
+          "name": "ChestnutHairLight.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 152459
+        },
+        {
+          "name": "Cord.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 174996
+        },
+        {
+          "name": "EastBark.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 291679
+        },
+        {
+          "name": "EastBark_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1347005
+        },
+        {
+          "name": "EastClay.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 373266
+        },
+        {
+          "name": "EastClay_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1512774
+        },
+        {
+          "name": "EastMoss.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 334581
+        },
+        {
+          "name": "EastMoss_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1552746
+        },
+        {
+          "name": "EastPineSprays.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1404543
+        },
+        {
+          "name": "EastReed.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 272542
+        },
+        {
+          "name": "EastReed_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1179973
+        },
+        {
+          "name": "EastRoof.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 310226
+        },
+        {
+          "name": "EastRoof_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1433980
+        },
+        {
+          "name": "EastStone.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 373343
+        },
+        {
+          "name": "EastStone_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1479996
+        },
+        {
+          "name": "EastTeaSprigs.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 490663
+        },
+        {
+          "name": "EastTimber.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 259006
+        },
+        {
+          "name": "EastTimber_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1195465
+        },
+        {
+          "name": "EastWall.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 211029
+        },
+        {
+          "name": "EastWall_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 919083
+        },
+        {
+          "name": "JiangnanMakerFace.png",
+          "pixels": [
+            1536,
+            1506
+          ],
+          "packedBytes": 619331
+        },
+        {
+          "name": "JiangnanMakerFace_n.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 134006
+        },
+        {
+          "name": "JiangnanMakerFace_spec.png",
+          "pixels": [
+            768,
+            753
+          ],
+          "packedBytes": 45621
+        },
+        {
+          "name": "JourneyCombedHair.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 287081
+        },
+        {
+          "name": "JourneyCombedHair_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 363306
+        },
+        {
+          "name": "JourneyCombedHair_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 84443
+        },
+        {
+          "name": "KyoAizome.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 531287
+        },
+        {
+          "name": "KyoAizome_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749580
+        },
+        {
+          "name": "KyoAizome_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoIndigoBinding.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 483746
+        },
+        {
+          "name": "KyoIndigoBinding_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749541
+        },
+        {
+          "name": "KyoIndigoBinding_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoObi.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 577867
+        },
+        {
+          "name": "KyoObi_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749445
+        },
+        {
+          "name": "KyoObi_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoRiceLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 686930
+        },
+        {
+          "name": "KyoRiceLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoRiceLinen_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSeamThread.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 641064
+        },
+        {
+          "name": "KyoSeamThread_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSeamThread_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSellerFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 1423226
+        },
+        {
+          "name": "KyoSellerFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 354192
+        },
+        {
+          "name": "KyoSellerFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 124955
+        },
+        {
+          "name": "KyoSplitHakama.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 495418
+        },
+        {
+          "name": "KyoSplitHakama_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSplitHakama_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoWashedCloth.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 562047
+        },
+        {
+          "name": "KyoWashedCloth_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoWashedCloth_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "PondFlax.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 255424
+        },
+        {
+          "name": "RoastBinding.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 235008
+        },
+        {
+          "name": "RoastBinding_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 614821
+        },
+        {
+          "name": "RoastBinding_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 81291
+        },
+        {
+          "name": "RoastRamie.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 254954
+        },
+        {
+          "name": "RoastRamie_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 352456
+        },
+        {
+          "name": "RoastRamie_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 77446
+        },
+        {
+          "name": "Skin.png",
+          "pixels": [
+            1024,
+            3072
+          ],
+          "packedBytes": 3087247
+        },
+        {
+          "name": "TeaInnFlax.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 245513
+        },
+        {
+          "name": "TeaInnFlax_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 352344
+        },
+        {
+          "name": "TeaInnFlax_spec.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 78218
+        },
+        {
+          "name": "WorkshopWorkingHands.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 880314
+        },
+        {
+          "name": "WorkshopWorkingHands_n.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 1382073
+        },
+        {
+          "name": "WorkshopWorkingHands_spec.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 171850
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": [
+        {
+          "sourceMember": "Delivery/OverlapWork/M-FittedFinal/ColourStudies/TeaMakerRoast.blend",
+          "localDatablocks": 12
+        },
+        {
+          "sourceMember": "Production/HistoricalRooms/garden.blend",
+          "localDatablocks": 98
+        }
+      ]
+    },
+    {
+      "source": "Production/Characters/WomanFoundation.blend",
+      "sha256": "8891852364b2c5f27b0e444cc2bf149ec711f0a9493d72489e3a463bd78e0d40",
+      "meshObjects": 1,
+      "strongLibraryCount": 0,
+      "embeddedImages": [],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/HarvestCarry/HarvestCarry.blend",
+      "sha256": "0872c5866aed6bf1d30ff6363fada510136d8caec2b6e4d909fe2eb7ba153fcd",
+      "meshObjects": 56,
+      "strongLibraryCount": 0,
+      "embeddedImages": [],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/HistoricalRooms/garden.blend",
+      "sha256": "bd4bca9b7ddb06561522a244dbba1a68b7ec9c7eb1a5d8546a87f8de522fdcda",
+      "meshObjects": 66,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "EastBark.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 291679
+        },
+        {
+          "name": "EastBark_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1347005
+        },
+        {
+          "name": "EastClay.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 373266
+        },
+        {
+          "name": "EastClay_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1512774
+        },
+        {
+          "name": "EastLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 279093
+        },
+        {
+          "name": "EastLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 967988
+        },
+        {
+          "name": "EastMoss.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 334581
+        },
+        {
+          "name": "EastMoss_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1552746
+        },
+        {
+          "name": "EastPineSprays.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1404543
+        },
+        {
+          "name": "EastReed.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 272542
+        },
+        {
+          "name": "EastReed_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1179973
+        },
+        {
+          "name": "EastRoof.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 310226
+        },
+        {
+          "name": "EastRoof_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1433980
+        },
+        {
+          "name": "EastStone.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 373343
+        },
+        {
+          "name": "EastStone_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1479996
+        },
+        {
+          "name": "EastTeaSprigs.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 490663
+        },
+        {
+          "name": "EastTimber.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 259006
+        },
+        {
+          "name": "EastTimber_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1195465
+        },
+        {
+          "name": "EastWall.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 211029
+        },
+        {
+          "name": "EastWall_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 919083
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/HistoricalRooms/londonCoffee.blend",
+      "sha256": "a7e3b7e9286e527687e612bf83ed825390a40978667ffc9f079e50feba2a6280",
+      "meshObjects": 437,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "BarGraniglia.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 2319284
+        },
+        {
+          "name": "CoffeeEtching.png",
+          "pixels": [
+            768,
+            512
+          ],
+          "packedBytes": 265168
+        },
+        {
+          "name": "CounterMarble.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1217946
+        },
+        {
+          "name": "EnamelDial.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 195382
+        },
+        {
+          "name": "EspressoRoastLabel.png",
+          "pixels": [
+            320,
+            354
+          ],
+          "packedBytes": 75544
+        },
+        {
+          "name": "FilterRoastLabel.png",
+          "pixels": [
+            320,
+            354
+          ],
+          "packedBytes": 72699
+        },
+        {
+          "name": "FirFloor.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1302965
+        },
+        {
+          "name": "FrenchPolish.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1069428
+        },
+        {
+          "name": "HouseRoastLabel.png",
+          "pixels": [
+            320,
+            354
+          ],
+          "packedBytes": 73772
+        },
+        {
+          "name": "MilanCafeFascia.png",
+          "pixels": [
+            1024,
+            256
+          ],
+          "packedBytes": 185113
+        },
+        {
+          "name": "OxbloodLeather.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 2039308
+        },
+        {
+          "name": "PubElm.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1345844
+        },
+        {
+          "name": "SeattlePriceCard.png",
+          "pixels": [
+            640,
+            960
+          ],
+          "packedBytes": 462802
+        },
+        {
+          "name": "VellumBroadside.png",
+          "pixels": [
+            768,
+            1024
+          ],
+          "packedBytes": 552540
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/HistoricalRooms/milan.blend",
+      "sha256": "5f921145e8a3b731f99aea362efe134334c32f88163a1bfc82b9e1b132ad3ce1",
+      "meshObjects": 284,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "BarGraniglia.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 2319284
+        },
+        {
+          "name": "CoffeeEtching.png",
+          "pixels": [
+            768,
+            512
+          ],
+          "packedBytes": 265168
+        },
+        {
+          "name": "CounterMarble.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1217946
+        },
+        {
+          "name": "EnamelDial.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 195382
+        },
+        {
+          "name": "EspressoRoastLabel.png",
+          "pixels": [
+            320,
+            354
+          ],
+          "packedBytes": 75544
+        },
+        {
+          "name": "FilterRoastLabel.png",
+          "pixels": [
+            320,
+            354
+          ],
+          "packedBytes": 72699
+        },
+        {
+          "name": "FirFloor.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1302965
+        },
+        {
+          "name": "FrenchPolish.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1069428
+        },
+        {
+          "name": "HouseRoastLabel.png",
+          "pixels": [
+            320,
+            354
+          ],
+          "packedBytes": 73772
+        },
+        {
+          "name": "MilanCafeFascia.png",
+          "pixels": [
+            1024,
+            256
+          ],
+          "packedBytes": 185113
+        },
+        {
+          "name": "OxbloodLeather.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 2039308
+        },
+        {
+          "name": "PubElm.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1345844
+        },
+        {
+          "name": "SeattlePriceCard.png",
+          "pixels": [
+            640,
+            960
+          ],
+          "packedBytes": 462802
+        },
+        {
+          "name": "VellumBroadside.png",
+          "pixels": [
+            768,
+            1024
+          ],
+          "packedBytes": 552540
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/HistoricalRooms/salon.blend",
+      "sha256": "d47587cf7aa8ed6bce870d7f56f8d17d9e1ee5bfe6108935e063ef35e67425df",
+      "meshObjects": 46,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "EastBark.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 291679
+        },
+        {
+          "name": "EastBark_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1347005
+        },
+        {
+          "name": "EastClay.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 373266
+        },
+        {
+          "name": "EastClay_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1512774
+        },
+        {
+          "name": "EastLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 279093
+        },
+        {
+          "name": "EastLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 967988
+        },
+        {
+          "name": "EastMoss.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 334581
+        },
+        {
+          "name": "EastMoss_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1552746
+        },
+        {
+          "name": "EastPineSprays.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1404543
+        },
+        {
+          "name": "EastReed.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 272542
+        },
+        {
+          "name": "EastReed_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1179973
+        },
+        {
+          "name": "EastRoof.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 310226
+        },
+        {
+          "name": "EastRoof_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1433980
+        },
+        {
+          "name": "EastStone.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 373343
+        },
+        {
+          "name": "EastStone_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1479996
+        },
+        {
+          "name": "EastTeaSprigs.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 490663
+        },
+        {
+          "name": "EastTimber.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 259006
+        },
+        {
+          "name": "EastTimber_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1195465
+        },
+        {
+          "name": "EastWall.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 211029
+        },
+        {
+          "name": "EastWall_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 919083
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/HistoricalRooms/seattle.blend",
+      "sha256": "f96786d3e15d2a7f97c3db7bcf2e962aed56f51d72956e518a75372abad38b40",
+      "meshObjects": 282,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "BarGraniglia.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 2319284
+        },
+        {
+          "name": "CoffeeEtching.png",
+          "pixels": [
+            768,
+            512
+          ],
+          "packedBytes": 265168
+        },
+        {
+          "name": "CounterMarble.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1217946
+        },
+        {
+          "name": "EnamelDial.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 195382
+        },
+        {
+          "name": "EspressoRoastLabel.png",
+          "pixels": [
+            320,
+            354
+          ],
+          "packedBytes": 75544
+        },
+        {
+          "name": "FilterRoastLabel.png",
+          "pixels": [
+            320,
+            354
+          ],
+          "packedBytes": 72699
+        },
+        {
+          "name": "FirFloor.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1302965
+        },
+        {
+          "name": "FrenchPolish.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1069428
+        },
+        {
+          "name": "HouseRoastLabel.png",
+          "pixels": [
+            320,
+            354
+          ],
+          "packedBytes": 73772
+        },
+        {
+          "name": "MilanCafeFascia.png",
+          "pixels": [
+            1024,
+            256
+          ],
+          "packedBytes": 185113
+        },
+        {
+          "name": "OxbloodLeather.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 2039308
+        },
+        {
+          "name": "PubElm.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1345844
+        },
+        {
+          "name": "SeattlePriceCard.png",
+          "pixels": [
+            640,
+            960
+          ],
+          "packedBytes": 462802
+        },
+        {
+          "name": "VellumBroadside.png",
+          "pixels": [
+            768,
+            1024
+          ],
+          "packedBytes": 552540
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/HistoricalRooms/teaRoom.blend",
+      "sha256": "c8d2790e98a461782b566c642f551111d1cea30519e3928d52a9741db6aa962c",
+      "meshObjects": 60,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "EastBark.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 291679
+        },
+        {
+          "name": "EastBark_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1347005
+        },
+        {
+          "name": "EastClay.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 373266
+        },
+        {
+          "name": "EastClay_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1512774
+        },
+        {
+          "name": "EastLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 279093
+        },
+        {
+          "name": "EastLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 967988
+        },
+        {
+          "name": "EastMoss.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 334581
+        },
+        {
+          "name": "EastMoss_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1552746
+        },
+        {
+          "name": "EastPineSprays.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1404543
+        },
+        {
+          "name": "EastReed.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 272542
+        },
+        {
+          "name": "EastReed_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1179973
+        },
+        {
+          "name": "EastRoof.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 310226
+        },
+        {
+          "name": "EastRoof_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1433980
+        },
+        {
+          "name": "EastStone.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 373343
+        },
+        {
+          "name": "EastStone_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1479996
+        },
+        {
+          "name": "EastTeaSprigs.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 490663
+        },
+        {
+          "name": "EastTimber.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 259006
+        },
+        {
+          "name": "EastTimber_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 1195465
+        },
+        {
+          "name": "EastWall.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 211029
+        },
+        {
+          "name": "EastWall_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 919083
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Kyoto/KyotoRoadside.blend",
+      "sha256": "dd2d48f526dd763eedb8e27cd5f9623012538160640a65b4e69fb1b16398ee09",
+      "meshObjects": 54,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "Aizome.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 213565
+        },
+        {
+          "name": "Aizome_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 496538
+        },
+        {
+          "name": "BarkSkin.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 119268
+        },
+        {
+          "name": "BarkSkin_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 529344
+        },
+        {
+          "name": "Cedar.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 216429
+        },
+        {
+          "name": "Cedar_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 400137
+        },
+        {
+          "name": "HempCloth.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 106343
+        },
+        {
+          "name": "HempCloth_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 357312
+        },
+        {
+          "name": "HillsideCover.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 86500
+        },
+        {
+          "name": "HillsideCover_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 373832
+        },
+        {
+          "name": "Kawara.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 218964
+        },
+        {
+          "name": "Kawara_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 364621
+        },
+        {
+          "name": "KilnEarth.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 121554
+        },
+        {
+          "name": "KilnEarth_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 491808
+        },
+        {
+          "name": "LeafSprays.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 912109
+        },
+        {
+          "name": "Limewash.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 358671
+        },
+        {
+          "name": "Limewash_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 550916
+        },
+        {
+          "name": "PackedEarth.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 329064
+        },
+        {
+          "name": "PackedEarth_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 576077
+        },
+        {
+          "name": "Riverstone.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 336353
+        },
+        {
+          "name": "Riverstone_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 666667
+        },
+        {
+          "name": "Roadbed.png",
+          "pixels": [
+            2048,
+            2048
+          ],
+          "packedBytes": 4547124
+        },
+        {
+          "name": "Roadbed_n.png",
+          "pixels": [
+            2048,
+            2048
+          ],
+          "packedBytes": 10225308
+        },
+        {
+          "name": "SootIron.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 107747
+        },
+        {
+          "name": "SootIron_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 449442
+        },
+        {
+          "name": "SplitBamboo.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 107598
+        },
+        {
+          "name": "SplitBamboo_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 445040
+        },
+        {
+          "name": "Washi.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 249715
+        },
+        {
+          "name": "Washi_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 199525
+        },
+        {
+          "name": "WetStone.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 128683
+        },
+        {
+          "name": "WetStone_n.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 510141
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Kyoto/TravelAndManuscript.blend",
+      "sha256": "c0a6007b9250a932b9c03aa2e21a7d5c6e3592178318abd5ab22fbca0f2611ab",
+      "meshObjects": 43,
+      "strongLibraryCount": 0,
+      "embeddedImages": [],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Science/ArchiveAndScience.blend",
+      "sha256": "685622cb9c16eda8d578a09174f44411c546621d9f33886e7c990bea09023f34",
+      "meshObjects": 35,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "sketch-friends.png",
+          "pixels": [
+            960,
+            560
+          ],
+          "packedBytes": 133489
+        },
+        {
+          "name": "sketch-spring.png",
+          "pixels": [
+            960,
+            560
+          ],
+          "packedBytes": 118684
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Science/CollectionFurniture.blend",
+      "sha256": "86a48bf7130a68143584e76764cb41675b789e0dd8e74004dd3ce46674349274",
+      "meshObjects": 18,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "BarGraniglia.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 2319284
+        },
+        {
+          "name": "CoffeeEtching.png",
+          "pixels": [
+            768,
+            512
+          ],
+          "packedBytes": 265168
+        },
+        {
+          "name": "CounterMarble.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1217946
+        },
+        {
+          "name": "EnamelDial.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 195382
+        },
+        {
+          "name": "EspressoRoastLabel.png",
+          "pixels": [
+            320,
+            354
+          ],
+          "packedBytes": 75544
+        },
+        {
+          "name": "FilterRoastLabel.png",
+          "pixels": [
+            320,
+            354
+          ],
+          "packedBytes": 72699
+        },
+        {
+          "name": "FirFloor.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1302965
+        },
+        {
+          "name": "FrenchPolish.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1069428
+        },
+        {
+          "name": "HouseRoastLabel.png",
+          "pixels": [
+            320,
+            354
+          ],
+          "packedBytes": 73772
+        },
+        {
+          "name": "MilanCafeFascia.png",
+          "pixels": [
+            1024,
+            256
+          ],
+          "packedBytes": 185113
+        },
+        {
+          "name": "OxbloodLeather.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 2039308
+        },
+        {
+          "name": "PubElm.png",
+          "pixels": [
+            1024,
+            1024
+          ],
+          "packedBytes": 1345844
+        },
+        {
+          "name": "SeattlePriceCard.png",
+          "pixels": [
+            640,
+            960
+          ],
+          "packedBytes": 462802
+        },
+        {
+          "name": "VellumBroadside.png",
+          "pixels": [
+            768,
+            1024
+          ],
+          "packedBytes": 552540
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Science/StudySettings.blend",
+      "sha256": "9db2e9a72b4adafec3400eed9413acc4b3f4e2e6b8ba60b3b48e43f5031fd13d",
+      "meshObjects": 214,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "BarGlaze.jpg",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 27053
+        },
+        {
+          "name": "StudyCloth.jpg",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 38084
+        },
+        {
+          "name": "StudyWood.jpg",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 33589
+        },
+        {
+          "name": "Terrazzo.jpg",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 148775
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/Science/TeaBud.blend",
+      "sha256": "635af82594510ea3738dccd03fa0cac544962090839afb6ec2b87a6b7b9cde4a",
+      "meshObjects": 104,
+      "strongLibraryCount": 0,
+      "embeddedImages": [],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/SeattleService/SeattleTableware.blend",
+      "sha256": "9d5ff32eb09a39d5720253443cf49482d40636044eb47da356dc5982ef27cac7",
+      "meshObjects": 92,
+      "strongLibraryCount": 0,
+      "embeddedImages": [],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/TeaPreparation/KyotoPreparation.blend",
+      "sha256": "31f7e9405558b2d7ba14867b6b7d2e85e79a571121811766a42ceff5b0060986",
+      "meshObjects": 44,
+      "strongLibraryCount": 0,
+      "embeddedImages": [],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    },
+    {
+      "source": "Production/TeaService/KyotoPour.blend",
+      "sha256": "c3fc294a1a2e2d37b9dcd2490c880d76f302f23c93a7fda1ce968e1d09d1cd48",
+      "meshObjects": 108,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "AshGlaze.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 150602
+        },
+        {
+          "name": "Cedar.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 235222
+        },
+        {
+          "name": "Cord.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 174996
+        },
+        {
+          "name": "Indigo.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 234567
+        },
+        {
+          "name": "IronClay.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 234833
+        },
+        {
+          "name": "KyoAizome.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 531287
+        },
+        {
+          "name": "KyoAizome_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749580
+        },
+        {
+          "name": "KyoAizome_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoCeladonGlaze.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 329106
+        },
+        {
+          "name": "KyoCeladonGlaze_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 248988
+        },
+        {
+          "name": "KyoCeladonGlaze_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 83151
+        },
+        {
+          "name": "KyoCobalt.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 261579
+        },
+        {
+          "name": "KyoCobalt_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 248988
+        },
+        {
+          "name": "KyoCobalt_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 83336
+        },
+        {
+          "name": "KyoEmberGlaze.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 299456
+        },
+        {
+          "name": "KyoEmberGlaze_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 345859
+        },
+        {
+          "name": "KyoEmberGlaze_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 83255
+        },
+        {
+          "name": "KyoFiredFoot.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 334045
+        },
+        {
+          "name": "KyoFiredFoot_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 345859
+        },
+        {
+          "name": "KyoFiredFoot_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 83133
+        },
+        {
+          "name": "KyoIndigoBinding.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 483746
+        },
+        {
+          "name": "KyoIndigoBinding_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749541
+        },
+        {
+          "name": "KyoIndigoBinding_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoIronWash.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 218690
+        },
+        {
+          "name": "KyoIronWash_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 345859
+        },
+        {
+          "name": "KyoIronWash_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 83102
+        },
+        {
+          "name": "KyoIvoryGlaze.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 383791
+        },
+        {
+          "name": "KyoIvoryGlaze_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 248988
+        },
+        {
+          "name": "KyoIvoryGlaze_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 83351
+        },
+        {
+          "name": "KyoObi.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 577867
+        },
+        {
+          "name": "KyoObi_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749445
+        },
+        {
+          "name": "KyoObi_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoPaleAsh.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 313854
+        },
+        {
+          "name": "KyoPaleAsh_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 248988
+        },
+        {
+          "name": "KyoPaleAsh_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 82912
+        },
+        {
+          "name": "KyoRiceLinen.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 686930
+        },
+        {
+          "name": "KyoRiceLinen_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoRiceLinen_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSeamThread.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 641064
+        },
+        {
+          "name": "KyoSeamThread_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSeamThread_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyoSellerFace.png",
+          "pixels": [
+            2027,
+            1987
+          ],
+          "packedBytes": 1423226
+        },
+        {
+          "name": "KyoSellerFace_n.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 354192
+        },
+        {
+          "name": "KyoSellerFace_spec.png",
+          "pixels": [
+            1024,
+            1004
+          ],
+          "packedBytes": 124955
+        },
+        {
+          "name": "KyoSplitHakama.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 495418
+        },
+        {
+          "name": "KyoSplitHakama_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoSplitHakama_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "KyotoCrop.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 191922
+        },
+        {
+          "name": "KyoWashedCloth.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 562047
+        },
+        {
+          "name": "KyoWashedCloth_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 749539
+        },
+        {
+          "name": "KyoWashedCloth_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 240878
+        },
+        {
+          "name": "Parchment.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 293463
+        },
+        {
+          "name": "Porcelain.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 146827
+        },
+        {
+          "name": "SilverStrand.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 192086
+        },
+        {
+          "name": "Skin.png",
+          "pixels": [
+            1024,
+            3072
+          ],
+          "packedBytes": 3087247
+        },
+        {
+          "name": "WorkshopWorkingHands.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 880314
+        },
+        {
+          "name": "WorkshopWorkingHands_n.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 1382073
+        },
+        {
+          "name": "WorkshopWorkingHands_spec.png",
+          "pixels": [
+            950,
+            950
+          ],
+          "packedBytes": 171850
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": [
+        {
+          "sourceMember": "Delivery/MotionWork/OriginalKyoto.blend",
+          "localDatablocks": 7
+        }
+      ]
+    },
+    {
+      "source": "Production/TeaService/KyotoTeaVessels.blend",
+      "sha256": "0a282e680aac659bfbcdd9416c796e7ffb9e6a22ac739769e5c7662ecf70d7f1",
+      "meshObjects": 31,
+      "strongLibraryCount": 0,
+      "embeddedImages": [
+        {
+          "name": "AshGlaze.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 150602
+        },
+        {
+          "name": "Cedar.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 235222
+        },
+        {
+          "name": "Cord.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 174996
+        },
+        {
+          "name": "Indigo.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 234567
+        },
+        {
+          "name": "IronClay.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 234833
+        },
+        {
+          "name": "KyoCeladonGlaze.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 329106
+        },
+        {
+          "name": "KyoCeladonGlaze_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 248988
+        },
+        {
+          "name": "KyoCeladonGlaze_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 83151
+        },
+        {
+          "name": "KyoCobalt.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 261579
+        },
+        {
+          "name": "KyoCobalt_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 248988
+        },
+        {
+          "name": "KyoCobalt_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 83336
+        },
+        {
+          "name": "KyoEmberGlaze.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 299456
+        },
+        {
+          "name": "KyoEmberGlaze_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 345859
+        },
+        {
+          "name": "KyoEmberGlaze_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 83255
+        },
+        {
+          "name": "KyoFiredFoot.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 334045
+        },
+        {
+          "name": "KyoFiredFoot_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 345859
+        },
+        {
+          "name": "KyoFiredFoot_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 83133
+        },
+        {
+          "name": "KyoIronWash.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 218690
+        },
+        {
+          "name": "KyoIronWash_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 345859
+        },
+        {
+          "name": "KyoIronWash_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 83102
+        },
+        {
+          "name": "KyoIvoryGlaze.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 383791
+        },
+        {
+          "name": "KyoIvoryGlaze_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 248988
+        },
+        {
+          "name": "KyoIvoryGlaze_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 83351
+        },
+        {
+          "name": "KyoPaleAsh.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 313854
+        },
+        {
+          "name": "KyoPaleAsh_n.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 248988
+        },
+        {
+          "name": "KyoPaleAsh_spec.png",
+          "pixels": [
+            768,
+            768
+          ],
+          "packedBytes": 82912
+        },
+        {
+          "name": "KyotoCrop.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 191922
+        },
+        {
+          "name": "Parchment.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 293463
+        },
+        {
+          "name": "Porcelain.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 146827
+        },
+        {
+          "name": "SilverStrand.png",
+          "pixels": [
+            512,
+            512
+          ],
+          "packedBytes": 192086
+        },
+        {
+          "name": "Skin.png",
+          "pixels": [
+            1024,
+            3072
+          ],
+          "packedBytes": 3087247
+        }
+      ],
+      "requiredPackageFiles": [],
+      "absoluteAppendProvenance": []
+    }
+  ]
+}

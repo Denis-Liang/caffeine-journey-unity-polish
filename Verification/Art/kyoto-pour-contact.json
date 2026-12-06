@@ -1,0 +1,98 @@
+{
+  "fps": 24,
+  "lastFrame": 145,
+  "maxWristReachShortfallM": 6.143906154658885e-08,
+  "bones": 47,
+  "surfaceSamples": [
+    {
+      "frame": 27,
+      "closestSkinToSurfaceM": {
+        "Handle": 0.00021,
+        "Lid": 0.0001
+      }
+    },
+    {
+      "frame": 39,
+      "closestSkinToSurfaceM": {
+        "Handle": 0.00021,
+        "Lid": 0.0001
+      }
+    },
+    {
+      "frame": 49,
+      "closestSkinToSurfaceM": {
+        "Handle": 0.00021,
+        "Lid": 0.0001
+      }
+    },
+    {
+      "frame": 58,
+      "closestSkinToSurfaceM": {
+        "Handle": 0.00021,
+        "Lid": 0.0001
+      }
+    },
+    {
+      "frame": 68,
+      "closestSkinToSurfaceM": {
+        "Handle": 0.00021,
+        "Lid": 0.0001
+      }
+    },
+    {
+      "frame": 76,
+      "closestSkinToSurfaceM": {
+        "Handle": 0.00021,
+        "Lid": 0.0001
+      }
+    },
+    {
+      "frame": 87,
+      "closestSkinToSurfaceM": {
+        "Handle": 0.00021,
+        "Lid": 0.0001
+      }
+    },
+    {
+      "frame": 99,
+      "closestSkinToSurfaceM": {
+        "Handle": 0.00021,
+        "Lid": 0.0001
+      }
+    },
+    {
+      "frame": 108,
+      "closestSkinToSurfaceM": {
+        "Handle": 0.00021,
+        "Lid": 0.0001
+      }
+    },
+    {
+      "frame": 118,
+      "closestSkinToSurfaceM": {
+        "Handle": 0.00021,
+        "Lid": 0.0001
+      }
+    },
+    {
+      "frame": 128,
+      "closestSkinToSurfaceM": {
+        "Handle": 0.00021,
+        "Lid": 0.0001
+      }
+    }
+  ],
+  "right": "HandleGrip",
+  "left": "LidGrip",
+  "streams": {
+    "CupA": [
+      49,
+      68
+    ],
+    "CupB": [
+      87,
+      108
+    ]
+  },
+  "frameSemantics": "authored inclusive; Unity normalized time = (frame-1)/144"
+}

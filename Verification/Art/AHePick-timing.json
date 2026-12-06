@@ -1,0 +1,21 @@
+{
+  "take": "AHePick",
+  "driver": "ServicePropDrive",
+  "sourceObject": "PickedTwoLeaves",
+  "firstFrame": 1,
+  "lastFrame": 109,
+  "fps": 24,
+  "pinchCloses": 31,
+  "detachFrame": 48,
+  "releaseFrame": 88,
+  "reviewFrame": 40,
+  "maxActiveArmReachShortfallM": 0.0,
+  "maxDistalBonePadTargetMissM": 1.4e-05,
+  "worstTip": "Index",
+  "bindPointWorldBlender": [
+    -0.492000013589859,
+    -0.10999999940395355,
+    1.0390000343322754
+  ],
+  "note": "Keep original group transform when attaching the movable tip. The plant stays rooted."
+}

@@ -1,0 +1,220 @@
+[
+  {
+    "asset": "wood_table_worn",
+    "slot": "PubElm",
+    "authors": {
+      "Dimitrios Savva": "Photography",
+      "Rico Cilliers": "Processing"
+    },
+    "license": "CC0-1.0",
+    "reference": "https://polyhaven.com/a/wood_table_worn",
+    "license_page": "https://polyhaven.com/license",
+    "dimensions_mm": [
+      549.9999523162842,
+      550.0000715255737
+    ],
+    "input_maps": [
+      {
+        "map": "wood_table_worn-colour",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_worn/wood_table_worn_diff_1k.jpg",
+        "md5": "8c71f701f70fef34b87fb7c8742ad0a5"
+      },
+      {
+        "map": "wood_table_worn-normal",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_worn/wood_table_worn_nor_gl_1k.jpg",
+        "md5": "d8e76d135e94e32bc81eedb3342c7614"
+      },
+      {
+        "map": "wood_table_worn-roughness",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_worn/wood_table_worn_rough_1k.jpg",
+        "md5": "1e068051a440933d9d054dc6614f950f"
+      }
+    ],
+    "generated": {
+      "PubElm.png": "c24d4a7ee365f972da2a75a5a6a3042fc2bd60fc6cf41e41dc7a6acf1eb8c647",
+      "PubElm_n.png": "40b8a1c5242eb49afd089ee918be67eb2ba8fc2196a44eb77fb3b7d93c6dff1d",
+      "PubElm_spec.png": "ef015abc1542967d219f4bb470b31f6173504f72d52bcf0325d79671e17e5cbc"
+    }
+  },
+  {
+    "asset": "wood_table_001",
+    "slot": "FrenchPolish",
+    "authors": {
+      "Dimitrios Savva": "Photography",
+      "Rico Cilliers": "Processing"
+    },
+    "license": "CC0-1.0",
+    "reference": "https://polyhaven.com/a/wood_table_001",
+    "license_page": "https://polyhaven.com/license",
+    "dimensions_mm": [
+      1500,
+      1500.0001192092896
+    ],
+    "input_maps": [
+      {
+        "map": "wood_table_001-colour",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_diff_1k.jpg",
+        "md5": "56652a7339b16a76afad20d3585f66ea"
+      },
+      {
+        "map": "wood_table_001-normal",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_nor_gl_1k.jpg",
+        "md5": "6360e09967add8baecaa5ecc55fb5e03"
+      },
+      {
+        "map": "wood_table_001-roughness",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_rough_1k.jpg",
+        "md5": "05b60bd20a1cc4355c5d73a99b245d44"
+      }
+    ],
+    "generated": {
+      "FrenchPolish.png": "fb3980918845d7d91327aae786568dc4d6031c6e2b997d059f8a89957c572646",
+      "FrenchPolish_n.png": "689ef7d4d5744dfbc689a028fd890cefdfc05ca9e275b914382d325de0ed52d9",
+      "FrenchPolish_spec.png": "86b596b92792dba4b483d1ae84481a9e4ab1c2f1161727175e67101d7d874cd5"
+    }
+  },
+  {
+    "asset": "terrazzo_tiles",
+    "slot": "BarGraniglia",
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "license": "CC0-1.0",
+    "reference": "https://polyhaven.com/a/terrazzo_tiles",
+    "license_page": "https://polyhaven.com/license",
+    "dimensions_mm": [
+      2000,
+      2000
+    ],
+    "input_maps": [
+      {
+        "map": "terrazzo_tiles-colour",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/terrazzo_tiles/terrazzo_tiles_diff_1k.jpg",
+        "md5": "12c27a579c2ed49de854b8a86e33647b"
+      },
+      {
+        "map": "terrazzo_tiles-normal",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/terrazzo_tiles/terrazzo_tiles_nor_gl_1k.jpg",
+        "md5": "a5f6d05f27db4151227535bdbc82c048"
+      },
+      {
+        "map": "terrazzo_tiles-roughness",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/terrazzo_tiles/terrazzo_tiles_rough_1k.jpg",
+        "md5": "e34bfd2f4fee1b2b9f310a71588aad17"
+      }
+    ],
+    "generated": {
+      "BarGraniglia.png": "4aea83015d80fa10887492365d1bd45d14d7e5f0be198ac1467b3988fed24870",
+      "BarGraniglia_n.png": "7ce27ad1631a491315b66263a5564b4855951736f85f06c97543115120d64e49",
+      "BarGraniglia_spec.png": "fadc8144447ad7155454890b876b2eb294fb0a8f3ce10ff092bb036a14a64466"
+    }
+  },
+  {
+    "asset": "marble_01",
+    "slot": "CounterMarble",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "license": "CC0-1.0",
+    "reference": "https://polyhaven.com/a/marble_01",
+    "license_page": "https://polyhaven.com/license",
+    "dimensions_mm": [
+      1500,
+      1500
+    ],
+    "input_maps": [
+      {
+        "map": "marble_01-colour",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_01/marble_01_diff_1k.jpg",
+        "md5": "04325ced5018eb8a2e598a4ef69cb176"
+      },
+      {
+        "map": "marble_01-normal",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_01/marble_01_nor_gl_1k.jpg",
+        "md5": "fa073d722cde733c1bd6cc6e8897c8e3"
+      },
+      {
+        "map": "marble_01-roughness",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_01/marble_01_rough_1k.jpg",
+        "md5": "59cef1be1b7376c9d0dcc7a64adf7882"
+      }
+    ],
+    "generated": {
+      "CounterMarble.png": "46f0f0e5b6f51d975ca61b0540d2eb8f7aec1c235dad15e3bb412a140d336bb3",
+      "CounterMarble_n.png": "d8ea68b4567754028f7c8b501d74b6273c96728b5279af610a21fb7f694e2a39",
+      "CounterMarble_spec.png": "13ca4a9605156fe8d423243cf307ba404b1912420feafbc647618a5d7a3281ed"
+    }
+  },
+  {
+    "asset": "leather_red_02",
+    "slot": "OxbloodLeather",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "license": "CC0-1.0",
+    "reference": "https://polyhaven.com/a/leather_red_02",
+    "license_page": "https://polyhaven.com/license",
+    "dimensions_mm": [
+      600.0000238418579,
+      600.0000238418579
+    ],
+    "input_maps": [
+      {
+        "map": "leather_red_02-colour",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leather_red_02/leather_red_02_coll1_1k.jpg",
+        "md5": "a91110dd3cea1bfb5d8f34b5c3c6536d"
+      },
+      {
+        "map": "leather_red_02-normal",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leather_red_02/leather_red_02_nor_gl_1k.jpg",
+        "md5": "6edef21f3d06f4acff1f567d9908f42d"
+      },
+      {
+        "map": "leather_red_02-roughness",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leather_red_02/leather_red_02_rough_1k.jpg",
+        "md5": "7c65693a61e330144bd9b5949e64a4a6"
+      }
+    ],
+    "generated": {
+      "OxbloodLeather.png": "29a589bcb98e1cd9ab8e6516fdf124b88e7fd01a5220c4e741022b24e2df9427",
+      "OxbloodLeather_n.png": "54d8cdce0a6d3b9e7e3fa45623dfa53759ba5656cb687ef24dfa24a4c39456b8",
+      "OxbloodLeather_spec.png": "41451bd894d5f9572b55a4930e3b5e1b357b8d274832eeea02f686ea800c08ae"
+    }
+  },
+  {
+    "asset": "oak_wood_planks",
+    "slot": "FirFloor",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "license": "CC0-1.0",
+    "reference": "https://polyhaven.com/a/oak_wood_planks",
+    "license_page": "https://polyhaven.com/license",
+    "dimensions_mm": [
+      1200.0000476837158,
+      1200.0000476837158
+    ],
+    "input_maps": [
+      {
+        "map": "oak_wood_planks-colour",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_diff_1k.jpg",
+        "md5": "e9e25ac7abcc482f73214fda23e2de25"
+      },
+      {
+        "map": "oak_wood_planks-normal",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_nor_gl_1k.jpg",
+        "md5": "6a71c23551887b77b29623bb871aefbf"
+      },
+      {
+        "map": "oak_wood_planks-roughness",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_rough_1k.jpg",
+        "md5": "3609ef0a3155ae90b69395431bf8cec1"
+      }
+    ],
+    "generated": {
+      "FirFloor.png": "6e3b6ffc7fca0ea1af89f2bea66f22c8656fa29f8b168859936db70a9eaf449f",
+      "FirFloor_n.png": "73df256eabce8adbe07489e2504bc52b956e478bac6eb02162c4e5bbf4a67528",
+      "FirFloor_spec.png": "6b2683b4788c2d85044817a3174e23fedb838260fb4f9a3495ce7c77282f3bbb"
+    }
+  }
+]

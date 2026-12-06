@@ -1,0 +1,68 @@
+{
+  "capture": "cj-presentation-B-final",
+  "native_resolution_px": [
+    1280,
+    720
+  ],
+  "source_time_unit": "seconds since capture start",
+  "processing": "Exactly one vertical flip to restore the render-texture orientation. No visual retouching or interpolation. PNG snapshots are lossless representations of the decoded JPEG source.",
+  "files": {
+    "01265.jpg": {
+      "file": "01265.jpg",
+      "elapsed": "53.46932",
+      "node": "kyotoReady",
+      "source_sha256": "bb0b7d04b6d1a7bf96b26c791161e05d874674700003b9ec3c04649eb13959cb"
+    },
+    "00362.jpg": {
+      "file": "00362.jpg",
+      "elapsed": "15.30209",
+      "node": "basketWalk",
+      "source_sha256": "d7e625a6e579cf2900bcb9d2c83cee95d8c439a979d2c77a35d44b1d2da66172"
+    },
+    "01222.jpg": {
+      "file": "01222.jpg",
+      "elapsed": "51.67838",
+      "node": "kyotoReady",
+      "source_sha256": "eccee30efab65e66d4a1ddd23453fa186b82f4d0675973ae3c8a28c36be43282"
+    },
+    "01225.jpg": {
+      "file": "01225.jpg",
+      "elapsed": "51.80113",
+      "node": "kyotoReady",
+      "source_sha256": "e7884543b77442e78964b20c9308dbc6777ecc00484a636da0a96cadabb13932"
+    },
+    "01229.jpg": {
+      "file": "01229.jpg",
+      "elapsed": "51.97127",
+      "node": "kyotoReady",
+      "source_sha256": "873ba2fc2d3aed406d0f736bde49f419739c0e8d2d567890717690e02dd8d6b7"
+    }
+  },
+  "pour": {
+    "source": "01265.jpg",
+    "selection": "Nearest submitted frame to (first kyotoReady elapsed)+(58-1)/24. First kyotoReady capture was 51.10995 s."
+  },
+  "strap": {
+    "source": "00362.jpg",
+    "crop_px": [
+      280,
+      12,
+      825,
+      672
+    ]
+  },
+  "blink": {
+    "sources": [
+      "01222.jpg",
+      "01225.jpg",
+      "01229.jpg"
+    ],
+    "crop_each_px": [
+      409,
+      3,
+      675,
+      209
+    ],
+    "arrangement": "left-to-right in time order, native pixel scale"
+  }
+}

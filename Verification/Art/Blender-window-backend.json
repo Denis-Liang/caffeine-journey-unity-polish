@@ -1,0 +1,11 @@
+{
+  "blender": "5.2.5 LTS",
+  "background": false,
+  "windowCount": 1,
+  "gpuVendor": "NVIDIA Corporation",
+  "renderer": "NVIDIA GeForce RTX 4080 Laptop GPU/PCIe/SSE2",
+  "graphicsVersion": "4.6.0 NVIDIA 551.23",
+  "backend": "OPENGL",
+  "openedScene": "KyotoHost.blend",
+  "bones": 47
+}

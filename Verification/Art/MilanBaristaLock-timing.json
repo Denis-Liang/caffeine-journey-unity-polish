@@ -1,0 +1,22 @@
+{
+  "take": "MilanBaristaLock",
+  "fps": 24,
+  "firstFrame": 1,
+  "lastFrame": 145,
+  "driver": "ServicePropDrive",
+  "sourceObject": "Portafilter",
+  "actionFrames": [
+    25,
+    119
+  ],
+  "reviewFrame": 103,
+  "maxActiveArmReachShortfallM": 0.0,
+  "worstFrame": 95,
+  "worstSide": "R",
+  "rimSeats": 84,
+  "lockInclusive": [
+    85,
+    119
+  ],
+  "lockedRotationDegreesZ": 22.35
+}

@@ -1,0 +1,5 @@
+                            | Path tracing on: NVIDIA GeForce RTX 4080 Laptop GPU (CUDA) [CUDA_NVIDIA GeForce RTX 4080 Laptop GPU_0000:01:00]
+                            | Rendered 2 samples in 0.152429 seconds
+00:13.688  render           | Saved: 'C:\Users\16776\AppData\Local\Temp\cj-remake-art\cuda-smoke.png'
+GPU_SETTINGS [('NVIDIA GeForce RTX 4080 Laptop GPU', 'CUDA', True), ('13th Gen Intel Core i9-13900HX', 'CPU', False), ('NVIDIA GeForce RTX 4080 Laptop GPU', 'OPTIX', False)] GPU
+Blender 5.2.5 LTS (hash 5f2fd03c4701 built 2026-11-24 01:34:44)
