@@ -1,0 +1,72 @@
+{
+  "source": "Natural milanDosed save, Milan bar sequence",
+  "probe": true,
+  "cases": [
+    {
+      "name": "milan",
+      "mode": "personal",
+      "steps": [
+        {
+          "node": "milanDosed",
+          "action": "lockPortafilter",
+          "to": "milanLocked",
+          "set": [
+            {
+              "key": "espressoLocked",
+              "value": "true"
+            }
+          ],
+          "evidence": ""
+        },
+        {
+          "node": "milanLocked",
+          "action": "placeCup",
+          "to": "milanCup",
+          "set": [
+            {
+              "key": "espressoCupInPlace",
+              "value": "true"
+            }
+          ],
+          "evidence": ""
+        },
+        {
+          "node": "milanCup",
+          "action": "startPump",
+          "to": "milanRunning",
+          "set": [
+            {
+              "key": "espressoStarted",
+              "value": "true"
+            }
+          ],
+          "evidence": ""
+        },
+        {
+          "node": "milanRunning",
+          "action": "stopPump",
+          "to": "milanStopped",
+          "set": [
+            {
+              "key": "espressoStopped",
+              "value": "true"
+            }
+          ],
+          "evidence": ""
+        },
+        {
+          "node": "milanStopped",
+          "action": "liftShot",
+          "to": "milanBar",
+          "set": [
+            {
+              "key": "espressoPulled",
+              "value": "true"
+            }
+          ],
+          "evidence": ""
+        }
+      ]
+    }
+  ]
+}

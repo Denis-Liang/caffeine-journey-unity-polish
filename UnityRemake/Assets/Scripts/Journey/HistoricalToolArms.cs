@@ -48,6 +48,7 @@ namespace CaffeineJourney.Remake
             entryBones=entry.ToArray();entryPose=new Quaternion[entryBones.Length];
             gaze=person.head.position+person.Facing;
             if(action=="lockPortafilter"){
+                spineBone=Find("Spine");loadClavicle=Find("Clavicle.R");
                 var bind=new ArmBindPose(root);
                 supportWristBind=bind.Local(hand[0]);supportForeBind=bind.Local(fore[0]);
                 supportPalmAxis=hand[0].InverseTransformDirection(person.Knuckle(0)-hand[0].position).normalized;
@@ -63,6 +64,26 @@ namespace CaffeineJourney.Remake
             float blend=Phase(elapsed,0,.20f);
             for(int i=0;i<entryBones.Length;i++)
                 entryBones[i].localRotation=Quaternion.Slerp(entryPose[i],entryBones[i].localRotation,blend);
+        }
+        public void SetGaze(Vector3 point)=>gaze=point;
+        // Additive load on the working side while the bayonet ears bind. The take may
+        // or may not re-key these bones every frame, so undo our own last offset first.
+        readonly Transform spineBone,loadClavicle;
+        readonly Quaternion[] loadLeft=new Quaternion[2],loadAuthored=new Quaternion[2];
+        readonly bool[] loadApplied=new bool[2];
+        void Offset(int slot,Transform bone,Quaternion world)
+        {
+            if(!bone)return;
+            if(loadApplied[slot] && Quaternion.Angle(bone.localRotation,loadLeft[slot])<.001f)bone.localRotation=loadAuthored[slot];
+            loadAuthored[slot]=bone.localRotation;
+            bone.rotation=world*bone.rotation;
+            loadLeft[slot]=bone.localRotation;loadApplied[slot]=true;
+        }
+        void BearTwist(float load)
+        {
+            var facing=person.Facing;var across=Vector3.Cross(Vector3.up,facing).normalized;
+            Offset(0,spineBone,Quaternion.AngleAxis(3.2f*load,Vector3.up)*Quaternion.AngleAxis(5.0f*load,across));
+            Offset(1,loadClavicle,Quaternion.AngleAxis(-6.5f*load,Vector3.up)*Quaternion.AngleAxis(2.2f*load,facing));
         }
         public void Attend(Vector3 point,float dt){
             gaze=Vector3.Lerp(gaze,point,1-Mathf.Exp(-6.2f*dt));
@@ -129,6 +150,23 @@ namespace CaffeineJourney.Remake
                 letterOffset=person.Facing*(clearance*(1-Phase(f,65,77)));
                 constrained=Mathf.Max(constrained,1-Phase(f,67,78));
             }
+            // Frames 84-119: the basket is seated and the ears turn under load.
+            float twist=portafilter?Phase(f,78,93)*(1-Phase(f,117,133)):0;
+            if(portafilter){
+                // Lean into the turn without sliding the braced left palm along the counter.
+                var k0=person.Knuckle(0);var a0=(k0-hand[0].position).normalized;var p0=person.PalmNormal(0);
+                for(int j=0;j<digits[0].Length;j++)fingerPose[0][j]=digits[0][j].localRotation;
+                BearTwist(twist);
+                if(twist>.0001f){
+                    var lu=upper[0].localRotation;var le=fore[0].localRotation;var lh=hand[0].localRotation;
+                    person.Grip(0,k0,a0,0,p0);
+                    for(int j=0;j<digits[0].Length;j++)digits[0][j].localRotation=fingerPose[0][j];
+                    float hold=Mathf.Clamp01(twist*1.6f);
+                    upper[0].localRotation=Quaternion.Slerp(lu,upper[0].localRotation,hold);
+                    fore[0].localRotation=Quaternion.Slerp(le,fore[0].localRotation,hold);
+                    hand[0].localRotation=Quaternion.Slerp(lh,hand[0].localRotation,hold);
+                }
+            }
             if(portafilter)BraceMilanCounter();
             if(constrained<=.0001f && !sheet)return;
             for(int side=0;side<2;side++){
@@ -181,7 +219,8 @@ namespace CaffeineJourney.Remake
                     aim=Vector3.Slerp(authoredAim,aim.normalized,contact);
                     palm=Vector3.Slerp(authoredPalm,palm.normalized,contact);
                 }
-                person.Grip(side,goal,aim,close,palm);
+                // The elbow comes out a little as the forearm rolls the handle.
+                person.Grip(side,goal,aim,close,palm,portafilter?.20f*twist:0);
                 if(pinch){
                     for(int pass=0;pass<2;pass++){
                         for(int j=0;j<digits[side].Length;j++)digits[side][j].localRotation=fingerPose[side][j];

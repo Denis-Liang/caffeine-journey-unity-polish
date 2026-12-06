@@ -1,0 +1,5 @@
+milanDosed	lockPortafilter	Portafilter	440.6,264.5	BrewGroup	788.3,529.2	True	milanDosed	
+milanDosed	lockPortafilter	Portafilter	440.6,264.5	BrewGroup	788.3,529.2	True	milanDosed	
+milanLocked	placeCup	ShotCup	1299.0,253.8	CoffeeJet	788.9,511.1	True	milanLocked	
+milanCup	startPump	PumpSwitch	787.7,671.2	PumpSwitch	787.7,671.2	True	milanCup	
+milanRunning	stopPump	PumpSwitch	787.7,671.2	PumpSwitch	787.7,671.2	True	milanRunning	

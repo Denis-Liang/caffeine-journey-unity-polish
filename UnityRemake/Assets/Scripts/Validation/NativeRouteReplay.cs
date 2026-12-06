@@ -33,7 +33,7 @@ namespace CaffeineJourney.Remake.Validation
         readonly Result result=new();
         JourneyRuntime runtime;JourneyWorld world;UIDocument hud;Keyboard keys;Mouse pointer;
         string profile,planPath,directory;StreamWriter trace; Plan plan;int generation;
-        bool languageBefore, filmHighlights;
+        bool languageBefore, filmHighlights, filmMilan, repeatLock, repeatedLock;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
         static void Activate()
@@ -50,12 +50,15 @@ namespace CaffeineJourney.Remake.Validation
             instance.planPath=Path.GetFullPath(args[p+1]);instance.profile=profile;
             int film=Array.IndexOf(args,"-journey-film-route");
             instance.filmHighlights=film>=0 && film+1<args.Length && args[film+1]=="highlights";
+            instance.filmMilan=film>=0 && film+1<args.Length && args[film+1]=="milan";
+            instance.repeatLock=Array.IndexOf(args,"-journey-repeat-lock")>=0;
         }
         IEnumerator Start()
         {
             directory=Path.GetDirectoryName(profile);
             Directory.CreateDirectory(directory);
             trace=new StreamWriter(Path.Combine(directory,"input-trace.tsv")){AutoFlush=true};
+            if(File.Exists(Path.Combine(profile,"personal.json")))File.Copy(Path.Combine(profile,"personal.json"),Path.Combine(directory,"seed-personal.json"),true);
             trace.WriteLine("frame\tvisit\tnode\taction\treached");
             Application.runInBackground=true; QualitySettings.vSyncCount=0;Application.targetFrameRate=60;
             InputSystem.settings.backgroundBehavior=InputSettings.BackgroundBehavior.IgnoreFocus;
@@ -92,7 +95,7 @@ namespace CaffeineJourney.Remake.Validation
             trace.Dispose();Debug.Log("CJ_NATIVE_REPLAY "+result.status+" steps="+result.completedSteps+" "+error);
             if(keys!=null)InputSystem.RemoveDevice(keys);
             if(pointer!=null)InputSystem.RemoveDevice(pointer);
-            Application.Quit(pass?0:13);
+            if(!(filmMilan && pass))Application.Quit(pass?0:13);
         }
         static void Check(bool condition,string text) {if(!condition)throw new InvalidDataException(text);}
         IEnumerator Run()
@@ -271,6 +274,8 @@ namespace CaffeineJourney.Remake.Validation
         {
             if(filmHighlights && result.completeVisits==0 && (step.node=="londonReadAlone" || step.node=="londonReadShared"))
                 yield return new WaitForSecondsRealtime(3.4f);
+            // A classroom take: give the viewer the bar first, then a breath between actions.
+            if(filmMilan)yield return new WaitForSecondsRealtime(result.completedSteps==0?3.3f:step.node=="milanRunning"?2.6f:1.1f);
             yield return ReadPending();Check(runtime.CurrentNodeId==step.node,"Expected "+step.node+", found "+runtime.CurrentNodeId);
             result.lastStep=step.node+"/"+step.action;
             if(result.completeVisits==0 && step.node=="leafReveal"){
@@ -360,6 +365,15 @@ namespace CaffeineJourney.Remake.Validation
             if(!string.IsNullOrEmpty(step.evidence))Check(runtime.State.evidence.Contains(step.evidence),"Missing original receipt "+step.evidence);
             trace.WriteLine(Time.frameCount+"\t"+result.activeVisit+"\t"+step.node+"\t"+step.action+"\t"+runtime.CurrentNodeId);
             actions.Add(result.lastStep);result.completedSteps++;
+            if(repeatLock && !repeatedLock && step.action=="lockPortafilter"){
+                // Second take in the same session: reload the untouched milanDosed slot and lock again.
+                repeatedLock=true;string mode=runtime.CurrentMode;
+                runtime.Cover();// Cover stores the live slot first; restore the seed after it.
+                File.Copy(Path.Combine(directory,"seed-personal.json"),Path.Combine(profile,"personal.json"),true);
+                runtime.StartSlot(mode);yield return null;yield return null;
+                Check(runtime.CurrentNodeId==step.node,"Repeat reload did not return to "+step.node);
+                yield return Execute(step);
+            }
             if(result.completeVisits==0 && (step.to=="milanDiluted"||step.to=="signalAdenosine"||step.to=="chemIdentical"||
                   step.to=="leafReveal"||step.to=="cabinetArrival")){
                 for(int i=0;i<18;i++)yield return null;

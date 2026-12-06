@@ -206,6 +206,9 @@ namespace CaffeineJourney.Remake
                 }
             }
         }
+        internal static readonly Vector3 MilanWorkEye=new Vector3(.98f,1.47f,-.66f),MilanWorkFocus=new Vector3(-.24f,1.10f,-.33f);
+        // Only for same-camera before/after stills against the 0.3.9 framing.
+        internal static readonly bool LegacyBarView=Array.IndexOf(Environment.GetCommandLineArgs(),"-journey-legacy-bar-view")>=0;
         public bool TryView(out Vector3 camera,out Vector3 focus)
         {
             var shot=current??gardenView;
@@ -220,7 +223,12 @@ namespace CaffeineJourney.Remake
                     camera=pan.position+set.transform.TransformVector(new Vector3(1.16f,1.18f,1.61f));
                     focus=pan.position+set.transform.TransformVector(new Vector3(-.020f,.36f,-.045f));
                     return true;
-                default:camera=new Vector3(.69f,1.38f,-1.12f);focus=new Vector3(-.23f,1.10f,-.155f);break;
+                // Milan: one side-front medium shot from her working side, holding the right
+                // shoulder, elbow, wrist, the handle and the group head through reach, turn and release.
+                default:
+                    if(LegacyBarView){camera=new Vector3(.69f,1.38f,-1.12f);focus=new Vector3(-.23f,1.10f,-.155f);}
+                    else{camera=MilanWorkEye;focus=MilanWorkFocus;}
+                    break;
             }
             camera=set.transform.TransformPoint(camera);focus=set.transform.TransformPoint(focus);return true;
         }
@@ -247,6 +255,17 @@ namespace CaffeineJourney.Remake
             var receiver=string.IsNullOrEmpty(t.receiver)?null:set.ObjectNamed(t.receiver);
             float seconds=begin;
             bool locking=action=="lockPortafilter";
+            var brewHead=locking?set.ObjectNamed("BrewGroup"):null;var shotCup=locking?set.ObjectNamed("ShotCup"):null;
+            if(locking){
+                // She finds the handle with her eyes before the hand leaves the counter.
+                t.arms.SetGaze(prop.position);
+                for(float look=0;look<.46f;){
+                    if(!game.Paused){look+=Time.deltaTime;Drive(t,prop,0);t.arms.JoinEntry(look*.44f);t.arms.Attend(prop.position,Time.deltaTime);}
+                    yield return null;
+                }
+                joinHands=false;
+            }
+            float previousFrame=0;
             var trace=locking?HistoricalMotionEvidence.Open(action,"seconds\tframe24\tactualRimToGroupM\thandToHandleM\tlockedPositionErrorM\tlockedAngleErrorDeg"):null;
             Transform rim=null,grip=null,knuckle=null,group=null;
             if(trace!=null){
@@ -273,7 +292,18 @@ namespace CaffeineJourney.Remake
                                 work=Vector3.Lerp(work,receiver.position,Mathf.SmoothStep(0,1,Mathf.InverseLerp(24,51,frame)));
                             float release=Mathf.SmoothStep(0,1,Mathf.InverseLerp(t.clip.length-.67f,t.clip.length,seconds));
                             t.arms.Attend(Vector3.Lerp(work,t.arms.Listener,release*.60f),Time.deltaTime);
+                        }else if(brewHead){
+                            // Handle → group head while aligning the ears → the cup once the hand opens.
+                            float follow=Mathf.SmoothStep(0,1,Mathf.InverseLerp(24,62,frame));
+                            float after=Mathf.SmoothStep(0,1,Mathf.InverseLerp(124,144,frame));
+                            var look=Vector3.Lerp(prop.position,brewHead.position+Vector3.down*.03f,follow*.6f);
+                            if(shotCup)look=Vector3.Lerp(look,shotCup.position,after*.85f);
+                            t.arms.Attend(look,Time.deltaTime);
+                            // Seat at the top stop, then the bayonet lock.
+                            if(previousFrame<84 && frame>=84)JourneySound.Play("GroupLock",.38f);
+                            if(previousFrame<118 && frame>=118)JourneySound.Play("GroupLock",.95f);
                         }
+                        previousFrame=frame;
                         if(joinHands)t.arms.JoinEntry(seconds-begin);
                         if(trace!=null && rim && grip && knuckle && group){
                             float gap=Vector3.Distance(rim.position,group.position);

@@ -1,0 +1,7 @@
+frame	visit	node	action	reached
+364	milan	milanDosed	lockPortafilter	milanLocked
+613	milan	milanDosed	lockPortafilter	milanLocked
+738	milan	milanLocked	placeCup	milanCup
+844	milan	milanCup	startPump	milanRunning
+992	milan	milanRunning	stopPump	milanStopped
+1062	milan	milanStopped	liftShot	milanBar

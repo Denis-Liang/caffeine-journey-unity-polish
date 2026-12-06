@@ -1,5 +1,9 @@
 # Caffeine Journey · Unity 重制
 
+## Unity Polish（米兰咖啡吧）
+
+本目录是独立的新版仓库（Denis-Liang/caffeine-journey-unity-polish），从 UnityRemake 的 0.3.9 工作树复制而来。米兰咖啡师的实际驱动路径（Blender 拍摄、HistoricalToolArms 运行时手臂求解、BarService）以及本轮的镜头、视线、承重和声音修改，见 [MilanPolish](Documentation/MilanPolish.md)。milan.prefab 在每次构建时由 HistoricalStageFactory 重新生成，修改要写进代码或工厂。
+
 ## 0.3.9
 
 工作分支为 `codex/kyoto-contact-0.3.9`。复核京都分茶时，请使用从 ZIP 解出的 Windows 玩家和存档中的实际摊位。路边与檐下相机的世界坐标不同。环指接触用可见陶柄三角面测量，并核对壶底离桌期间的每一帧。重烘京都茶摊预制体后，检查其是否包含实际蒙皮的中指和环指采样点。[制作与复查](Documentation/KyotoContact39.md)

@@ -56,6 +56,7 @@ namespace CaffeineJourney.Remake
                 vessel=set.ObjectNamed("Portafilter");cup=set.ObjectNamed("ShotCup");switchLever=set.ObjectNamed("PumpSwitch");
                 rest[switchLever]=new Pose(switchLever.position,switchLever.rotation);bed=Get("BasketCoffee");shot=Get("FinishedShot");
                 bed.SetParent(vessel,true); // The measured bed remains in the basket through its bayonet turn.
+                PaintMachineEnamel();
             }else{
                 vessel=set.ObjectNamed("CopperPot");cup=set.ObjectNamed("LondonCup");rest[vessel]=new Pose(vessel.position,vessel.rotation);rest[cup]=new Pose(cup.position,cup.rotation);
                 lid=Get("PotLid");cupLiquid=Get("LondonBrew");
@@ -68,6 +69,23 @@ namespace CaffeineJourney.Remake
                 var line=root.AddComponent<LineRenderer>();line.sharedMaterial=material;line.useWorldSpace=true;line.positionCount=10;
                 line.widthMultiplier=.0038f;line.numCapVertices=3;line.enabled=false;flow[n]=line;
             }
+        }
+        Material enamel;
+        void PaintMachineEnamel()
+        {
+            // The bar's machine panels in the green of the first version's machine; only this room's
+            // merged architecture is touched, the shared EnamelRed asset stays as it is.
+            var shell=stage.GetComponentsInChildren<Renderer>(true).FirstOrDefault(r=>r.name=="RoomArchitecture");
+            if(!shell)return;
+            var mats=shell.sharedMaterials;
+            for(int i=0;i<mats.Length;i++){
+                if(!mats[i]||mats[i].name!="EnamelRed")continue;
+                enamel=new Material(mats[i]){name="MilanEnamelGreen"};
+                enamel.SetColor("_BaseColor",new Color(.10f,.33f,.25f));
+                enamel.SetFloat("_Metallic",.16f);enamel.SetFloat("_Smoothness",.84f);
+                mats[i]=enamel;
+            }
+            shell.sharedMaterials=mats;
         }
         void ResetPose(Transform t){var p=rest[t];t.SetPositionAndRotation(p.position,p.rotation);}
         void Line(int n,Vector3 from,Vector3 to,bool enabled,Color colour){
@@ -161,10 +179,17 @@ namespace CaffeineJourney.Remake
             id=="grindBeans"||id=="tipGrounds"||id=="addHotWater"||id=="liftFromHeat"||id=="layCup";
         public bool TryView(out Vector3 camera,out Vector3 focus)
         {
-            camera=focus=Vector3.zero;if(string.IsNullOrEmpty(working))return false;
+            camera=focus=Vector3.zero;
+            bool drawing=room=="milan" && story!=null && story.CurrentNodeId=="milanRunning" && !HistoricalPerformer.LegacyBarView;
+            if(string.IsNullOrEmpty(working) && !drawing)return false;
             bool london=room=="londonCoffee";
             if(london){camera=W(new Vector3(-1.02f,1.54f,-1.21f));focus=W(new Vector3(-.28f,1.12f,.03f));}
-            else{camera=W(new Vector3(.86f,1.45f,-1.18f));focus=W(new Vector3(-.24f,1.075f,-.15f));}
+            else if(HistoricalPerformer.LegacyBarView){camera=W(new Vector3(.86f,1.45f,-1.18f));focus=W(new Vector3(-.24f,1.075f,-.15f));}
+            else if(drawing || working=="startPump" || working=="stopPump"){
+                // Close on the spout: cup under the jets, the switch hand above.
+                camera=W(new Vector3(.40f,1.27f,-.63f));focus=W(new Vector3(-.19f,1.03f,-.07f));
+            }
+            else{camera=W(HistoricalPerformer.MilanWorkEye);focus=W(HistoricalPerformer.MilanWorkFocus+new Vector3(.04f,-.04f,.03f));}
             return true;
         }
         IEnumerator Move(float duration,Action<float> update){
@@ -390,8 +415,13 @@ namespace CaffeineJourney.Remake
             var loop=Array.Find(cup.GetComponentsInChildren<Renderer>(true),r=>r.name.StartsWith("Loop handle",StringComparison.Ordinal));
             var offset=loop?loop.bounds.center-start:transform.right*(room=="milan"?.058f:.067f)+Vector3.up*.041f;
             var outwards=Vector3.ProjectOnPlane(offset,Vector3.up).normalized;
+            bool landed=room!="milan";
             yield return WorkTool(()=>cup.position+offset+outwards*.009f,()=>hands.Facing*.86f-outwards*.27f+Vector3.down*.10f,
-                ()=>-outwards,.76f,.84f,t=>cup.position=Vector3.Lerp(start,to,t)+Vector3.up*(lift*Mathf.Sin(t*Mathf.PI)));
+                ()=>-outwards,.76f,.84f,t=>{
+                    cup.position=Vector3.Lerp(start,to,t)+Vector3.up*(lift*Mathf.Sin(t*Mathf.PI));
+                    // Porcelain foot meets the drip tray (or the counter after the shot).
+                    if(!landed && t>=.985f){landed=true;JourneySound.Play("KilnBowl",.74f);}
+                });
         }
         public IEnumerator Perform(string id,JourneyRuntime game)
         {
@@ -440,6 +470,6 @@ namespace CaffeineJourney.Remake
                 }
             }finally{working="";pouring=false;foreach(var f in flow)f.enabled=false;}
         }
-        void OnDestroy(){if(material)Destroy(material);}
+        void OnDestroy(){if(material)Destroy(material);if(enamel)Destroy(enamel);}
     }
 }

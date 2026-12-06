@@ -1,0 +1,8244 @@
+{
+ "source": "0bba0debc3d4352c900c4167f5fe688e9da93df7",
+ "cases": [
+  {
+   "name": "Meet/espresso",
+   "mode": "personal",
+   "steps": [
+    {
+     "node": "molecule",
+     "action": "touchO",
+     "to": "carbonylStudy",
+     "set": [
+      {
+       "key": "touchedAtom",
+       "value": "O"
+      }
+     ],
+     "evidence": "carbonylObserved"
+    },
+    {
+     "node": "carbonylStudy",
+     "action": "touchN",
+     "to": "nitrogenStudy",
+     "set": [
+      {
+       "key": "touchedAtom",
+       "value": "N"
+      }
+     ],
+     "evidence": "ringNitrogenObserved"
+    },
+    {
+     "node": "nitrogenStudy",
+     "action": "touchO",
+     "to": "carbonylStudy",
+     "set": [
+      {
+       "key": "touchedAtom",
+       "value": "O"
+      }
+     ],
+     "evidence": "carbonylObserved"
+    },
+    {
+     "node": "carbonylStudy",
+     "action": "revealBud",
+     "to": "leafReveal",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "leafReveal",
+     "action": "revisitMolecule",
+     "to": "molecule",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "molecule",
+     "action": "touchO",
+     "to": "carbonylStudy",
+     "set": [
+      {
+       "key": "touchedAtom",
+       "value": "O"
+      }
+     ],
+     "evidence": "carbonylObserved"
+    },
+    {
+     "node": "carbonylStudy",
+     "action": "revealBud",
+     "to": "leafReveal",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "leafReveal",
+     "action": "followBasket",
+     "to": "gardenArrival",
+     "set": [
+      {
+       "key": "leafFace",
+       "value": "tip"
+      }
+     ],
+     "evidence": "lu"
+    },
+    {
+     "node": "gardenArrival",
+     "action": "watchThumb",
+     "to": "leafGesture",
+     "set": [
+      {
+       "key": "sawGesture",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "leafGesture",
+     "action": "takeShoot",
+     "to": "leafInspect",
+     "set": [
+      {
+       "key": "leafFace",
+       "value": "tip"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "leafInspect",
+     "action": "pinchTip",
+     "to": "shootInHand",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "shootInHand",
+     "action": "placeBud",
+     "to": "harvest",
+     "set": [
+      {
+       "key": "tenderTip",
+       "value": "true"
+      },
+      {
+       "key": "basketThread",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "harvest",
+     "action": "extraPicking",
+     "to": "gatherExtra",
+     "set": [
+      {
+       "key": "extraPick",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "gatherExtra",
+     "action": "crossBridge",
+     "to": "basketWalk",
+     "set": [
+      {
+       "key": "basketThread",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "basketWalk",
+     "action": "deliverBasket",
+     "to": "workshop",
+     "set": [
+      {
+       "key": "deliveredFreshLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "workshop",
+     "action": "chargePan",
+     "to": "roastTurn",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "fresh"
+      },
+      {
+       "key": "heat",
+       "value": "45"
+      },
+      {
+       "key": "panTurns",
+       "value": "0"
+      }
+     ],
+     "evidence": "xuQuote"
+    },
+    {
+     "node": "roastTurn",
+     "action": "lingerPan",
+     "to": "roastScorch",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "brown"
+      },
+      {
+       "key": "heat",
+       "value": "86"
+      },
+      {
+       "key": "panTurns",
+       "value": "0"
+      },
+      {
+       "key": "toss",
+       "value": "0"
+      },
+      {
+       "key": "scorched",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "roastScorch",
+     "action": "removePinch",
+     "to": "roastLift",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "soft"
+      },
+      {
+       "key": "heat",
+       "value": "56"
+      },
+      {
+       "key": "toss",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "roastLift",
+     "action": "transferLeaves",
+     "to": "dryLeaves",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "basket"
+      },
+      {
+       "key": "heat",
+       "value": "28"
+      },
+      {
+       "key": "toss",
+       "value": "0"
+      }
+     ],
+     "evidence": "xu"
+    },
+    {
+     "node": "dryLeaves",
+     "action": "coolLeaves",
+     "to": "jarLeaves",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "cool"
+      },
+      {
+       "key": "heat",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "jarLeaves",
+     "action": "sealJar",
+     "to": "jarWalk",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "jar"
+      },
+      {
+       "key": "roasted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "jarWalk",
+     "action": "deliverJar",
+     "to": "teaDoor",
+     "set": [
+      {
+       "key": "deliveredTeaJar",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "teaDoor",
+     "action": "clearStool",
+     "to": "seatFirst",
+     "set": [
+      {
+       "key": "firstSeat",
+       "value": "porter"
+      },
+      {
+       "key": "stoolClear",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seatFirst",
+     "action": "passBasket",
+     "to": "merchantWater",
+     "set": [
+      {
+       "key": "basketPassedBy",
+       "value": "porter"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "merchantWater",
+     "action": "waterFirst",
+     "to": "addLeaves",
+     "set": [
+      {
+       "key": "level",
+       "value": "0"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "water"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "addLeaves",
+     "action": "coverLeaves",
+     "to": "firstBreath1",
+     "set": [
+      {
+       "key": "level",
+       "value": "1"
+      },
+      {
+       "key": "brewPhase",
+       "value": "covered"
+      },
+      {
+       "key": "breaths",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "firstBreath1",
+     "action": "breathe",
+     "to": "firstBreath2",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "1"
+      },
+      {
+       "key": "level",
+       "value": "1"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "firstBreath2",
+     "action": "breathe",
+     "to": "firstBreath3",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "2"
+      },
+      {
+       "key": "level",
+       "value": "2"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "firstBreath3",
+     "action": "breathe",
+     "to": "decantTea",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "3"
+      },
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "decantTea",
+     "action": "decant",
+     "to": "returnTea",
+     "set": [
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "1"
+      },
+      {
+       "key": "brewPhase",
+       "value": "decanted"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "returnTea",
+     "action": "returnLiquor",
+     "to": "secondBreath1",
+     "set": [
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "returned"
+      },
+      {
+       "key": "breaths",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "secondBreath1",
+     "action": "breathe",
+     "to": "secondBreath2",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "1"
+      },
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "secondBreath2",
+     "action": "breathe",
+     "to": "secondBreath3",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "2"
+      },
+      {
+       "key": "level",
+       "value": "4"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "secondBreath3",
+     "action": "breathe",
+     "to": "offerCup",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "3"
+      },
+      {
+       "key": "level",
+       "value": "5"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "offerCup",
+     "action": "liftLid",
+     "to": "openLeaves",
+     "set": [
+      {
+       "key": "liftedLid",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "openLeaves",
+     "action": "takeOpenCup",
+     "to": "afterSip",
+     "set": [
+      {
+       "key": "tastedTea",
+       "value": "true"
+      },
+      {
+       "key": "level",
+       "value": "4"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "served"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "afterSip",
+     "action": "inspectInfusion",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "examinedExtraction",
+       "value": "true"
+      }
+     ],
+     "evidence": "infusion"
+    },
+    {
+     "node": "cupLens",
+     "action": "compareShort",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "teaCompareTime",
+       "value": "short"
+      },
+      {
+       "key": "teaSeenShort",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "cupLens",
+     "action": "compareLong",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "teaCompareTime",
+       "value": "long"
+      },
+      {
+       "key": "teaSeenLong",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "cupLens",
+     "action": "recordTeaCompare",
+     "to": "cupCompared",
+     "set": [
+      {
+       "key": "teaComparisonRecorded",
+       "value": "true"
+      }
+     ],
+     "evidence": "extractionComparison"
+    },
+    {
+     "node": "cupCompared",
+     "action": "repeatTeaCompare",
+     "to": "cupLens",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "cupLens",
+     "action": "compareShort",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "teaCompareTime",
+       "value": "short"
+      },
+      {
+       "key": "teaSeenShort",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "cupLens",
+     "action": "compareLong",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "teaCompareTime",
+       "value": "long"
+      },
+      {
+       "key": "teaSeenLong",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "cupLens",
+     "action": "recordTeaCompare",
+     "to": "cupCompared",
+     "set": [
+      {
+       "key": "teaComparisonRecorded",
+       "value": "true"
+      }
+     ],
+     "evidence": "extractionComparison"
+    },
+    {
+     "node": "cupCompared",
+     "action": "lowerLens",
+     "to": "salonArrival",
+     "set": [
+      {
+       "key": "tastedTea",
+       "value": "true"
+      }
+     ],
+     "evidence": "taste"
+    },
+    {
+     "node": "salonArrival",
+     "action": "salonApproach",
+     "to": "salonCup",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "salonCup",
+     "action": "salonLift",
+     "to": "salonHeld",
+     "set": [
+      {
+       "key": "salonCupLifted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonHeld",
+     "action": "salonWalk",
+     "to": "salonCarryWalk",
+     "set": [
+      {
+       "key": "salonCupCarried",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonCarryWalk",
+     "action": "salonReachDesk",
+     "to": "salonDesk",
+     "set": [
+      {
+       "key": "salonAtDesk",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonDesk",
+     "action": "salonSetCup",
+     "to": "salonPaper",
+     "set": [
+      {
+       "key": "salonCupSet",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonPaper",
+     "action": "salonTakePaper",
+     "to": "salonSheetHeld",
+     "set": [
+      {
+       "key": "salonPaperTaken",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonSheetHeld",
+     "action": "salonLayPaper",
+     "to": "salonCompose",
+     "set": [
+      {
+       "key": "salonPaperLaid",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonCompose",
+     "action": "salonSpring",
+     "to": "salonMade",
+     "set": [
+      {
+       "key": "salonSketch",
+       "value": "spring"
+      }
+     ],
+     "evidence": "salonDraft"
+    },
+    {
+     "node": "salonMade",
+     "action": "salonReframe",
+     "to": "salonCompose",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "salonCompose",
+     "action": "salonFriends",
+     "to": "salonMade",
+     "set": [
+      {
+       "key": "salonSketch",
+       "value": "friends"
+      }
+     ],
+     "evidence": "salonDraft"
+    },
+    {
+     "node": "salonMade",
+     "action": "salonCarry",
+     "to": "kyotoArrival",
+     "set": [
+      {
+       "key": "salonKept",
+       "value": "true"
+      },
+      {
+       "key": "tea",
+       "value": "kyoto"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoArrival",
+     "action": "underEaves",
+     "to": "kyotoPrepare",
+     "set": [
+      {
+       "key": "stall",
+       "value": "eaves"
+      },
+      {
+       "key": "firstApproach",
+       "value": "poet"
+      },
+      {
+       "key": "senchaLeaves",
+       "value": "false"
+      },
+      {
+       "key": "senchaSteeped",
+       "value": "false"
+      },
+      {
+       "key": "senchaServings",
+       "value": "0"
+      },
+      {
+       "key": "senchaOnStands",
+       "value": "false"
+      },
+      {
+       "key": "invited",
+       "value": ""
+      },
+      {
+       "key": "nextInvited",
+       "value": "false"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoPrepare",
+     "action": "addSenchaLeaf",
+     "to": "kyotoSteep",
+     "set": [
+      {
+       "key": "senchaLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoSteep",
+     "action": "steepSencha",
+     "to": "kyotoReady",
+     "set": [
+      {
+       "key": "senchaSteeped",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoReady",
+     "action": "divideSencha",
+     "to": "kyotoPoured",
+     "set": [
+      {
+       "key": "senchaServings",
+       "value": "2"
+      }
+     ],
+     "evidence": "senchaDivision"
+    },
+    {
+     "node": "kyotoPoured",
+     "action": "bringSenchaTray",
+     "to": "kyotoGuests",
+     "set": [
+      {
+       "key": "senchaOnStands",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoGuests",
+     "action": "braceLoad",
+     "to": "kyotoFirst",
+     "set": [
+      {
+       "key": "invited",
+       "value": "porter"
+      },
+      {
+       "key": "support",
+       "value": "hands"
+      },
+      {
+       "key": "spoutTo",
+       "value": "porter"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoFirst",
+     "action": "passNext",
+     "to": "kyotoSecond",
+     "set": [
+      {
+       "key": "nextInvited",
+       "value": "true"
+      }
+     ],
+     "evidence": "baisao"
+    },
+    {
+     "node": "kyotoSecond",
+     "action": "readTeaBook",
+     "to": "kyotoBook",
+     "set": [
+      {
+       "key": "readSenchaBook",
+       "value": "true"
+      }
+     ],
+     "evidence": "sencha"
+    },
+    {
+     "node": "kyotoBook",
+     "action": "drawGathering",
+     "to": "kyotoVerse",
+     "set": [
+      {
+       "key": "kyotoSketch",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoVerse",
+     "action": "readVerse",
+     "to": "kyotoPack",
+     "set": [
+      {
+       "key": "senchaAppreciation",
+       "value": "verse"
+      }
+     ],
+     "evidence": "senchaAesthetics"
+    },
+    {
+     "node": "kyotoPack",
+     "action": "rearrange",
+     "to": "kyotoArrival",
+     "set": [
+      {
+       "key": "kyotoRevisit",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoArrival",
+     "action": "besideRoad",
+     "to": "kyotoPrepare",
+     "set": [
+      {
+       "key": "stall",
+       "value": "road"
+      },
+      {
+       "key": "firstApproach",
+       "value": "porter"
+      },
+      {
+       "key": "senchaLeaves",
+       "value": "false"
+      },
+      {
+       "key": "senchaSteeped",
+       "value": "false"
+      },
+      {
+       "key": "senchaServings",
+       "value": "0"
+      },
+      {
+       "key": "senchaOnStands",
+       "value": "false"
+      },
+      {
+       "key": "invited",
+       "value": ""
+      },
+      {
+       "key": "nextInvited",
+       "value": "false"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoPrepare",
+     "action": "addSenchaLeaf",
+     "to": "kyotoSteep",
+     "set": [
+      {
+       "key": "senchaLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoSteep",
+     "action": "steepSencha",
+     "to": "kyotoReady",
+     "set": [
+      {
+       "key": "senchaSteeped",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoReady",
+     "action": "divideSencha",
+     "to": "kyotoPoured",
+     "set": [
+      {
+       "key": "senchaServings",
+       "value": "2"
+      }
+     ],
+     "evidence": "senchaDivision"
+    },
+    {
+     "node": "kyotoPoured",
+     "action": "bringSenchaTray",
+     "to": "kyotoGuests",
+     "set": [
+      {
+       "key": "senchaOnStands",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoGuests",
+     "action": "poetBowl",
+     "to": "kyotoFirst",
+     "set": [
+      {
+       "key": "invited",
+       "value": "poet"
+      },
+      {
+       "key": "support",
+       "value": "stone"
+      },
+      {
+       "key": "spoutTo",
+       "value": "poet"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoFirst",
+     "action": "passNext",
+     "to": "kyotoSecond",
+     "set": [
+      {
+       "key": "nextInvited",
+       "value": "true"
+      }
+     ],
+     "evidence": "baisao"
+    },
+    {
+     "node": "kyotoSecond",
+     "action": "sketchSeats",
+     "to": "kyotoVerse",
+     "set": [
+      {
+       "key": "kyotoSketch",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoVerse",
+     "action": "inspectFoot",
+     "to": "kyotoPack",
+     "set": [
+      {
+       "key": "senchaAppreciation",
+       "value": "ware"
+      }
+     ],
+     "evidence": "senchaAesthetics"
+    },
+    {
+     "node": "kyotoPack",
+     "action": "keepBowl",
+     "to": "londonCoffeeArrival",
+     "set": [
+      {
+       "key": "tea",
+       "value": "kyoto"
+      },
+      {
+       "key": "teaObject",
+       "value": "bowl"
+      },
+      {
+       "key": "kyotoComplete",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonCoffeeArrival",
+     "action": "enterButtons",
+     "to": "londonCoffeePrep",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "londonCoffeePrep",
+     "action": "grindBeans",
+     "to": "londonGround",
+     "set": [
+      {
+       "key": "londonGround",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonGround",
+     "action": "tipGrounds",
+     "to": "londonGroundsInPot",
+     "set": [
+      {
+       "key": "londonGroundsInPot",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonGroundsInPot",
+     "action": "addHotWater",
+     "to": "londonInfusing",
+     "set": [
+      {
+       "key": "londonWet",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonInfusing",
+     "action": "liftFromHeat",
+     "to": "londonBrewed",
+     "set": [
+      {
+       "key": "londonBrewed",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonBrewed",
+     "action": "pourCoffee",
+     "to": "londonPoured",
+     "set": [
+      {
+       "key": "londonPoured",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonPoured",
+     "action": "layCup",
+     "to": "londonPublicSheet",
+     "set": [
+      {
+       "key": "londonCupOnTable",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonPublicSheet",
+     "action": "readAlone",
+     "to": "londonReadAlone",
+     "set": [
+      {
+       "key": "newspaperUse",
+       "value": "solo"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonReadAlone",
+     "action": "returnIssue",
+     "to": "londonDiscussion",
+     "set": [
+      {
+       "key": "publicPaperReturned",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonDiscussion",
+     "action": "replyOwn",
+     "to": "londonBlankReply",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "londonBlankReply",
+     "action": "replyOwn",
+     "to": "londonBlankReply",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "londonBlankReply",
+     "action": "replyOwn",
+     "to": "londonDraft",
+     "set": [
+      {
+       "key": "londonReplyKind",
+       "value": "own"
+      }
+     ],
+     "evidence": "",
+     "draft": "  留给下一位读者 | A reply from this visit.  "
+    },
+    {
+     "node": "londonDraft",
+     "action": "submitReply",
+     "to": "londonSubmitted",
+     "set": [
+      {
+       "key": "londonSubmission",
+       "value": "pending"
+      },
+      {
+       "key": "europeObject",
+       "value": "issueAndSlip"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonSubmitted",
+     "action": "toMilan",
+     "to": "milanArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanArrival",
+     "action": "watchBar",
+     "to": "milanDose",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanDose",
+     "action": "doseGrounds",
+     "to": "milanDosed",
+     "set": [
+      {
+       "key": "espressoDosed",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanDosed",
+     "action": "lockPortafilter",
+     "to": "milanLocked",
+     "set": [
+      {
+       "key": "espressoLocked",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanLocked",
+     "action": "placeCup",
+     "to": "milanCup",
+     "set": [
+      {
+       "key": "espressoCupInPlace",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanCup",
+     "action": "startPump",
+     "to": "milanRunning",
+     "set": [
+      {
+       "key": "espressoStarted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanRunning",
+     "action": "stopPump",
+     "to": "milanStopped",
+     "set": [
+      {
+       "key": "espressoStopped",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanStopped",
+     "action": "liftShot",
+     "to": "milanBar",
+     "set": [
+      {
+       "key": "espressoPulled",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanBar",
+     "action": "splitShot",
+     "to": "milanSamples",
+     "set": [
+      {
+       "key": "equalAliquots",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanSamples",
+     "action": "addWater",
+     "to": "milanDiluted",
+     "set": [
+      {
+       "key": "dilutionAdded",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanDiluted",
+     "action": "lessCaffeine",
+     "to": "milanCheck",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanCheck",
+     "action": "compareAgain",
+     "to": "milanDiluted",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanDiluted",
+     "action": "sameAmount",
+     "to": "milanMenu",
+     "set": [
+      {
+       "key": "dilutionRecorded",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanMenu",
+     "action": "readMenu",
+     "to": "milanMenuRead",
+     "set": [
+      {
+       "key": "cityMenuRead",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanMenuRead",
+     "action": "traceRoute",
+     "to": "seattleArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleArrival",
+     "action": "chooseMeet",
+     "to": "seattleOrder",
+     "set": [
+      {
+       "key": "cityUse",
+       "value": "meet"
+      },
+      {
+       "key": "cafeStay",
+       "value": "stay"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattleOrder",
+     "action": "orderEspresso",
+     "to": "seattleReady",
+     "set": [
+      {
+       "key": "cityDrink",
+       "value": "espresso"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattleReady",
+     "action": "repeatOrder",
+     "to": "seattleRepeat",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleRepeat",
+     "action": "repeatLatte",
+     "to": "seattleMismatch",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleMismatch",
+     "action": "correctTicket",
+     "to": "seattleRepeat",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleRepeat",
+     "action": "repeatEspresso",
+     "to": "seattleReady",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleReady",
+     "action": "makeOrder",
+     "to": "seattlePickup",
+     "set": [
+      {
+       "key": "cityPrepared",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattlePickup",
+     "action": "carryToSeat",
+     "to": "seattleStay",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleStay",
+     "action": "toLight",
+     "to": "chemArrival",
+     "set": [
+      {
+       "key": "coffee",
+       "value": "city"
+      },
+      {
+       "key": "coffeeObject",
+       "value": "cityCup"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "chemArrival",
+     "action": "compare",
+     "to": "chemOffset",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "chemOffset",
+     "action": "rotateAgain",
+     "to": "chemArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "chemArrival",
+     "action": "compare",
+     "to": "chemIdentical",
+     "set": [],
+     "evidence": "",
+     "align": true
+    },
+    {
+     "node": "chemIdentical",
+     "action": "openMechanism",
+     "to": "signalArrival",
+     "set": [
+      {
+       "key": "structureMatched",
+       "value": "true"
+      }
+     ],
+     "evidence": "matchedStructure"
+    },
+    {
+     "node": "signalArrival",
+     "action": "testAdenosine",
+     "to": "signalAdenosine",
+     "set": [
+      {
+       "key": "signalLigand",
+       "value": "adenosine"
+      },
+      {
+       "key": "observedAdenosine",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "signalAdenosine",
+     "action": "testCaffeine",
+     "to": "signalCaffeine",
+     "set": [
+      {
+       "key": "signalLigand",
+       "value": "caffeine"
+      },
+      {
+       "key": "observedCaffeine",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "signalCaffeine",
+     "action": "cabinet",
+     "to": "cabinetArrival",
+     "set": [
+      {
+       "key": "comparedSignal",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    }
+   ]
+  },
+  {
+   "name": "Meet/latte",
+   "mode": "classroom",
+   "steps": [
+    {
+     "node": "molecule",
+     "action": "touchN",
+     "to": "nitrogenStudy",
+     "set": [
+      {
+       "key": "touchedAtom",
+       "value": "N"
+      }
+     ],
+     "evidence": "ringNitrogenObserved"
+    },
+    {
+     "node": "nitrogenStudy",
+     "action": "touchO",
+     "to": "carbonylStudy",
+     "set": [
+      {
+       "key": "touchedAtom",
+       "value": "O"
+      }
+     ],
+     "evidence": "carbonylObserved"
+    },
+    {
+     "node": "carbonylStudy",
+     "action": "revealBud",
+     "to": "leafReveal",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "leafReveal",
+     "action": "followBasket",
+     "to": "gardenArrival",
+     "set": [
+      {
+       "key": "leafFace",
+       "value": "tip"
+      }
+     ],
+     "evidence": "lu"
+    },
+    {
+     "node": "gardenArrival",
+     "action": "turnShoot",
+     "to": "leafInspect",
+     "set": [
+      {
+       "key": "leafFace",
+       "value": "tip"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "leafInspect",
+     "action": "setSideBySide",
+     "to": "leafCompare",
+     "set": [
+      {
+       "key": "comparedLeaves",
+       "value": "true"
+      },
+      {
+       "key": "leafFace",
+       "value": "old"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "leafCompare",
+     "action": "compareTip",
+     "to": "leafInspect",
+     "set": [
+      {
+       "key": "leafFace",
+       "value": "tip"
+      },
+      {
+       "key": "comparedLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "leafInspect",
+     "action": "pinchTip",
+     "to": "shootInHand",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "shootInHand",
+     "action": "placeBud",
+     "to": "harvest",
+     "set": [
+      {
+       "key": "tenderTip",
+       "value": "true"
+      },
+      {
+       "key": "basketThread",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "harvest",
+     "action": "carryBasket",
+     "to": "basketWalk",
+     "set": [
+      {
+       "key": "basketThread",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "basketWalk",
+     "action": "deliverBasket",
+     "to": "workshop",
+     "set": [
+      {
+       "key": "deliveredFreshLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "workshop",
+     "action": "chargePan",
+     "to": "roastTurn",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "fresh"
+      },
+      {
+       "key": "heat",
+       "value": "45"
+      },
+      {
+       "key": "panTurns",
+       "value": "0"
+      }
+     ],
+     "evidence": "xuQuote"
+    },
+    {
+     "node": "roastTurn",
+     "action": "turnPan",
+     "to": "roastLift",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "soft"
+      },
+      {
+       "key": "heat",
+       "value": "62"
+      },
+      {
+       "key": "toss",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "roastLift",
+     "action": "transferLeaves",
+     "to": "dryLeaves",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "basket"
+      },
+      {
+       "key": "heat",
+       "value": "28"
+      },
+      {
+       "key": "toss",
+       "value": "0"
+      }
+     ],
+     "evidence": "xu"
+    },
+    {
+     "node": "dryLeaves",
+     "action": "coolLeaves",
+     "to": "jarLeaves",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "cool"
+      },
+      {
+       "key": "heat",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "jarLeaves",
+     "action": "sealJar",
+     "to": "jarWalk",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "jar"
+      },
+      {
+       "key": "roasted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "jarWalk",
+     "action": "deliverJar",
+     "to": "teaDoor",
+     "set": [
+      {
+       "key": "deliveredTeaJar",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "teaDoor",
+     "action": "steadyKettle",
+     "to": "potFirst",
+     "set": [
+      {
+       "key": "firstSeat",
+       "value": "pot"
+      },
+      {
+       "key": "kettleSteady",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "potFirst",
+     "action": "catchLid",
+     "to": "merchantWater",
+     "set": [
+      {
+       "key": "lidPassedBy",
+       "value": "guest"
+      },
+      {
+       "key": "stoolClear",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "merchantWater",
+     "action": "waterFirst",
+     "to": "addLeaves",
+     "set": [
+      {
+       "key": "level",
+       "value": "0"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "water"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "addLeaves",
+     "action": "coverLeaves",
+     "to": "firstBreath1",
+     "set": [
+      {
+       "key": "level",
+       "value": "1"
+      },
+      {
+       "key": "brewPhase",
+       "value": "covered"
+      },
+      {
+       "key": "breaths",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "firstBreath1",
+     "action": "restLid",
+     "to": "decantTea",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "3"
+      },
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "decantTea",
+     "action": "decant",
+     "to": "returnTea",
+     "set": [
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "1"
+      },
+      {
+       "key": "brewPhase",
+       "value": "decanted"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "returnTea",
+     "action": "returnLiquor",
+     "to": "secondBreath1",
+     "set": [
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "returned"
+      },
+      {
+       "key": "breaths",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "secondBreath1",
+     "action": "restLid",
+     "to": "offerCup",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "3"
+      },
+      {
+       "key": "level",
+       "value": "5"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "offerCup",
+     "action": "sipTea",
+     "to": "afterSip",
+     "set": [
+      {
+       "key": "tastedTea",
+       "value": "true"
+      },
+      {
+       "key": "level",
+       "value": "4"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "served"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "afterSip",
+     "action": "inspectInfusion",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "examinedExtraction",
+       "value": "true"
+      }
+     ],
+     "evidence": "infusion"
+    },
+    {
+     "node": "cupLens",
+     "action": "compareShort",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "teaCompareTime",
+       "value": "short"
+      },
+      {
+       "key": "teaSeenShort",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "cupLens",
+     "action": "compareLong",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "teaCompareTime",
+       "value": "long"
+      },
+      {
+       "key": "teaSeenLong",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "cupLens",
+     "action": "recordTeaCompare",
+     "to": "cupCompared",
+     "set": [
+      {
+       "key": "teaComparisonRecorded",
+       "value": "true"
+      }
+     ],
+     "evidence": "extractionComparison"
+    },
+    {
+     "node": "cupCompared",
+     "action": "lowerLens",
+     "to": "salonArrival",
+     "set": [
+      {
+       "key": "tastedTea",
+       "value": "true"
+      }
+     ],
+     "evidence": "taste"
+    },
+    {
+     "node": "salonArrival",
+     "action": "salonApproach",
+     "to": "salonCup",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "salonCup",
+     "action": "salonLift",
+     "to": "salonHeld",
+     "set": [
+      {
+       "key": "salonCupLifted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonHeld",
+     "action": "salonWalk",
+     "to": "salonCarryWalk",
+     "set": [
+      {
+       "key": "salonCupCarried",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonCarryWalk",
+     "action": "salonReachDesk",
+     "to": "salonDesk",
+     "set": [
+      {
+       "key": "salonAtDesk",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonDesk",
+     "action": "salonSetCup",
+     "to": "salonPaper",
+     "set": [
+      {
+       "key": "salonCupSet",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonPaper",
+     "action": "salonTakePaper",
+     "to": "salonSheetHeld",
+     "set": [
+      {
+       "key": "salonPaperTaken",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonSheetHeld",
+     "action": "salonLayPaper",
+     "to": "salonCompose",
+     "set": [
+      {
+       "key": "salonPaperLaid",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonCompose",
+     "action": "salonFriends",
+     "to": "salonMade",
+     "set": [
+      {
+       "key": "salonSketch",
+       "value": "friends"
+      }
+     ],
+     "evidence": "salonDraft"
+    },
+    {
+     "node": "salonMade",
+     "action": "salonCarry",
+     "to": "kyotoArrival",
+     "set": [
+      {
+       "key": "salonKept",
+       "value": "true"
+      },
+      {
+       "key": "tea",
+       "value": "kyoto"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoArrival",
+     "action": "besideRoad",
+     "to": "kyotoPrepare",
+     "set": [
+      {
+       "key": "stall",
+       "value": "road"
+      },
+      {
+       "key": "firstApproach",
+       "value": "porter"
+      },
+      {
+       "key": "senchaLeaves",
+       "value": "false"
+      },
+      {
+       "key": "senchaSteeped",
+       "value": "false"
+      },
+      {
+       "key": "senchaServings",
+       "value": "0"
+      },
+      {
+       "key": "senchaOnStands",
+       "value": "false"
+      },
+      {
+       "key": "invited",
+       "value": ""
+      },
+      {
+       "key": "nextInvited",
+       "value": "false"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoPrepare",
+     "action": "addSenchaLeaf",
+     "to": "kyotoSteep",
+     "set": [
+      {
+       "key": "senchaLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoSteep",
+     "action": "steepSencha",
+     "to": "kyotoReady",
+     "set": [
+      {
+       "key": "senchaSteeped",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoReady",
+     "action": "divideSencha",
+     "to": "kyotoPoured",
+     "set": [
+      {
+       "key": "senchaServings",
+       "value": "2"
+      }
+     ],
+     "evidence": "senchaDivision"
+    },
+    {
+     "node": "kyotoPoured",
+     "action": "bringSenchaTray",
+     "to": "kyotoGuests",
+     "set": [
+      {
+       "key": "senchaOnStands",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoGuests",
+     "action": "lowStool",
+     "to": "kyotoFirst",
+     "set": [
+      {
+       "key": "invited",
+       "value": "porter"
+      },
+      {
+       "key": "support",
+       "value": "stool"
+      },
+      {
+       "key": "spoutTo",
+       "value": "porter"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoFirst",
+     "action": "passNext",
+     "to": "kyotoSecond",
+     "set": [
+      {
+       "key": "nextInvited",
+       "value": "true"
+      }
+     ],
+     "evidence": "baisao"
+    },
+    {
+     "node": "kyotoSecond",
+     "action": "sketchSeats",
+     "to": "kyotoVerse",
+     "set": [
+      {
+       "key": "kyotoSketch",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoVerse",
+     "action": "inspectFoot",
+     "to": "kyotoPack",
+     "set": [
+      {
+       "key": "senchaAppreciation",
+       "value": "ware"
+      }
+     ],
+     "evidence": "senchaAesthetics"
+    },
+    {
+     "node": "kyotoPack",
+     "action": "keepBowl",
+     "to": "londonCoffeeArrival",
+     "set": [
+      {
+       "key": "tea",
+       "value": "kyoto"
+      },
+      {
+       "key": "teaObject",
+       "value": "bowl"
+      },
+      {
+       "key": "kyotoComplete",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonCoffeeArrival",
+     "action": "enterButtons",
+     "to": "londonCoffeePrep",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "londonCoffeePrep",
+     "action": "grindBeans",
+     "to": "londonGround",
+     "set": [
+      {
+       "key": "londonGround",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonGround",
+     "action": "tipGrounds",
+     "to": "londonGroundsInPot",
+     "set": [
+      {
+       "key": "londonGroundsInPot",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonGroundsInPot",
+     "action": "addHotWater",
+     "to": "londonInfusing",
+     "set": [
+      {
+       "key": "londonWet",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonInfusing",
+     "action": "liftFromHeat",
+     "to": "londonBrewed",
+     "set": [
+      {
+       "key": "londonBrewed",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonBrewed",
+     "action": "pourCoffee",
+     "to": "londonPoured",
+     "set": [
+      {
+       "key": "londonPoured",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonPoured",
+     "action": "layCup",
+     "to": "londonPublicSheet",
+     "set": [
+      {
+       "key": "londonCupOnTable",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonPublicSheet",
+     "action": "shareSheet",
+     "to": "londonReadShared",
+     "set": [
+      {
+       "key": "newspaperUse",
+       "value": "shared"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonReadShared",
+     "action": "hearReader",
+     "to": "londonDiscussion",
+     "set": [
+      {
+       "key": "londonDiscussed",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonDiscussion",
+     "action": "replyMargin",
+     "to": "londonDraft",
+     "set": [
+      {
+       "key": "londonReplyKind",
+       "value": "margin"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonDraft",
+     "action": "submitReply",
+     "to": "londonSubmitted",
+     "set": [
+      {
+       "key": "londonSubmission",
+       "value": "pending"
+      },
+      {
+       "key": "europeObject",
+       "value": "issueAndSlip"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonSubmitted",
+     "action": "toMilan",
+     "to": "milanArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanArrival",
+     "action": "watchBar",
+     "to": "milanDose",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanDose",
+     "action": "doseGrounds",
+     "to": "milanDosed",
+     "set": [
+      {
+       "key": "espressoDosed",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanDosed",
+     "action": "lockPortafilter",
+     "to": "milanLocked",
+     "set": [
+      {
+       "key": "espressoLocked",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanLocked",
+     "action": "placeCup",
+     "to": "milanCup",
+     "set": [
+      {
+       "key": "espressoCupInPlace",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanCup",
+     "action": "startPump",
+     "to": "milanRunning",
+     "set": [
+      {
+       "key": "espressoStarted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanRunning",
+     "action": "stopPump",
+     "to": "milanStopped",
+     "set": [
+      {
+       "key": "espressoStopped",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanStopped",
+     "action": "liftShot",
+     "to": "milanBar",
+     "set": [
+      {
+       "key": "espressoPulled",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanBar",
+     "action": "splitShot",
+     "to": "milanSamples",
+     "set": [
+      {
+       "key": "equalAliquots",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanSamples",
+     "action": "addWater",
+     "to": "milanDiluted",
+     "set": [
+      {
+       "key": "dilutionAdded",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanDiluted",
+     "action": "sameAmount",
+     "to": "milanMenu",
+     "set": [
+      {
+       "key": "dilutionRecorded",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanMenu",
+     "action": "readMenu",
+     "to": "milanMenuRead",
+     "set": [
+      {
+       "key": "cityMenuRead",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanMenuRead",
+     "action": "traceRoute",
+     "to": "seattleArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleArrival",
+     "action": "chooseMeet",
+     "to": "seattleOrder",
+     "set": [
+      {
+       "key": "cityUse",
+       "value": "meet"
+      },
+      {
+       "key": "cafeStay",
+       "value": "stay"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattleOrder",
+     "action": "orderLatte",
+     "to": "seattleReady",
+     "set": [
+      {
+       "key": "cityDrink",
+       "value": "latte"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattleReady",
+     "action": "repeatOrder",
+     "to": "seattleRepeat",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleRepeat",
+     "action": "repeatEspresso",
+     "to": "seattleMismatch",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleMismatch",
+     "action": "correctTicket",
+     "to": "seattleRepeat",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleRepeat",
+     "action": "repeatLatte",
+     "to": "seattleReady",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleReady",
+     "action": "makeOrder",
+     "to": "seattlePickup",
+     "set": [
+      {
+       "key": "cityPrepared",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattlePickup",
+     "action": "carryToSeat",
+     "to": "seattleStay",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleStay",
+     "action": "toLight",
+     "to": "chemArrival",
+     "set": [
+      {
+       "key": "coffee",
+       "value": "city"
+      },
+      {
+       "key": "coffeeObject",
+       "value": "cityCup"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "chemArrival",
+     "action": "compare",
+     "to": "chemOffset",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "chemOffset",
+     "action": "rotateAgain",
+     "to": "chemArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "chemArrival",
+     "action": "compare",
+     "to": "chemIdentical",
+     "set": [],
+     "evidence": "",
+     "align": true
+    },
+    {
+     "node": "chemIdentical",
+     "action": "openMechanism",
+     "to": "signalArrival",
+     "set": [
+      {
+       "key": "structureMatched",
+       "value": "true"
+      }
+     ],
+     "evidence": "matchedStructure"
+    },
+    {
+     "node": "signalArrival",
+     "action": "testCaffeine",
+     "to": "signalCaffeine",
+     "set": [
+      {
+       "key": "signalLigand",
+       "value": "caffeine"
+      },
+      {
+       "key": "observedCaffeine",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "signalCaffeine",
+     "action": "testAdenosine",
+     "to": "signalAdenosine",
+     "set": [
+      {
+       "key": "signalLigand",
+       "value": "adenosine"
+      },
+      {
+       "key": "observedAdenosine",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "signalAdenosine",
+     "action": "cabinet",
+     "to": "cabinetArrival",
+     "set": [
+      {
+       "key": "comparedSignal",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    }
+   ]
+  },
+  {
+   "name": "Read/espresso",
+   "mode": "personal",
+   "steps": [
+    {
+     "node": "molecule",
+     "action": "touchO",
+     "to": "carbonylStudy",
+     "set": [
+      {
+       "key": "touchedAtom",
+       "value": "O"
+      }
+     ],
+     "evidence": "carbonylObserved"
+    },
+    {
+     "node": "carbonylStudy",
+     "action": "revealBud",
+     "to": "leafReveal",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "leafReveal",
+     "action": "followBasket",
+     "to": "gardenArrival",
+     "set": [
+      {
+       "key": "leafFace",
+       "value": "tip"
+      }
+     ],
+     "evidence": "lu"
+    },
+    {
+     "node": "gardenArrival",
+     "action": "offerMature",
+     "to": "leafCompare",
+     "set": [
+      {
+       "key": "comparedLeaves",
+       "value": "true"
+      },
+      {
+       "key": "leafFace",
+       "value": "old"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "leafCompare",
+     "action": "compareTip",
+     "to": "leafInspect",
+     "set": [
+      {
+       "key": "leafFace",
+       "value": "tip"
+      },
+      {
+       "key": "comparedLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "leafInspect",
+     "action": "pinchTip",
+     "to": "shootInHand",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "shootInHand",
+     "action": "placeBud",
+     "to": "harvest",
+     "set": [
+      {
+       "key": "tenderTip",
+       "value": "true"
+      },
+      {
+       "key": "basketThread",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "harvest",
+     "action": "extraPicking",
+     "to": "gatherExtra",
+     "set": [
+      {
+       "key": "extraPick",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "gatherExtra",
+     "action": "crossBridge",
+     "to": "basketWalk",
+     "set": [
+      {
+       "key": "basketThread",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "basketWalk",
+     "action": "deliverBasket",
+     "to": "workshop",
+     "set": [
+      {
+       "key": "deliveredFreshLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "workshop",
+     "action": "chargePan",
+     "to": "roastTurn",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "fresh"
+      },
+      {
+       "key": "heat",
+       "value": "45"
+      },
+      {
+       "key": "panTurns",
+       "value": "0"
+      }
+     ],
+     "evidence": "xuQuote"
+    },
+    {
+     "node": "roastTurn",
+     "action": "lingerPan",
+     "to": "roastScorch",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "brown"
+      },
+      {
+       "key": "heat",
+       "value": "86"
+      },
+      {
+       "key": "panTurns",
+       "value": "0"
+      },
+      {
+       "key": "toss",
+       "value": "0"
+      },
+      {
+       "key": "scorched",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "roastScorch",
+     "action": "removePinch",
+     "to": "roastLift",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "soft"
+      },
+      {
+       "key": "heat",
+       "value": "56"
+      },
+      {
+       "key": "toss",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "roastLift",
+     "action": "transferLeaves",
+     "to": "dryLeaves",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "basket"
+      },
+      {
+       "key": "heat",
+       "value": "28"
+      },
+      {
+       "key": "toss",
+       "value": "0"
+      }
+     ],
+     "evidence": "xu"
+    },
+    {
+     "node": "dryLeaves",
+     "action": "coolLeaves",
+     "to": "jarLeaves",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "cool"
+      },
+      {
+       "key": "heat",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "jarLeaves",
+     "action": "sealJar",
+     "to": "jarWalk",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "jar"
+      },
+      {
+       "key": "roasted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "jarWalk",
+     "action": "deliverJar",
+     "to": "teaDoor",
+     "set": [
+      {
+       "key": "deliveredTeaJar",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "teaDoor",
+     "action": "clearStool",
+     "to": "seatFirst",
+     "set": [
+      {
+       "key": "firstSeat",
+       "value": "porter"
+      },
+      {
+       "key": "stoolClear",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seatFirst",
+     "action": "passBasket",
+     "to": "merchantWater",
+     "set": [
+      {
+       "key": "basketPassedBy",
+       "value": "porter"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "merchantWater",
+     "action": "waterFirst",
+     "to": "addLeaves",
+     "set": [
+      {
+       "key": "level",
+       "value": "0"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "water"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "addLeaves",
+     "action": "coverLeaves",
+     "to": "firstBreath1",
+     "set": [
+      {
+       "key": "level",
+       "value": "1"
+      },
+      {
+       "key": "brewPhase",
+       "value": "covered"
+      },
+      {
+       "key": "breaths",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "firstBreath1",
+     "action": "breathe",
+     "to": "firstBreath2",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "1"
+      },
+      {
+       "key": "level",
+       "value": "1"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "firstBreath2",
+     "action": "restLid",
+     "to": "decantTea",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "3"
+      },
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "decantTea",
+     "action": "decant",
+     "to": "returnTea",
+     "set": [
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "1"
+      },
+      {
+       "key": "brewPhase",
+       "value": "decanted"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "returnTea",
+     "action": "returnLiquor",
+     "to": "secondBreath1",
+     "set": [
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "returned"
+      },
+      {
+       "key": "breaths",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "secondBreath1",
+     "action": "breathe",
+     "to": "secondBreath2",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "1"
+      },
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "secondBreath2",
+     "action": "restLid",
+     "to": "offerCup",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "3"
+      },
+      {
+       "key": "level",
+       "value": "5"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "offerCup",
+     "action": "liftLid",
+     "to": "openLeaves",
+     "set": [
+      {
+       "key": "liftedLid",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "openLeaves",
+     "action": "takeOpenCup",
+     "to": "afterSip",
+     "set": [
+      {
+       "key": "tastedTea",
+       "value": "true"
+      },
+      {
+       "key": "level",
+       "value": "4"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "served"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "afterSip",
+     "action": "inspectInfusion",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "examinedExtraction",
+       "value": "true"
+      }
+     ],
+     "evidence": "infusion"
+    },
+    {
+     "node": "cupLens",
+     "action": "compareShort",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "teaCompareTime",
+       "value": "short"
+      },
+      {
+       "key": "teaSeenShort",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "cupLens",
+     "action": "compareLong",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "teaCompareTime",
+       "value": "long"
+      },
+      {
+       "key": "teaSeenLong",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "cupLens",
+     "action": "recordTeaCompare",
+     "to": "cupCompared",
+     "set": [
+      {
+       "key": "teaComparisonRecorded",
+       "value": "true"
+      }
+     ],
+     "evidence": "extractionComparison"
+    },
+    {
+     "node": "cupCompared",
+     "action": "lowerLens",
+     "to": "salonArrival",
+     "set": [
+      {
+       "key": "tastedTea",
+       "value": "true"
+      }
+     ],
+     "evidence": "taste"
+    },
+    {
+     "node": "salonArrival",
+     "action": "salonApproach",
+     "to": "salonCup",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "salonCup",
+     "action": "salonLift",
+     "to": "salonHeld",
+     "set": [
+      {
+       "key": "salonCupLifted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonHeld",
+     "action": "salonWalk",
+     "to": "salonCarryWalk",
+     "set": [
+      {
+       "key": "salonCupCarried",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonCarryWalk",
+     "action": "salonReachDesk",
+     "to": "salonDesk",
+     "set": [
+      {
+       "key": "salonAtDesk",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonDesk",
+     "action": "salonSetCup",
+     "to": "salonPaper",
+     "set": [
+      {
+       "key": "salonCupSet",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonPaper",
+     "action": "salonTakePaper",
+     "to": "salonSheetHeld",
+     "set": [
+      {
+       "key": "salonPaperTaken",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonSheetHeld",
+     "action": "salonLayPaper",
+     "to": "salonCompose",
+     "set": [
+      {
+       "key": "salonPaperLaid",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonCompose",
+     "action": "salonSpring",
+     "to": "salonMade",
+     "set": [
+      {
+       "key": "salonSketch",
+       "value": "spring"
+      }
+     ],
+     "evidence": "salonDraft"
+    },
+    {
+     "node": "salonMade",
+     "action": "salonReframe",
+     "to": "salonCompose",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "salonCompose",
+     "action": "salonFriends",
+     "to": "salonMade",
+     "set": [
+      {
+       "key": "salonSketch",
+       "value": "friends"
+      }
+     ],
+     "evidence": "salonDraft"
+    },
+    {
+     "node": "salonMade",
+     "action": "salonCarry",
+     "to": "kyotoArrival",
+     "set": [
+      {
+       "key": "salonKept",
+       "value": "true"
+      },
+      {
+       "key": "tea",
+       "value": "kyoto"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoArrival",
+     "action": "underEaves",
+     "to": "kyotoPrepare",
+     "set": [
+      {
+       "key": "stall",
+       "value": "eaves"
+      },
+      {
+       "key": "firstApproach",
+       "value": "poet"
+      },
+      {
+       "key": "senchaLeaves",
+       "value": "false"
+      },
+      {
+       "key": "senchaSteeped",
+       "value": "false"
+      },
+      {
+       "key": "senchaServings",
+       "value": "0"
+      },
+      {
+       "key": "senchaOnStands",
+       "value": "false"
+      },
+      {
+       "key": "invited",
+       "value": ""
+      },
+      {
+       "key": "nextInvited",
+       "value": "false"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoPrepare",
+     "action": "addSenchaLeaf",
+     "to": "kyotoSteep",
+     "set": [
+      {
+       "key": "senchaLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoSteep",
+     "action": "steepSencha",
+     "to": "kyotoReady",
+     "set": [
+      {
+       "key": "senchaSteeped",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoReady",
+     "action": "divideSencha",
+     "to": "kyotoPoured",
+     "set": [
+      {
+       "key": "senchaServings",
+       "value": "2"
+      }
+     ],
+     "evidence": "senchaDivision"
+    },
+    {
+     "node": "kyotoPoured",
+     "action": "bringSenchaTray",
+     "to": "kyotoGuests",
+     "set": [
+      {
+       "key": "senchaOnStands",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoGuests",
+     "action": "poetBowl",
+     "to": "kyotoFirst",
+     "set": [
+      {
+       "key": "invited",
+       "value": "poet"
+      },
+      {
+       "key": "support",
+       "value": "stone"
+      },
+      {
+       "key": "spoutTo",
+       "value": "poet"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoFirst",
+     "action": "passNext",
+     "to": "kyotoSecond",
+     "set": [
+      {
+       "key": "nextInvited",
+       "value": "true"
+      }
+     ],
+     "evidence": "baisao"
+    },
+    {
+     "node": "kyotoSecond",
+     "action": "readTeaBook",
+     "to": "kyotoBook",
+     "set": [
+      {
+       "key": "readSenchaBook",
+       "value": "true"
+      }
+     ],
+     "evidence": "sencha"
+    },
+    {
+     "node": "kyotoBook",
+     "action": "drawGathering",
+     "to": "kyotoVerse",
+     "set": [
+      {
+       "key": "kyotoSketch",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoVerse",
+     "action": "readVerse",
+     "to": "kyotoPack",
+     "set": [
+      {
+       "key": "senchaAppreciation",
+       "value": "verse"
+      }
+     ],
+     "evidence": "senchaAesthetics"
+    },
+    {
+     "node": "kyotoPack",
+     "action": "keepBowl",
+     "to": "londonCoffeeArrival",
+     "set": [
+      {
+       "key": "tea",
+       "value": "kyoto"
+      },
+      {
+       "key": "teaObject",
+       "value": "bowl"
+      },
+      {
+       "key": "kyotoComplete",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonCoffeeArrival",
+     "action": "enterButtons",
+     "to": "londonCoffeePrep",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "londonCoffeePrep",
+     "action": "grindBeans",
+     "to": "londonGround",
+     "set": [
+      {
+       "key": "londonGround",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonGround",
+     "action": "tipGrounds",
+     "to": "londonGroundsInPot",
+     "set": [
+      {
+       "key": "londonGroundsInPot",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonGroundsInPot",
+     "action": "addHotWater",
+     "to": "londonInfusing",
+     "set": [
+      {
+       "key": "londonWet",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonInfusing",
+     "action": "liftFromHeat",
+     "to": "londonBrewed",
+     "set": [
+      {
+       "key": "londonBrewed",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonBrewed",
+     "action": "pourCoffee",
+     "to": "londonPoured",
+     "set": [
+      {
+       "key": "londonPoured",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonPoured",
+     "action": "layCup",
+     "to": "londonPublicSheet",
+     "set": [
+      {
+       "key": "londonCupOnTable",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonPublicSheet",
+     "action": "readAlone",
+     "to": "londonReadAlone",
+     "set": [
+      {
+       "key": "newspaperUse",
+       "value": "solo"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonReadAlone",
+     "action": "returnIssue",
+     "to": "londonDiscussion",
+     "set": [
+      {
+       "key": "publicPaperReturned",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonDiscussion",
+     "action": "replyPass",
+     "to": "londonDraft",
+     "set": [
+      {
+       "key": "londonReplyKind",
+       "value": "pass"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonDraft",
+     "action": "submitReply",
+     "to": "londonSubmitted",
+     "set": [
+      {
+       "key": "londonSubmission",
+       "value": "pending"
+      },
+      {
+       "key": "europeObject",
+       "value": "issueAndSlip"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonSubmitted",
+     "action": "toMilan",
+     "to": "milanArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanArrival",
+     "action": "watchBar",
+     "to": "milanDose",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanDose",
+     "action": "doseGrounds",
+     "to": "milanDosed",
+     "set": [
+      {
+       "key": "espressoDosed",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanDosed",
+     "action": "lockPortafilter",
+     "to": "milanLocked",
+     "set": [
+      {
+       "key": "espressoLocked",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanLocked",
+     "action": "placeCup",
+     "to": "milanCup",
+     "set": [
+      {
+       "key": "espressoCupInPlace",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanCup",
+     "action": "startPump",
+     "to": "milanRunning",
+     "set": [
+      {
+       "key": "espressoStarted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanRunning",
+     "action": "stopPump",
+     "to": "milanStopped",
+     "set": [
+      {
+       "key": "espressoStopped",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanStopped",
+     "action": "liftShot",
+     "to": "milanBar",
+     "set": [
+      {
+       "key": "espressoPulled",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanBar",
+     "action": "splitShot",
+     "to": "milanSamples",
+     "set": [
+      {
+       "key": "equalAliquots",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanSamples",
+     "action": "addWater",
+     "to": "milanDiluted",
+     "set": [
+      {
+       "key": "dilutionAdded",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanDiluted",
+     "action": "lessCaffeine",
+     "to": "milanCheck",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanCheck",
+     "action": "compareAgain",
+     "to": "milanDiluted",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanDiluted",
+     "action": "sameAmount",
+     "to": "milanMenu",
+     "set": [
+      {
+       "key": "dilutionRecorded",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanMenu",
+     "action": "readMenu",
+     "to": "milanMenuRead",
+     "set": [
+      {
+       "key": "cityMenuRead",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanMenuRead",
+     "action": "traceRoute",
+     "to": "seattleArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleArrival",
+     "action": "chooseWork",
+     "to": "seattleOrder",
+     "set": [
+      {
+       "key": "cityUse",
+       "value": "work"
+      },
+      {
+       "key": "cafeStay",
+       "value": "work"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattleOrder",
+     "action": "orderEspresso",
+     "to": "seattleReady",
+     "set": [
+      {
+       "key": "cityDrink",
+       "value": "espresso"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattleReady",
+     "action": "repeatOrder",
+     "to": "seattleRepeat",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleRepeat",
+     "action": "repeatLatte",
+     "to": "seattleMismatch",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleMismatch",
+     "action": "correctTicket",
+     "to": "seattleRepeat",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleRepeat",
+     "action": "repeatEspresso",
+     "to": "seattleReady",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleReady",
+     "action": "makeOrder",
+     "to": "seattlePickup",
+     "set": [
+      {
+       "key": "cityPrepared",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattlePickup",
+     "action": "carryToDesk",
+     "to": "seattleWork",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleWork",
+     "action": "toLight",
+     "to": "chemArrival",
+     "set": [
+      {
+       "key": "coffee",
+       "value": "city"
+      },
+      {
+       "key": "coffeeObject",
+       "value": "cityCup"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "chemArrival",
+     "action": "compare",
+     "to": "chemOffset",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "chemOffset",
+     "action": "rotateAgain",
+     "to": "chemArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "chemArrival",
+     "action": "compare",
+     "to": "chemIdentical",
+     "set": [],
+     "evidence": "",
+     "align": true
+    },
+    {
+     "node": "chemIdentical",
+     "action": "openMechanism",
+     "to": "signalArrival",
+     "set": [
+      {
+       "key": "structureMatched",
+       "value": "true"
+      }
+     ],
+     "evidence": "matchedStructure"
+    },
+    {
+     "node": "signalArrival",
+     "action": "testAdenosine",
+     "to": "signalAdenosine",
+     "set": [
+      {
+       "key": "signalLigand",
+       "value": "adenosine"
+      },
+      {
+       "key": "observedAdenosine",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "signalAdenosine",
+     "action": "testCaffeine",
+     "to": "signalCaffeine",
+     "set": [
+      {
+       "key": "signalLigand",
+       "value": "caffeine"
+      },
+      {
+       "key": "observedCaffeine",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "signalCaffeine",
+     "action": "cabinet",
+     "to": "cabinetArrival",
+     "set": [
+      {
+       "key": "comparedSignal",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    }
+   ]
+  },
+  {
+   "name": "Read/latte",
+   "mode": "classroom",
+   "steps": [
+    {
+     "node": "molecule",
+     "action": "touchN",
+     "to": "nitrogenStudy",
+     "set": [
+      {
+       "key": "touchedAtom",
+       "value": "N"
+      }
+     ],
+     "evidence": "ringNitrogenObserved"
+    },
+    {
+     "node": "nitrogenStudy",
+     "action": "revealBud",
+     "to": "leafReveal",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "leafReveal",
+     "action": "followBasket",
+     "to": "gardenArrival",
+     "set": [
+      {
+       "key": "leafFace",
+       "value": "tip"
+      }
+     ],
+     "evidence": "lu"
+    },
+    {
+     "node": "gardenArrival",
+     "action": "watchThumb",
+     "to": "leafGesture",
+     "set": [
+      {
+       "key": "sawGesture",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "leafGesture",
+     "action": "takeShoot",
+     "to": "leafInspect",
+     "set": [
+      {
+       "key": "leafFace",
+       "value": "tip"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "leafInspect",
+     "action": "pinchTip",
+     "to": "shootInHand",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "shootInHand",
+     "action": "placeBud",
+     "to": "harvest",
+     "set": [
+      {
+       "key": "tenderTip",
+       "value": "true"
+      },
+      {
+       "key": "basketThread",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "harvest",
+     "action": "carryBasket",
+     "to": "basketWalk",
+     "set": [
+      {
+       "key": "basketThread",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "basketWalk",
+     "action": "deliverBasket",
+     "to": "workshop",
+     "set": [
+      {
+       "key": "deliveredFreshLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "workshop",
+     "action": "chargePan",
+     "to": "roastTurn",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "fresh"
+      },
+      {
+       "key": "heat",
+       "value": "45"
+      },
+      {
+       "key": "panTurns",
+       "value": "0"
+      }
+     ],
+     "evidence": "xuQuote"
+    },
+    {
+     "node": "roastTurn",
+     "action": "turnPan",
+     "to": "roastLift",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "soft"
+      },
+      {
+       "key": "heat",
+       "value": "62"
+      },
+      {
+       "key": "toss",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "roastLift",
+     "action": "transferLeaves",
+     "to": "dryLeaves",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "basket"
+      },
+      {
+       "key": "heat",
+       "value": "28"
+      },
+      {
+       "key": "toss",
+       "value": "0"
+      }
+     ],
+     "evidence": "xu"
+    },
+    {
+     "node": "dryLeaves",
+     "action": "coolLeaves",
+     "to": "jarLeaves",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "cool"
+      },
+      {
+       "key": "heat",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "jarLeaves",
+     "action": "sealJar",
+     "to": "jarWalk",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "jar"
+      },
+      {
+       "key": "roasted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "jarWalk",
+     "action": "deliverJar",
+     "to": "teaDoor",
+     "set": [
+      {
+       "key": "deliveredTeaJar",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "teaDoor",
+     "action": "steadyKettle",
+     "to": "potFirst",
+     "set": [
+      {
+       "key": "firstSeat",
+       "value": "pot"
+      },
+      {
+       "key": "kettleSteady",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "potFirst",
+     "action": "catchLid",
+     "to": "merchantWater",
+     "set": [
+      {
+       "key": "lidPassedBy",
+       "value": "guest"
+      },
+      {
+       "key": "stoolClear",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "merchantWater",
+     "action": "waterFirst",
+     "to": "addLeaves",
+     "set": [
+      {
+       "key": "level",
+       "value": "0"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "water"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "addLeaves",
+     "action": "coverLeaves",
+     "to": "firstBreath1",
+     "set": [
+      {
+       "key": "level",
+       "value": "1"
+      },
+      {
+       "key": "brewPhase",
+       "value": "covered"
+      },
+      {
+       "key": "breaths",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "firstBreath1",
+     "action": "breathe",
+     "to": "firstBreath2",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "1"
+      },
+      {
+       "key": "level",
+       "value": "1"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "firstBreath2",
+     "action": "breathe",
+     "to": "firstBreath3",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "2"
+      },
+      {
+       "key": "level",
+       "value": "2"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "firstBreath3",
+     "action": "breathe",
+     "to": "decantTea",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "3"
+      },
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "decantTea",
+     "action": "decant",
+     "to": "returnTea",
+     "set": [
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "1"
+      },
+      {
+       "key": "brewPhase",
+       "value": "decanted"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "returnTea",
+     "action": "returnLiquor",
+     "to": "secondBreath1",
+     "set": [
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "returned"
+      },
+      {
+       "key": "breaths",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "secondBreath1",
+     "action": "breathe",
+     "to": "secondBreath2",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "1"
+      },
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "secondBreath2",
+     "action": "breathe",
+     "to": "secondBreath3",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "2"
+      },
+      {
+       "key": "level",
+       "value": "4"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "secondBreath3",
+     "action": "breathe",
+     "to": "offerCup",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "3"
+      },
+      {
+       "key": "level",
+       "value": "5"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "offerCup",
+     "action": "sipTea",
+     "to": "afterSip",
+     "set": [
+      {
+       "key": "tastedTea",
+       "value": "true"
+      },
+      {
+       "key": "level",
+       "value": "4"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "served"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "afterSip",
+     "action": "inspectInfusion",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "examinedExtraction",
+       "value": "true"
+      }
+     ],
+     "evidence": "infusion"
+    },
+    {
+     "node": "cupLens",
+     "action": "compareShort",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "teaCompareTime",
+       "value": "short"
+      },
+      {
+       "key": "teaSeenShort",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "cupLens",
+     "action": "compareLong",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "teaCompareTime",
+       "value": "long"
+      },
+      {
+       "key": "teaSeenLong",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "cupLens",
+     "action": "recordTeaCompare",
+     "to": "cupCompared",
+     "set": [
+      {
+       "key": "teaComparisonRecorded",
+       "value": "true"
+      }
+     ],
+     "evidence": "extractionComparison"
+    },
+    {
+     "node": "cupCompared",
+     "action": "lowerLens",
+     "to": "salonArrival",
+     "set": [
+      {
+       "key": "tastedTea",
+       "value": "true"
+      }
+     ],
+     "evidence": "taste"
+    },
+    {
+     "node": "salonArrival",
+     "action": "salonApproach",
+     "to": "salonCup",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "salonCup",
+     "action": "salonLift",
+     "to": "salonHeld",
+     "set": [
+      {
+       "key": "salonCupLifted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonHeld",
+     "action": "salonWalk",
+     "to": "salonCarryWalk",
+     "set": [
+      {
+       "key": "salonCupCarried",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonCarryWalk",
+     "action": "salonReachDesk",
+     "to": "salonDesk",
+     "set": [
+      {
+       "key": "salonAtDesk",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonDesk",
+     "action": "salonSetCup",
+     "to": "salonPaper",
+     "set": [
+      {
+       "key": "salonCupSet",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonPaper",
+     "action": "salonTakePaper",
+     "to": "salonSheetHeld",
+     "set": [
+      {
+       "key": "salonPaperTaken",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonSheetHeld",
+     "action": "salonLayPaper",
+     "to": "salonCompose",
+     "set": [
+      {
+       "key": "salonPaperLaid",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonCompose",
+     "action": "salonFriends",
+     "to": "salonMade",
+     "set": [
+      {
+       "key": "salonSketch",
+       "value": "friends"
+      }
+     ],
+     "evidence": "salonDraft"
+    },
+    {
+     "node": "salonMade",
+     "action": "salonCarry",
+     "to": "kyotoArrival",
+     "set": [
+      {
+       "key": "salonKept",
+       "value": "true"
+      },
+      {
+       "key": "tea",
+       "value": "kyoto"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoArrival",
+     "action": "besideRoad",
+     "to": "kyotoPrepare",
+     "set": [
+      {
+       "key": "stall",
+       "value": "road"
+      },
+      {
+       "key": "firstApproach",
+       "value": "porter"
+      },
+      {
+       "key": "senchaLeaves",
+       "value": "false"
+      },
+      {
+       "key": "senchaSteeped",
+       "value": "false"
+      },
+      {
+       "key": "senchaServings",
+       "value": "0"
+      },
+      {
+       "key": "senchaOnStands",
+       "value": "false"
+      },
+      {
+       "key": "invited",
+       "value": ""
+      },
+      {
+       "key": "nextInvited",
+       "value": "false"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoPrepare",
+     "action": "addSenchaLeaf",
+     "to": "kyotoSteep",
+     "set": [
+      {
+       "key": "senchaLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoSteep",
+     "action": "steepSencha",
+     "to": "kyotoReady",
+     "set": [
+      {
+       "key": "senchaSteeped",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoReady",
+     "action": "divideSencha",
+     "to": "kyotoPoured",
+     "set": [
+      {
+       "key": "senchaServings",
+       "value": "2"
+      }
+     ],
+     "evidence": "senchaDivision"
+    },
+    {
+     "node": "kyotoPoured",
+     "action": "bringSenchaTray",
+     "to": "kyotoGuests",
+     "set": [
+      {
+       "key": "senchaOnStands",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoGuests",
+     "action": "braceLoad",
+     "to": "kyotoFirst",
+     "set": [
+      {
+       "key": "invited",
+       "value": "porter"
+      },
+      {
+       "key": "support",
+       "value": "hands"
+      },
+      {
+       "key": "spoutTo",
+       "value": "porter"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoFirst",
+     "action": "passNext",
+     "to": "kyotoSecond",
+     "set": [
+      {
+       "key": "nextInvited",
+       "value": "true"
+      }
+     ],
+     "evidence": "baisao"
+    },
+    {
+     "node": "kyotoSecond",
+     "action": "sketchSeats",
+     "to": "kyotoVerse",
+     "set": [
+      {
+       "key": "kyotoSketch",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoVerse",
+     "action": "inspectFoot",
+     "to": "kyotoPack",
+     "set": [
+      {
+       "key": "senchaAppreciation",
+       "value": "ware"
+      }
+     ],
+     "evidence": "senchaAesthetics"
+    },
+    {
+     "node": "kyotoPack",
+     "action": "keepBowl",
+     "to": "londonCoffeeArrival",
+     "set": [
+      {
+       "key": "tea",
+       "value": "kyoto"
+      },
+      {
+       "key": "teaObject",
+       "value": "bowl"
+      },
+      {
+       "key": "kyotoComplete",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonCoffeeArrival",
+     "action": "enterButtons",
+     "to": "londonCoffeePrep",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "londonCoffeePrep",
+     "action": "grindBeans",
+     "to": "londonGround",
+     "set": [
+      {
+       "key": "londonGround",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonGround",
+     "action": "tipGrounds",
+     "to": "londonGroundsInPot",
+     "set": [
+      {
+       "key": "londonGroundsInPot",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonGroundsInPot",
+     "action": "addHotWater",
+     "to": "londonInfusing",
+     "set": [
+      {
+       "key": "londonWet",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonInfusing",
+     "action": "liftFromHeat",
+     "to": "londonBrewed",
+     "set": [
+      {
+       "key": "londonBrewed",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonBrewed",
+     "action": "pourCoffee",
+     "to": "londonPoured",
+     "set": [
+      {
+       "key": "londonPoured",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonPoured",
+     "action": "layCup",
+     "to": "londonPublicSheet",
+     "set": [
+      {
+       "key": "londonCupOnTable",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonPublicSheet",
+     "action": "shareSheet",
+     "to": "londonReadShared",
+     "set": [
+      {
+       "key": "newspaperUse",
+       "value": "shared"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonReadShared",
+     "action": "hearReader",
+     "to": "londonDiscussion",
+     "set": [
+      {
+       "key": "londonDiscussed",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonDiscussion",
+     "action": "replyOwn",
+     "to": "londonBlankReply",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "londonBlankReply",
+     "action": "replyPass",
+     "to": "londonDraft",
+     "set": [
+      {
+       "key": "londonReplyKind",
+       "value": "pass"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonDraft",
+     "action": "submitReply",
+     "to": "londonSubmitted",
+     "set": [
+      {
+       "key": "londonSubmission",
+       "value": "pending"
+      },
+      {
+       "key": "europeObject",
+       "value": "issueAndSlip"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonSubmitted",
+     "action": "toMilan",
+     "to": "milanArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanArrival",
+     "action": "watchBar",
+     "to": "milanDose",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanDose",
+     "action": "doseGrounds",
+     "to": "milanDosed",
+     "set": [
+      {
+       "key": "espressoDosed",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanDosed",
+     "action": "lockPortafilter",
+     "to": "milanLocked",
+     "set": [
+      {
+       "key": "espressoLocked",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanLocked",
+     "action": "placeCup",
+     "to": "milanCup",
+     "set": [
+      {
+       "key": "espressoCupInPlace",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanCup",
+     "action": "startPump",
+     "to": "milanRunning",
+     "set": [
+      {
+       "key": "espressoStarted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanRunning",
+     "action": "stopPump",
+     "to": "milanStopped",
+     "set": [
+      {
+       "key": "espressoStopped",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanStopped",
+     "action": "liftShot",
+     "to": "milanBar",
+     "set": [
+      {
+       "key": "espressoPulled",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanBar",
+     "action": "splitShot",
+     "to": "milanSamples",
+     "set": [
+      {
+       "key": "equalAliquots",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanSamples",
+     "action": "addWater",
+     "to": "milanDiluted",
+     "set": [
+      {
+       "key": "dilutionAdded",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanDiluted",
+     "action": "sameAmount",
+     "to": "milanMenu",
+     "set": [
+      {
+       "key": "dilutionRecorded",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanMenu",
+     "action": "readMenu",
+     "to": "milanMenuRead",
+     "set": [
+      {
+       "key": "cityMenuRead",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanMenuRead",
+     "action": "traceRoute",
+     "to": "seattleArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleArrival",
+     "action": "chooseWork",
+     "to": "seattleOrder",
+     "set": [
+      {
+       "key": "cityUse",
+       "value": "work"
+      },
+      {
+       "key": "cafeStay",
+       "value": "work"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattleOrder",
+     "action": "orderLatte",
+     "to": "seattleReady",
+     "set": [
+      {
+       "key": "cityDrink",
+       "value": "latte"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattleReady",
+     "action": "repeatOrder",
+     "to": "seattleRepeat",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleRepeat",
+     "action": "repeatEspresso",
+     "to": "seattleMismatch",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleMismatch",
+     "action": "correctTicket",
+     "to": "seattleRepeat",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleRepeat",
+     "action": "repeatLatte",
+     "to": "seattleReady",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleReady",
+     "action": "makeOrder",
+     "to": "seattlePickup",
+     "set": [
+      {
+       "key": "cityPrepared",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattlePickup",
+     "action": "carryToDesk",
+     "to": "seattleWork",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleWork",
+     "action": "toLight",
+     "to": "chemArrival",
+     "set": [
+      {
+       "key": "coffee",
+       "value": "city"
+      },
+      {
+       "key": "coffeeObject",
+       "value": "cityCup"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "chemArrival",
+     "action": "compare",
+     "to": "chemOffset",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "chemOffset",
+     "action": "rotateAgain",
+     "to": "chemArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "chemArrival",
+     "action": "compare",
+     "to": "chemIdentical",
+     "set": [],
+     "evidence": "",
+     "align": true
+    },
+    {
+     "node": "chemIdentical",
+     "action": "openMechanism",
+     "to": "signalArrival",
+     "set": [
+      {
+       "key": "structureMatched",
+       "value": "true"
+      }
+     ],
+     "evidence": "matchedStructure"
+    },
+    {
+     "node": "signalArrival",
+     "action": "testCaffeine",
+     "to": "signalCaffeine",
+     "set": [
+      {
+       "key": "signalLigand",
+       "value": "caffeine"
+      },
+      {
+       "key": "observedCaffeine",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "signalCaffeine",
+     "action": "testAdenosine",
+     "to": "signalAdenosine",
+     "set": [
+      {
+       "key": "signalLigand",
+       "value": "adenosine"
+      },
+      {
+       "key": "observedAdenosine",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "signalAdenosine",
+     "action": "cabinet",
+     "to": "cabinetArrival",
+     "set": [
+      {
+       "key": "comparedSignal",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    }
+   ]
+  },
+  {
+   "name": "Commute/espresso",
+   "mode": "personal",
+   "steps": [
+    {
+     "node": "molecule",
+     "action": "touchO",
+     "to": "carbonylStudy",
+     "set": [
+      {
+       "key": "touchedAtom",
+       "value": "O"
+      }
+     ],
+     "evidence": "carbonylObserved"
+    },
+    {
+     "node": "carbonylStudy",
+     "action": "revealBud",
+     "to": "leafReveal",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "leafReveal",
+     "action": "followBasket",
+     "to": "gardenArrival",
+     "set": [
+      {
+       "key": "leafFace",
+       "value": "tip"
+      }
+     ],
+     "evidence": "lu"
+    },
+    {
+     "node": "gardenArrival",
+     "action": "turnShoot",
+     "to": "leafInspect",
+     "set": [
+      {
+       "key": "leafFace",
+       "value": "tip"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "leafInspect",
+     "action": "pinchTip",
+     "to": "shootInHand",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "shootInHand",
+     "action": "placeBud",
+     "to": "harvest",
+     "set": [
+      {
+       "key": "tenderTip",
+       "value": "true"
+      },
+      {
+       "key": "basketThread",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "harvest",
+     "action": "extraPicking",
+     "to": "gatherExtra",
+     "set": [
+      {
+       "key": "extraPick",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "gatherExtra",
+     "action": "crossBridge",
+     "to": "basketWalk",
+     "set": [
+      {
+       "key": "basketThread",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "basketWalk",
+     "action": "deliverBasket",
+     "to": "workshop",
+     "set": [
+      {
+       "key": "deliveredFreshLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "workshop",
+     "action": "chargePan",
+     "to": "roastTurn",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "fresh"
+      },
+      {
+       "key": "heat",
+       "value": "45"
+      },
+      {
+       "key": "panTurns",
+       "value": "0"
+      }
+     ],
+     "evidence": "xuQuote"
+    },
+    {
+     "node": "roastTurn",
+     "action": "lingerPan",
+     "to": "roastScorch",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "brown"
+      },
+      {
+       "key": "heat",
+       "value": "86"
+      },
+      {
+       "key": "panTurns",
+       "value": "0"
+      },
+      {
+       "key": "toss",
+       "value": "0"
+      },
+      {
+       "key": "scorched",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "roastScorch",
+     "action": "removePinch",
+     "to": "roastLift",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "soft"
+      },
+      {
+       "key": "heat",
+       "value": "56"
+      },
+      {
+       "key": "toss",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "roastLift",
+     "action": "transferLeaves",
+     "to": "dryLeaves",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "basket"
+      },
+      {
+       "key": "heat",
+       "value": "28"
+      },
+      {
+       "key": "toss",
+       "value": "0"
+      }
+     ],
+     "evidence": "xu"
+    },
+    {
+     "node": "dryLeaves",
+     "action": "coolLeaves",
+     "to": "jarLeaves",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "cool"
+      },
+      {
+       "key": "heat",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "jarLeaves",
+     "action": "sealJar",
+     "to": "jarWalk",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "jar"
+      },
+      {
+       "key": "roasted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "jarWalk",
+     "action": "deliverJar",
+     "to": "teaDoor",
+     "set": [
+      {
+       "key": "deliveredTeaJar",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "teaDoor",
+     "action": "clearStool",
+     "to": "seatFirst",
+     "set": [
+      {
+       "key": "firstSeat",
+       "value": "porter"
+      },
+      {
+       "key": "stoolClear",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seatFirst",
+     "action": "passBasket",
+     "to": "merchantWater",
+     "set": [
+      {
+       "key": "basketPassedBy",
+       "value": "porter"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "merchantWater",
+     "action": "waterFirst",
+     "to": "addLeaves",
+     "set": [
+      {
+       "key": "level",
+       "value": "0"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "water"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "addLeaves",
+     "action": "coverLeaves",
+     "to": "firstBreath1",
+     "set": [
+      {
+       "key": "level",
+       "value": "1"
+      },
+      {
+       "key": "brewPhase",
+       "value": "covered"
+      },
+      {
+       "key": "breaths",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "firstBreath1",
+     "action": "restLid",
+     "to": "decantTea",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "3"
+      },
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "decantTea",
+     "action": "decant",
+     "to": "returnTea",
+     "set": [
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "1"
+      },
+      {
+       "key": "brewPhase",
+       "value": "decanted"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "returnTea",
+     "action": "returnLiquor",
+     "to": "secondBreath1",
+     "set": [
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "returned"
+      },
+      {
+       "key": "breaths",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "secondBreath1",
+     "action": "restLid",
+     "to": "offerCup",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "3"
+      },
+      {
+       "key": "level",
+       "value": "5"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "offerCup",
+     "action": "liftLid",
+     "to": "openLeaves",
+     "set": [
+      {
+       "key": "liftedLid",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "openLeaves",
+     "action": "takeOpenCup",
+     "to": "afterSip",
+     "set": [
+      {
+       "key": "tastedTea",
+       "value": "true"
+      },
+      {
+       "key": "level",
+       "value": "4"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "served"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "afterSip",
+     "action": "inspectInfusion",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "examinedExtraction",
+       "value": "true"
+      }
+     ],
+     "evidence": "infusion"
+    },
+    {
+     "node": "cupLens",
+     "action": "compareShort",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "teaCompareTime",
+       "value": "short"
+      },
+      {
+       "key": "teaSeenShort",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "cupLens",
+     "action": "compareLong",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "teaCompareTime",
+       "value": "long"
+      },
+      {
+       "key": "teaSeenLong",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "cupLens",
+     "action": "recordTeaCompare",
+     "to": "cupCompared",
+     "set": [
+      {
+       "key": "teaComparisonRecorded",
+       "value": "true"
+      }
+     ],
+     "evidence": "extractionComparison"
+    },
+    {
+     "node": "cupCompared",
+     "action": "lowerLens",
+     "to": "salonArrival",
+     "set": [
+      {
+       "key": "tastedTea",
+       "value": "true"
+      }
+     ],
+     "evidence": "taste"
+    },
+    {
+     "node": "salonArrival",
+     "action": "salonApproach",
+     "to": "salonCup",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "salonCup",
+     "action": "salonLift",
+     "to": "salonHeld",
+     "set": [
+      {
+       "key": "salonCupLifted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonHeld",
+     "action": "salonWalk",
+     "to": "salonCarryWalk",
+     "set": [
+      {
+       "key": "salonCupCarried",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonCarryWalk",
+     "action": "salonReachDesk",
+     "to": "salonDesk",
+     "set": [
+      {
+       "key": "salonAtDesk",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonDesk",
+     "action": "salonSetCup",
+     "to": "salonPaper",
+     "set": [
+      {
+       "key": "salonCupSet",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonPaper",
+     "action": "salonTakePaper",
+     "to": "salonSheetHeld",
+     "set": [
+      {
+       "key": "salonPaperTaken",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonSheetHeld",
+     "action": "salonLayPaper",
+     "to": "salonCompose",
+     "set": [
+      {
+       "key": "salonPaperLaid",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonCompose",
+     "action": "salonSpring",
+     "to": "salonMade",
+     "set": [
+      {
+       "key": "salonSketch",
+       "value": "spring"
+      }
+     ],
+     "evidence": "salonDraft"
+    },
+    {
+     "node": "salonMade",
+     "action": "salonReframe",
+     "to": "salonCompose",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "salonCompose",
+     "action": "salonFriends",
+     "to": "salonMade",
+     "set": [
+      {
+       "key": "salonSketch",
+       "value": "friends"
+      }
+     ],
+     "evidence": "salonDraft"
+    },
+    {
+     "node": "salonMade",
+     "action": "salonCarry",
+     "to": "kyotoArrival",
+     "set": [
+      {
+       "key": "salonKept",
+       "value": "true"
+      },
+      {
+       "key": "tea",
+       "value": "kyoto"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoArrival",
+     "action": "underEaves",
+     "to": "kyotoPrepare",
+     "set": [
+      {
+       "key": "stall",
+       "value": "eaves"
+      },
+      {
+       "key": "firstApproach",
+       "value": "poet"
+      },
+      {
+       "key": "senchaLeaves",
+       "value": "false"
+      },
+      {
+       "key": "senchaSteeped",
+       "value": "false"
+      },
+      {
+       "key": "senchaServings",
+       "value": "0"
+      },
+      {
+       "key": "senchaOnStands",
+       "value": "false"
+      },
+      {
+       "key": "invited",
+       "value": ""
+      },
+      {
+       "key": "nextInvited",
+       "value": "false"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoPrepare",
+     "action": "addSenchaLeaf",
+     "to": "kyotoSteep",
+     "set": [
+      {
+       "key": "senchaLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoSteep",
+     "action": "steepSencha",
+     "to": "kyotoReady",
+     "set": [
+      {
+       "key": "senchaSteeped",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoReady",
+     "action": "divideSencha",
+     "to": "kyotoPoured",
+     "set": [
+      {
+       "key": "senchaServings",
+       "value": "2"
+      }
+     ],
+     "evidence": "senchaDivision"
+    },
+    {
+     "node": "kyotoPoured",
+     "action": "bringSenchaTray",
+     "to": "kyotoGuests",
+     "set": [
+      {
+       "key": "senchaOnStands",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoGuests",
+     "action": "lowStool",
+     "to": "kyotoFirst",
+     "set": [
+      {
+       "key": "invited",
+       "value": "porter"
+      },
+      {
+       "key": "support",
+       "value": "stool"
+      },
+      {
+       "key": "spoutTo",
+       "value": "porter"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoFirst",
+     "action": "passNext",
+     "to": "kyotoSecond",
+     "set": [
+      {
+       "key": "nextInvited",
+       "value": "true"
+      }
+     ],
+     "evidence": "baisao"
+    },
+    {
+     "node": "kyotoSecond",
+     "action": "readTeaBook",
+     "to": "kyotoBook",
+     "set": [
+      {
+       "key": "readSenchaBook",
+       "value": "true"
+      }
+     ],
+     "evidence": "sencha"
+    },
+    {
+     "node": "kyotoBook",
+     "action": "drawGathering",
+     "to": "kyotoVerse",
+     "set": [
+      {
+       "key": "kyotoSketch",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoVerse",
+     "action": "readVerse",
+     "to": "kyotoPack",
+     "set": [
+      {
+       "key": "senchaAppreciation",
+       "value": "verse"
+      }
+     ],
+     "evidence": "senchaAesthetics"
+    },
+    {
+     "node": "kyotoPack",
+     "action": "keepBowl",
+     "to": "londonCoffeeArrival",
+     "set": [
+      {
+       "key": "tea",
+       "value": "kyoto"
+      },
+      {
+       "key": "teaObject",
+       "value": "bowl"
+      },
+      {
+       "key": "kyotoComplete",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonCoffeeArrival",
+     "action": "enterButtons",
+     "to": "londonCoffeePrep",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "londonCoffeePrep",
+     "action": "grindBeans",
+     "to": "londonGround",
+     "set": [
+      {
+       "key": "londonGround",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonGround",
+     "action": "tipGrounds",
+     "to": "londonGroundsInPot",
+     "set": [
+      {
+       "key": "londonGroundsInPot",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonGroundsInPot",
+     "action": "addHotWater",
+     "to": "londonInfusing",
+     "set": [
+      {
+       "key": "londonWet",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonInfusing",
+     "action": "liftFromHeat",
+     "to": "londonBrewed",
+     "set": [
+      {
+       "key": "londonBrewed",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonBrewed",
+     "action": "pourCoffee",
+     "to": "londonPoured",
+     "set": [
+      {
+       "key": "londonPoured",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonPoured",
+     "action": "layCup",
+     "to": "londonPublicSheet",
+     "set": [
+      {
+       "key": "londonCupOnTable",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonPublicSheet",
+     "action": "readAlone",
+     "to": "londonReadAlone",
+     "set": [
+      {
+       "key": "newspaperUse",
+       "value": "solo"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonReadAlone",
+     "action": "returnIssue",
+     "to": "londonDiscussion",
+     "set": [
+      {
+       "key": "publicPaperReturned",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonDiscussion",
+     "action": "replyOwn",
+     "to": "londonBlankReply",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "londonBlankReply",
+     "action": "replyMargin",
+     "to": "londonDraft",
+     "set": [
+      {
+       "key": "londonReplyKind",
+       "value": "margin"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonDraft",
+     "action": "submitReply",
+     "to": "londonSubmitted",
+     "set": [
+      {
+       "key": "londonSubmission",
+       "value": "pending"
+      },
+      {
+       "key": "europeObject",
+       "value": "issueAndSlip"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonSubmitted",
+     "action": "toMilan",
+     "to": "milanArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanArrival",
+     "action": "watchBar",
+     "to": "milanDose",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanDose",
+     "action": "doseGrounds",
+     "to": "milanDosed",
+     "set": [
+      {
+       "key": "espressoDosed",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanDosed",
+     "action": "lockPortafilter",
+     "to": "milanLocked",
+     "set": [
+      {
+       "key": "espressoLocked",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanLocked",
+     "action": "placeCup",
+     "to": "milanCup",
+     "set": [
+      {
+       "key": "espressoCupInPlace",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanCup",
+     "action": "startPump",
+     "to": "milanRunning",
+     "set": [
+      {
+       "key": "espressoStarted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanRunning",
+     "action": "stopPump",
+     "to": "milanStopped",
+     "set": [
+      {
+       "key": "espressoStopped",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanStopped",
+     "action": "liftShot",
+     "to": "milanBar",
+     "set": [
+      {
+       "key": "espressoPulled",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanBar",
+     "action": "splitShot",
+     "to": "milanSamples",
+     "set": [
+      {
+       "key": "equalAliquots",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanSamples",
+     "action": "addWater",
+     "to": "milanDiluted",
+     "set": [
+      {
+       "key": "dilutionAdded",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanDiluted",
+     "action": "lessCaffeine",
+     "to": "milanCheck",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanCheck",
+     "action": "compareAgain",
+     "to": "milanDiluted",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanDiluted",
+     "action": "sameAmount",
+     "to": "milanMenu",
+     "set": [
+      {
+       "key": "dilutionRecorded",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanMenu",
+     "action": "readMenu",
+     "to": "milanMenuRead",
+     "set": [
+      {
+       "key": "cityMenuRead",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanMenuRead",
+     "action": "traceRoute",
+     "to": "seattleArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleArrival",
+     "action": "chooseGo",
+     "to": "seattleOrder",
+     "set": [
+      {
+       "key": "cityUse",
+       "value": "commute"
+      },
+      {
+       "key": "cafeStay",
+       "value": "go"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattleOrder",
+     "action": "orderEspresso",
+     "to": "seattleReady",
+     "set": [
+      {
+       "key": "cityDrink",
+       "value": "espresso"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattleReady",
+     "action": "repeatOrder",
+     "to": "seattleRepeat",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleRepeat",
+     "action": "repeatLatte",
+     "to": "seattleMismatch",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleMismatch",
+     "action": "correctTicket",
+     "to": "seattleRepeat",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleRepeat",
+     "action": "repeatEspresso",
+     "to": "seattleReady",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleReady",
+     "action": "makeOrder",
+     "to": "seattlePickup",
+     "set": [
+      {
+       "key": "cityPrepared",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattlePickup",
+     "action": "carryToDoor",
+     "to": "seattleGo",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleGo",
+     "action": "toLight",
+     "to": "chemArrival",
+     "set": [
+      {
+       "key": "coffee",
+       "value": "city"
+      },
+      {
+       "key": "coffeeObject",
+       "value": "citySleeve"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "chemArrival",
+     "action": "compare",
+     "to": "chemOffset",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "chemOffset",
+     "action": "rotateAgain",
+     "to": "chemArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "chemArrival",
+     "action": "compare",
+     "to": "chemIdentical",
+     "set": [],
+     "evidence": "",
+     "align": true
+    },
+    {
+     "node": "chemIdentical",
+     "action": "openMechanism",
+     "to": "signalArrival",
+     "set": [
+      {
+       "key": "structureMatched",
+       "value": "true"
+      }
+     ],
+     "evidence": "matchedStructure"
+    },
+    {
+     "node": "signalArrival",
+     "action": "testAdenosine",
+     "to": "signalAdenosine",
+     "set": [
+      {
+       "key": "signalLigand",
+       "value": "adenosine"
+      },
+      {
+       "key": "observedAdenosine",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "signalAdenosine",
+     "action": "testCaffeine",
+     "to": "signalCaffeine",
+     "set": [
+      {
+       "key": "signalLigand",
+       "value": "caffeine"
+      },
+      {
+       "key": "observedCaffeine",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "signalCaffeine",
+     "action": "cabinet",
+     "to": "cabinetArrival",
+     "set": [
+      {
+       "key": "comparedSignal",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    }
+   ]
+  },
+  {
+   "name": "Commute/latte",
+   "mode": "classroom",
+   "steps": [
+    {
+     "node": "molecule",
+     "action": "touchN",
+     "to": "nitrogenStudy",
+     "set": [
+      {
+       "key": "touchedAtom",
+       "value": "N"
+      }
+     ],
+     "evidence": "ringNitrogenObserved"
+    },
+    {
+     "node": "nitrogenStudy",
+     "action": "revealBud",
+     "to": "leafReveal",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "leafReveal",
+     "action": "followBasket",
+     "to": "gardenArrival",
+     "set": [
+      {
+       "key": "leafFace",
+       "value": "tip"
+      }
+     ],
+     "evidence": "lu"
+    },
+    {
+     "node": "gardenArrival",
+     "action": "offerMature",
+     "to": "leafCompare",
+     "set": [
+      {
+       "key": "comparedLeaves",
+       "value": "true"
+      },
+      {
+       "key": "leafFace",
+       "value": "old"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "leafCompare",
+     "action": "compareTip",
+     "to": "leafInspect",
+     "set": [
+      {
+       "key": "leafFace",
+       "value": "tip"
+      },
+      {
+       "key": "comparedLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "leafInspect",
+     "action": "pinchTip",
+     "to": "shootInHand",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "shootInHand",
+     "action": "placeBud",
+     "to": "harvest",
+     "set": [
+      {
+       "key": "tenderTip",
+       "value": "true"
+      },
+      {
+       "key": "basketThread",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "harvest",
+     "action": "carryBasket",
+     "to": "basketWalk",
+     "set": [
+      {
+       "key": "basketThread",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "basketWalk",
+     "action": "deliverBasket",
+     "to": "workshop",
+     "set": [
+      {
+       "key": "deliveredFreshLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "workshop",
+     "action": "chargePan",
+     "to": "roastTurn",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "fresh"
+      },
+      {
+       "key": "heat",
+       "value": "45"
+      },
+      {
+       "key": "panTurns",
+       "value": "0"
+      }
+     ],
+     "evidence": "xuQuote"
+    },
+    {
+     "node": "roastTurn",
+     "action": "turnPan",
+     "to": "roastLift",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "soft"
+      },
+      {
+       "key": "heat",
+       "value": "62"
+      },
+      {
+       "key": "toss",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "roastLift",
+     "action": "transferLeaves",
+     "to": "dryLeaves",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "basket"
+      },
+      {
+       "key": "heat",
+       "value": "28"
+      },
+      {
+       "key": "toss",
+       "value": "0"
+      }
+     ],
+     "evidence": "xu"
+    },
+    {
+     "node": "dryLeaves",
+     "action": "coolLeaves",
+     "to": "jarLeaves",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "cool"
+      },
+      {
+       "key": "heat",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "jarLeaves",
+     "action": "sealJar",
+     "to": "jarWalk",
+     "set": [
+      {
+       "key": "roastStage",
+       "value": "jar"
+      },
+      {
+       "key": "roasted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "jarWalk",
+     "action": "deliverJar",
+     "to": "teaDoor",
+     "set": [
+      {
+       "key": "deliveredTeaJar",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "teaDoor",
+     "action": "steadyKettle",
+     "to": "potFirst",
+     "set": [
+      {
+       "key": "firstSeat",
+       "value": "pot"
+      },
+      {
+       "key": "kettleSteady",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "potFirst",
+     "action": "catchLid",
+     "to": "merchantWater",
+     "set": [
+      {
+       "key": "lidPassedBy",
+       "value": "guest"
+      },
+      {
+       "key": "stoolClear",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "merchantWater",
+     "action": "waterFirst",
+     "to": "addLeaves",
+     "set": [
+      {
+       "key": "level",
+       "value": "0"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "water"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "addLeaves",
+     "action": "coverLeaves",
+     "to": "firstBreath1",
+     "set": [
+      {
+       "key": "level",
+       "value": "1"
+      },
+      {
+       "key": "brewPhase",
+       "value": "covered"
+      },
+      {
+       "key": "breaths",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "firstBreath1",
+     "action": "breathe",
+     "to": "firstBreath2",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "1"
+      },
+      {
+       "key": "level",
+       "value": "1"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "firstBreath2",
+     "action": "restLid",
+     "to": "decantTea",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "3"
+      },
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "decantTea",
+     "action": "decant",
+     "to": "returnTea",
+     "set": [
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "1"
+      },
+      {
+       "key": "brewPhase",
+       "value": "decanted"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "returnTea",
+     "action": "returnLiquor",
+     "to": "secondBreath1",
+     "set": [
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "returned"
+      },
+      {
+       "key": "breaths",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "secondBreath1",
+     "action": "breathe",
+     "to": "secondBreath2",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "1"
+      },
+      {
+       "key": "level",
+       "value": "3"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "secondBreath2",
+     "action": "restLid",
+     "to": "offerCup",
+     "set": [
+      {
+       "key": "breaths",
+       "value": "3"
+      },
+      {
+       "key": "level",
+       "value": "5"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "offerCup",
+     "action": "sipTea",
+     "to": "afterSip",
+     "set": [
+      {
+       "key": "tastedTea",
+       "value": "true"
+      },
+      {
+       "key": "level",
+       "value": "4"
+      },
+      {
+       "key": "pour",
+       "value": "0"
+      },
+      {
+       "key": "brewPhase",
+       "value": "served"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "afterSip",
+     "action": "inspectInfusion",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "examinedExtraction",
+       "value": "true"
+      }
+     ],
+     "evidence": "infusion"
+    },
+    {
+     "node": "cupLens",
+     "action": "compareShort",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "teaCompareTime",
+       "value": "short"
+      },
+      {
+       "key": "teaSeenShort",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "cupLens",
+     "action": "compareLong",
+     "to": "cupLens",
+     "set": [
+      {
+       "key": "teaCompareTime",
+       "value": "long"
+      },
+      {
+       "key": "teaSeenLong",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "cupLens",
+     "action": "recordTeaCompare",
+     "to": "cupCompared",
+     "set": [
+      {
+       "key": "teaComparisonRecorded",
+       "value": "true"
+      }
+     ],
+     "evidence": "extractionComparison"
+    },
+    {
+     "node": "cupCompared",
+     "action": "lowerLens",
+     "to": "salonArrival",
+     "set": [
+      {
+       "key": "tastedTea",
+       "value": "true"
+      }
+     ],
+     "evidence": "taste"
+    },
+    {
+     "node": "salonArrival",
+     "action": "salonApproach",
+     "to": "salonCup",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "salonCup",
+     "action": "salonLift",
+     "to": "salonHeld",
+     "set": [
+      {
+       "key": "salonCupLifted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonHeld",
+     "action": "salonWalk",
+     "to": "salonCarryWalk",
+     "set": [
+      {
+       "key": "salonCupCarried",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonCarryWalk",
+     "action": "salonReachDesk",
+     "to": "salonDesk",
+     "set": [
+      {
+       "key": "salonAtDesk",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonDesk",
+     "action": "salonSetCup",
+     "to": "salonPaper",
+     "set": [
+      {
+       "key": "salonCupSet",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonPaper",
+     "action": "salonTakePaper",
+     "to": "salonSheetHeld",
+     "set": [
+      {
+       "key": "salonPaperTaken",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonSheetHeld",
+     "action": "salonLayPaper",
+     "to": "salonCompose",
+     "set": [
+      {
+       "key": "salonPaperLaid",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "salonCompose",
+     "action": "salonFriends",
+     "to": "salonMade",
+     "set": [
+      {
+       "key": "salonSketch",
+       "value": "friends"
+      }
+     ],
+     "evidence": "salonDraft"
+    },
+    {
+     "node": "salonMade",
+     "action": "salonCarry",
+     "to": "kyotoArrival",
+     "set": [
+      {
+       "key": "salonKept",
+       "value": "true"
+      },
+      {
+       "key": "tea",
+       "value": "kyoto"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoArrival",
+     "action": "besideRoad",
+     "to": "kyotoPrepare",
+     "set": [
+      {
+       "key": "stall",
+       "value": "road"
+      },
+      {
+       "key": "firstApproach",
+       "value": "porter"
+      },
+      {
+       "key": "senchaLeaves",
+       "value": "false"
+      },
+      {
+       "key": "senchaSteeped",
+       "value": "false"
+      },
+      {
+       "key": "senchaServings",
+       "value": "0"
+      },
+      {
+       "key": "senchaOnStands",
+       "value": "false"
+      },
+      {
+       "key": "invited",
+       "value": ""
+      },
+      {
+       "key": "nextInvited",
+       "value": "false"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoPrepare",
+     "action": "addSenchaLeaf",
+     "to": "kyotoSteep",
+     "set": [
+      {
+       "key": "senchaLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoSteep",
+     "action": "steepSencha",
+     "to": "kyotoReady",
+     "set": [
+      {
+       "key": "senchaSteeped",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoReady",
+     "action": "divideSencha",
+     "to": "kyotoPoured",
+     "set": [
+      {
+       "key": "senchaServings",
+       "value": "2"
+      }
+     ],
+     "evidence": "senchaDivision"
+    },
+    {
+     "node": "kyotoPoured",
+     "action": "bringSenchaTray",
+     "to": "kyotoGuests",
+     "set": [
+      {
+       "key": "senchaOnStands",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoGuests",
+     "action": "poetBowl",
+     "to": "kyotoFirst",
+     "set": [
+      {
+       "key": "invited",
+       "value": "poet"
+      },
+      {
+       "key": "support",
+       "value": "stone"
+      },
+      {
+       "key": "spoutTo",
+       "value": "poet"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoFirst",
+     "action": "passNext",
+     "to": "kyotoSecond",
+     "set": [
+      {
+       "key": "nextInvited",
+       "value": "true"
+      }
+     ],
+     "evidence": "baisao"
+    },
+    {
+     "node": "kyotoSecond",
+     "action": "sketchSeats",
+     "to": "kyotoVerse",
+     "set": [
+      {
+       "key": "kyotoSketch",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoVerse",
+     "action": "inspectFoot",
+     "to": "kyotoPack",
+     "set": [
+      {
+       "key": "senchaAppreciation",
+       "value": "ware"
+      }
+     ],
+     "evidence": "senchaAesthetics"
+    },
+    {
+     "node": "kyotoPack",
+     "action": "keepBowl",
+     "to": "londonCoffeeArrival",
+     "set": [
+      {
+       "key": "tea",
+       "value": "kyoto"
+      },
+      {
+       "key": "teaObject",
+       "value": "bowl"
+      },
+      {
+       "key": "kyotoComplete",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonCoffeeArrival",
+     "action": "enterButtons",
+     "to": "londonCoffeePrep",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "londonCoffeePrep",
+     "action": "grindBeans",
+     "to": "londonGround",
+     "set": [
+      {
+       "key": "londonGround",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonGround",
+     "action": "tipGrounds",
+     "to": "londonGroundsInPot",
+     "set": [
+      {
+       "key": "londonGroundsInPot",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonGroundsInPot",
+     "action": "addHotWater",
+     "to": "londonInfusing",
+     "set": [
+      {
+       "key": "londonWet",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonInfusing",
+     "action": "liftFromHeat",
+     "to": "londonBrewed",
+     "set": [
+      {
+       "key": "londonBrewed",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonBrewed",
+     "action": "pourCoffee",
+     "to": "londonPoured",
+     "set": [
+      {
+       "key": "londonPoured",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonPoured",
+     "action": "layCup",
+     "to": "londonPublicSheet",
+     "set": [
+      {
+       "key": "londonCupOnTable",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonPublicSheet",
+     "action": "shareSheet",
+     "to": "londonReadShared",
+     "set": [
+      {
+       "key": "newspaperUse",
+       "value": "shared"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonReadShared",
+     "action": "hearReader",
+     "to": "londonDiscussion",
+     "set": [
+      {
+       "key": "londonDiscussed",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonDiscussion",
+     "action": "replyOwn",
+     "to": "londonDraft",
+     "set": [
+      {
+       "key": "londonReplyKind",
+       "value": "own"
+      }
+     ],
+     "evidence": "",
+     "draft": "  留给下一位读者 | A reply from this visit.  "
+    },
+    {
+     "node": "londonDraft",
+     "action": "submitReply",
+     "to": "londonSubmitted",
+     "set": [
+      {
+       "key": "londonSubmission",
+       "value": "pending"
+      },
+      {
+       "key": "europeObject",
+       "value": "issueAndSlip"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "londonSubmitted",
+     "action": "toMilan",
+     "to": "milanArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanArrival",
+     "action": "watchBar",
+     "to": "milanDose",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "milanDose",
+     "action": "doseGrounds",
+     "to": "milanDosed",
+     "set": [
+      {
+       "key": "espressoDosed",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanDosed",
+     "action": "lockPortafilter",
+     "to": "milanLocked",
+     "set": [
+      {
+       "key": "espressoLocked",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanLocked",
+     "action": "placeCup",
+     "to": "milanCup",
+     "set": [
+      {
+       "key": "espressoCupInPlace",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanCup",
+     "action": "startPump",
+     "to": "milanRunning",
+     "set": [
+      {
+       "key": "espressoStarted",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanRunning",
+     "action": "stopPump",
+     "to": "milanStopped",
+     "set": [
+      {
+       "key": "espressoStopped",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanStopped",
+     "action": "liftShot",
+     "to": "milanBar",
+     "set": [
+      {
+       "key": "espressoPulled",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanBar",
+     "action": "splitShot",
+     "to": "milanSamples",
+     "set": [
+      {
+       "key": "equalAliquots",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanSamples",
+     "action": "addWater",
+     "to": "milanDiluted",
+     "set": [
+      {
+       "key": "dilutionAdded",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanDiluted",
+     "action": "sameAmount",
+     "to": "milanMenu",
+     "set": [
+      {
+       "key": "dilutionRecorded",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanMenu",
+     "action": "readMenu",
+     "to": "milanMenuRead",
+     "set": [
+      {
+       "key": "cityMenuRead",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "milanMenuRead",
+     "action": "traceRoute",
+     "to": "seattleArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleArrival",
+     "action": "chooseGo",
+     "to": "seattleOrder",
+     "set": [
+      {
+       "key": "cityUse",
+       "value": "commute"
+      },
+      {
+       "key": "cafeStay",
+       "value": "go"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattleOrder",
+     "action": "orderLatte",
+     "to": "seattleReady",
+     "set": [
+      {
+       "key": "cityDrink",
+       "value": "latte"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattleReady",
+     "action": "repeatOrder",
+     "to": "seattleRepeat",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleRepeat",
+     "action": "repeatEspresso",
+     "to": "seattleMismatch",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleMismatch",
+     "action": "correctTicket",
+     "to": "seattleRepeat",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleRepeat",
+     "action": "repeatLatte",
+     "to": "seattleReady",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleReady",
+     "action": "makeOrder",
+     "to": "seattlePickup",
+     "set": [
+      {
+       "key": "cityPrepared",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "seattlePickup",
+     "action": "carryToDoor",
+     "to": "seattleGo",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "seattleGo",
+     "action": "toLight",
+     "to": "chemArrival",
+     "set": [
+      {
+       "key": "coffee",
+       "value": "city"
+      },
+      {
+       "key": "coffeeObject",
+       "value": "citySleeve"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "chemArrival",
+     "action": "compare",
+     "to": "chemOffset",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "chemOffset",
+     "action": "rotateAgain",
+     "to": "chemArrival",
+     "set": [],
+     "evidence": ""
+    },
+    {
+     "node": "chemArrival",
+     "action": "compare",
+     "to": "chemIdentical",
+     "set": [],
+     "evidence": "",
+     "align": true
+    },
+    {
+     "node": "chemIdentical",
+     "action": "openMechanism",
+     "to": "signalArrival",
+     "set": [
+      {
+       "key": "structureMatched",
+       "value": "true"
+      }
+     ],
+     "evidence": "matchedStructure"
+    },
+    {
+     "node": "signalArrival",
+     "action": "testCaffeine",
+     "to": "signalCaffeine",
+     "set": [
+      {
+       "key": "signalLigand",
+       "value": "caffeine"
+      },
+      {
+       "key": "observedCaffeine",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "signalCaffeine",
+     "action": "testAdenosine",
+     "to": "signalAdenosine",
+     "set": [
+      {
+       "key": "signalLigand",
+       "value": "adenosine"
+      },
+      {
+       "key": "observedAdenosine",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "signalAdenosine",
+     "action": "cabinet",
+     "to": "cabinetArrival",
+     "set": [
+      {
+       "key": "comparedSignal",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    }
+   ]
+  },
+  {
+   "name": "Kyoto checkpoint",
+   "mode": "kyoto",
+   "steps": [
+    {
+     "node": "kyotoArrival",
+     "action": "underEaves",
+     "to": "kyotoPrepare",
+     "set": [
+      {
+       "key": "stall",
+       "value": "eaves"
+      },
+      {
+       "key": "firstApproach",
+       "value": "poet"
+      },
+      {
+       "key": "senchaLeaves",
+       "value": "false"
+      },
+      {
+       "key": "senchaSteeped",
+       "value": "false"
+      },
+      {
+       "key": "senchaServings",
+       "value": "0"
+      },
+      {
+       "key": "senchaOnStands",
+       "value": "false"
+      },
+      {
+       "key": "invited",
+       "value": ""
+      },
+      {
+       "key": "nextInvited",
+       "value": "false"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoPrepare",
+     "action": "addSenchaLeaf",
+     "to": "kyotoSteep",
+     "set": [
+      {
+       "key": "senchaLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoSteep",
+     "action": "steepSencha",
+     "to": "kyotoReady",
+     "set": [
+      {
+       "key": "senchaSteeped",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoReady",
+     "action": "divideSencha",
+     "to": "kyotoPoured",
+     "set": [
+      {
+       "key": "senchaServings",
+       "value": "2"
+      }
+     ],
+     "evidence": "senchaDivision"
+    },
+    {
+     "node": "kyotoPoured",
+     "action": "bringSenchaTray",
+     "to": "kyotoGuests",
+     "set": [
+      {
+       "key": "senchaOnStands",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoGuests",
+     "action": "braceLoad",
+     "to": "kyotoFirst",
+     "set": [
+      {
+       "key": "invited",
+       "value": "porter"
+      },
+      {
+       "key": "support",
+       "value": "hands"
+      },
+      {
+       "key": "spoutTo",
+       "value": "porter"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoFirst",
+     "action": "passNext",
+     "to": "kyotoSecond",
+     "set": [
+      {
+       "key": "nextInvited",
+       "value": "true"
+      }
+     ],
+     "evidence": "baisao"
+    },
+    {
+     "node": "kyotoSecond",
+     "action": "readTeaBook",
+     "to": "kyotoBook",
+     "set": [
+      {
+       "key": "readSenchaBook",
+       "value": "true"
+      }
+     ],
+     "evidence": "sencha"
+    },
+    {
+     "node": "kyotoBook",
+     "action": "drawGathering",
+     "to": "kyotoVerse",
+     "set": [
+      {
+       "key": "kyotoSketch",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoVerse",
+     "action": "readVerse",
+     "to": "kyotoPack",
+     "set": [
+      {
+       "key": "senchaAppreciation",
+       "value": "verse"
+      }
+     ],
+     "evidence": "senchaAesthetics"
+    },
+    {
+     "node": "kyotoPack",
+     "action": "keepBowl",
+     "to": "kyotoRevisitEnd",
+     "set": [
+      {
+       "key": "tea",
+       "value": "kyoto"
+      },
+      {
+       "key": "teaObject",
+       "value": "bowl"
+      },
+      {
+       "key": "kyotoComplete",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoRevisitEnd",
+     "action": "revisitStall",
+     "to": "kyotoArrival",
+     "set": [
+      {
+       "key": "kyotoRevisit",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoArrival",
+     "action": "besideRoad",
+     "to": "kyotoPrepare",
+     "set": [
+      {
+       "key": "stall",
+       "value": "road"
+      },
+      {
+       "key": "firstApproach",
+       "value": "porter"
+      },
+      {
+       "key": "senchaLeaves",
+       "value": "false"
+      },
+      {
+       "key": "senchaSteeped",
+       "value": "false"
+      },
+      {
+       "key": "senchaServings",
+       "value": "0"
+      },
+      {
+       "key": "senchaOnStands",
+       "value": "false"
+      },
+      {
+       "key": "invited",
+       "value": ""
+      },
+      {
+       "key": "nextInvited",
+       "value": "false"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoPrepare",
+     "action": "addSenchaLeaf",
+     "to": "kyotoSteep",
+     "set": [
+      {
+       "key": "senchaLeaves",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoSteep",
+     "action": "steepSencha",
+     "to": "kyotoReady",
+     "set": [
+      {
+       "key": "senchaSteeped",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoReady",
+     "action": "divideSencha",
+     "to": "kyotoPoured",
+     "set": [
+      {
+       "key": "senchaServings",
+       "value": "2"
+      }
+     ],
+     "evidence": "senchaDivision"
+    },
+    {
+     "node": "kyotoPoured",
+     "action": "bringSenchaTray",
+     "to": "kyotoGuests",
+     "set": [
+      {
+       "key": "senchaOnStands",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoGuests",
+     "action": "poetBowl",
+     "to": "kyotoFirst",
+     "set": [
+      {
+       "key": "invited",
+       "value": "poet"
+      },
+      {
+       "key": "support",
+       "value": "stone"
+      },
+      {
+       "key": "spoutTo",
+       "value": "poet"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoFirst",
+     "action": "passNext",
+     "to": "kyotoSecond",
+     "set": [
+      {
+       "key": "nextInvited",
+       "value": "true"
+      }
+     ],
+     "evidence": "baisao"
+    },
+    {
+     "node": "kyotoSecond",
+     "action": "sketchSeats",
+     "to": "kyotoVerse",
+     "set": [
+      {
+       "key": "kyotoSketch",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoVerse",
+     "action": "inspectFoot",
+     "to": "kyotoPack",
+     "set": [
+      {
+       "key": "senchaAppreciation",
+       "value": "ware"
+      }
+     ],
+     "evidence": "senchaAesthetics"
+    },
+    {
+     "node": "kyotoPack",
+     "action": "keepBowl",
+     "to": "kyotoRevisitEnd",
+     "set": [
+      {
+       "key": "tea",
+       "value": "kyoto"
+      },
+      {
+       "key": "teaObject",
+       "value": "bowl"
+      },
+      {
+       "key": "kyotoComplete",
+       "value": "true"
+      }
+     ],
+     "evidence": ""
+    },
+    {
+     "node": "kyotoRevisitEnd",
+     "action": "viewBowl",
+     "to": "cabinetArrival",
+     "set": [],
+     "evidence": ""
+    }
+   ]
+  }
+ ]
+}

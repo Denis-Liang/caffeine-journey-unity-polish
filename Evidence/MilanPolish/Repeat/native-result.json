@@ -1,0 +1,37 @@
+{
+    "status": "pass",
+    "error": "",
+    "unity": "6000.3.30f1",
+    "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "source": "Natural milanDosed save, Milan bar sequence",
+    "activeVisit": "milan",
+    "lastStep": "milanStopped/liftShot",
+    "input": "Unity Input System virtual keyboard and spatial mouse raycasts, with UI Toolkit submit events and editable TextField. No OS foreground takeover.",
+    "scope": "Release Player, normal-time gameplay from a frozen-source route plan. Behavioural acceptance only.",
+    "completedSteps": 6,
+    "completeVisits": 1,
+    "bilingualReads": 1,
+    "saveReloads": 0,
+    "pointerActions": 5,
+    "heldResumes": 0,
+    "pourPauses": 0,
+    "visited": [
+        "milanBar",
+        "milanCup",
+        "milanDosed",
+        "milanLocked",
+        "milanRunning",
+        "milanStopped"
+    ],
+    "actions": [
+        "milanCup/startPump",
+        "milanDosed/lockPortafilter",
+        "milanLocked/placeCup",
+        "milanRunning/stopPump",
+        "milanStopped/liftShot"
+    ],
+    "recordTabs": [],
+    "checkedCases": [
+        "milan"
+    ]
+}

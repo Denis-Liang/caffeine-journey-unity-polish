@@ -1,0 +1,6 @@
+frame	visit	node	action	reached
+360	milan	milanDosed	lockPortafilter	milanLocked
+502	milan	milanLocked	placeCup	milanCup
+613	milan	milanCup	startPump	milanRunning
+721	milan	milanRunning	stopPump	milanStopped
+800	milan	milanStopped	liftShot	milanBar

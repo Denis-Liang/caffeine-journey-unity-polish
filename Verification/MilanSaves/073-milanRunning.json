@@ -1,0 +1,443 @@
+{
+    "version": 1,
+    "viewNode": "milanRunning",
+    "lookYaw": 0.0,
+    "lookPitch": 0.0,
+    "lookZoom": 1.0,
+    "lookBearing": 0.0,
+    "viewPointer": true,
+    "hasViewBearing": false,
+    "mode": "personal",
+    "node": "milanRunning",
+    "holding": "",
+    "pendingRecord": "",
+    "preparedJson": "",
+    "chinese": true,
+    "marks": [
+        {
+            "key": "touchedAtom",
+            "value": "O"
+        },
+        {
+            "key": "leafFace",
+            "value": "tip"
+        },
+        {
+            "key": "comparedLeaves",
+            "value": "true"
+        },
+        {
+            "key": "tenderTip",
+            "value": "true"
+        },
+        {
+            "key": "basketThread",
+            "value": "true"
+        },
+        {
+            "key": "extraPick",
+            "value": "true"
+        },
+        {
+            "key": "deliveredFreshLeaves",
+            "value": "true"
+        },
+        {
+            "key": "roastStage",
+            "value": "jar"
+        },
+        {
+            "key": "heat",
+            "value": "0"
+        },
+        {
+            "key": "panTurns",
+            "value": "2"
+        },
+        {
+            "key": "toss",
+            "value": "0"
+        },
+        {
+            "key": "scorched",
+            "value": "true"
+        },
+        {
+            "key": "panLifted",
+            "value": "false"
+        },
+        {
+            "key": "panPinchTaken",
+            "value": "false"
+        },
+        {
+            "key": "roasted",
+            "value": "true"
+        },
+        {
+            "key": "deliveredTeaJar",
+            "value": "true"
+        },
+        {
+            "key": "firstSeat",
+            "value": "porter"
+        },
+        {
+            "key": "stoolClear",
+            "value": "true"
+        },
+        {
+            "key": "basketPassedBy",
+            "value": "porter"
+        },
+        {
+            "key": "level",
+            "value": "4"
+        },
+        {
+            "key": "pour",
+            "value": "0"
+        },
+        {
+            "key": "brewPhase",
+            "value": "served"
+        },
+        {
+            "key": "breaths",
+            "value": "3"
+        },
+        {
+            "key": "liftedLid",
+            "value": "true"
+        },
+        {
+            "key": "tastedTea",
+            "value": "true"
+        },
+        {
+            "key": "examinedExtraction",
+            "value": "true"
+        },
+        {
+            "key": "teaCompareTime",
+            "value": "long"
+        },
+        {
+            "key": "teaSeenShort",
+            "value": "true"
+        },
+        {
+            "key": "teaSeenLong",
+            "value": "true"
+        },
+        {
+            "key": "teaComparisonRecorded",
+            "value": "true"
+        },
+        {
+            "key": "salonCupLifted",
+            "value": "true"
+        },
+        {
+            "key": "salonCupCarried",
+            "value": "true"
+        },
+        {
+            "key": "salonAtDesk",
+            "value": "true"
+        },
+        {
+            "key": "salonCupSet",
+            "value": "true"
+        },
+        {
+            "key": "salonPaperTaken",
+            "value": "true"
+        },
+        {
+            "key": "salonPaperLaid",
+            "value": "true"
+        },
+        {
+            "key": "salonSketch",
+            "value": "friends"
+        },
+        {
+            "key": "salonKept",
+            "value": "true"
+        },
+        {
+            "key": "tea",
+            "value": "kyoto"
+        },
+        {
+            "key": "stall",
+            "value": "eaves"
+        },
+        {
+            "key": "firstApproach",
+            "value": "poet"
+        },
+        {
+            "key": "senchaLeaves",
+            "value": "true"
+        },
+        {
+            "key": "senchaSteeped",
+            "value": "true"
+        },
+        {
+            "key": "senchaServings",
+            "value": "2"
+        },
+        {
+            "key": "senchaOnStands",
+            "value": "true"
+        },
+        {
+            "key": "invited",
+            "value": "poet"
+        },
+        {
+            "key": "nextInvited",
+            "value": "true"
+        },
+        {
+            "key": "support",
+            "value": "stone"
+        },
+        {
+            "key": "spoutTo",
+            "value": "poet"
+        },
+        {
+            "key": "readSenchaBook",
+            "value": "true"
+        },
+        {
+            "key": "kyotoSketch",
+            "value": "true"
+        },
+        {
+            "key": "senchaAppreciation",
+            "value": "verse"
+        },
+        {
+            "key": "teaObject",
+            "value": "bowl"
+        },
+        {
+            "key": "kyotoComplete",
+            "value": "true"
+        },
+        {
+            "key": "londonGround",
+            "value": "true"
+        },
+        {
+            "key": "londonGroundsInPot",
+            "value": "true"
+        },
+        {
+            "key": "londonWet",
+            "value": "true"
+        },
+        {
+            "key": "londonBrewed",
+            "value": "true"
+        },
+        {
+            "key": "londonPoured",
+            "value": "true"
+        },
+        {
+            "key": "londonCupOnTable",
+            "value": "true"
+        },
+        {
+            "key": "newspaperUse",
+            "value": "solo"
+        },
+        {
+            "key": "publicPaperReturned",
+            "value": "true"
+        },
+        {
+            "key": "londonReplyKind",
+            "value": "pass"
+        },
+        {
+            "key": "londonSubmission",
+            "value": "pending"
+        },
+        {
+            "key": "europeObject",
+            "value": "issueAndSlip"
+        },
+        {
+            "key": "espressoDosed",
+            "value": "true"
+        },
+        {
+            "key": "espressoLocked",
+            "value": "true"
+        },
+        {
+            "key": "espressoCupInPlace",
+            "value": "true"
+        },
+        {
+            "key": "espressoStarted",
+            "value": "true"
+        }
+    ],
+    "seen": [
+        "molecule",
+        "carbonylStudy",
+        "leafReveal",
+        "gardenArrival",
+        "leafCompare",
+        "leafInspect",
+        "shootInHand",
+        "harvest",
+        "gatherExtra",
+        "basketWalk",
+        "workshop",
+        "roastTurn",
+        "roastScorch",
+        "roastLift",
+        "dryLeaves",
+        "jarLeaves",
+        "jarWalk",
+        "teaDoor",
+        "seatFirst",
+        "merchantWater",
+        "addLeaves",
+        "firstBreath1",
+        "firstBreath2",
+        "decantTea",
+        "returnTea",
+        "secondBreath1",
+        "secondBreath2",
+        "offerCup",
+        "openLeaves",
+        "afterSip",
+        "cupLens",
+        "cupCompared",
+        "salonArrival",
+        "salonCup",
+        "salonHeld",
+        "salonCarryWalk",
+        "salonDesk",
+        "salonPaper",
+        "salonSheetHeld",
+        "salonCompose",
+        "salonMade",
+        "kyotoArrival",
+        "kyotoPrepare",
+        "kyotoSteep",
+        "kyotoReady",
+        "kyotoPoured",
+        "kyotoGuests",
+        "kyotoFirst",
+        "kyotoSecond",
+        "kyotoBook",
+        "kyotoVerse",
+        "kyotoPack",
+        "londonCoffeeArrival",
+        "londonCoffeePrep",
+        "londonGround",
+        "londonGroundsInPot",
+        "londonInfusing",
+        "londonBrewed",
+        "londonPoured",
+        "londonPublicSheet",
+        "londonReadAlone",
+        "londonDiscussion",
+        "londonDraft",
+        "londonSubmitted",
+        "milanArrival",
+        "milanDose",
+        "milanDosed",
+        "milanLocked",
+        "milanCup",
+        "milanRunning"
+    ],
+    "evidence": [
+        "carbonylObserved",
+        "lu",
+        "xuQuote",
+        "xu",
+        "infusion",
+        "extractionComparison",
+        "taste",
+        "salonDraft",
+        "senchaDivision",
+        "baisao",
+        "sencha",
+        "senchaAesthetics"
+    ],
+    "records": [
+        "brew",
+        "salon",
+        "kyoto",
+        "londonCoffee"
+    ],
+    "readRecords": [
+        "brew",
+        "salon",
+        "kyoto",
+        "londonCoffee"
+    ],
+    "walk": [
+        {
+            "id": "gardenArrival",
+            "x": -0.8799999952316284,
+            "z": -3.490000009536743,
+            "yaw": 0.0,
+            "reached": 0
+        },
+        {
+            "id": "basketWalk",
+            "x": -2.390000104904175,
+            "z": -3.049999952316284,
+            "yaw": 0.0,
+            "reached": 0
+        },
+        {
+            "id": "jarWalk",
+            "x": -2.390000104904175,
+            "z": -3.049999952316284,
+            "yaw": 0.0,
+            "reached": 0
+        },
+        {
+            "id": "teaDoor",
+            "x": -0.8799999952316284,
+            "z": -3.490000009536743,
+            "yaw": 0.0,
+            "reached": 0
+        },
+        {
+            "id": "salonArrival",
+            "x": -0.8799999952316284,
+            "z": -3.490000009536743,
+            "yaw": 0.0,
+            "reached": 0
+        },
+        {
+            "id": "salonCarryWalk",
+            "x": -1.1399999856948853,
+            "z": -3.049999952316284,
+            "yaw": 1.3887152671813965,
+            "reached": 0
+        },
+        {
+            "id": "kyotoArrival",
+            "x": -0.6299999952316284,
+            "z": -2.240000009536743,
+            "yaw": 0.0,
+            "reached": 0
+        }
+    ]
+}

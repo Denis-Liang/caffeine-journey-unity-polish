@@ -48,18 +48,26 @@ namespace CaffeineJourney.Remake.Validation
             if(!journey||journey.Graph==null)yield break;
             if(!benchmarkOnly){
             screen=new RenderTexture(Screen.width,Screen.height,0,RenderTextureFormat.ARGB32);
-            frame=new RenderTexture(1280,720,0,RenderTextureFormat.ARGB32);
-            cpu=new Texture2D(1280,720,TextureFormat.RGB24,false);
+            int w=chapter=="milan"?1920:1280,h=chapter=="milan"?1080:720;
+            frame=new RenderTexture(w,h,0,RenderTextureFormat.ARGB32);
+            cpu=new Texture2D(w,h,TextureFormat.RGB24,false);
             screen.Create();frame.Create();
             index=new StreamWriter(Path.Combine(directory,"frames.tsv"));index.WriteLine("file\telapsed\tnode");
             }
-            bool followReplay=chapter=="highlights";
+            bool followReplay=chapter=="highlights"||chapter=="milan";
             if(!followReplay)keys=InputSystem.AddDevice<Keyboard>("LocalFilmKeyboard");
             startTime=Time.realtimeSinceStartupAsDouble;
             var listener=FindFirstObjectByType<AudioListener>();
             if(listener&&!benchmarkOnly){sound=listener.gameObject.AddComponent<FilmAudio>();sound.Begin();}
             if(!benchmarkOnly){recording=true;StartCoroutine(Observe());}
-            if(followReplay)
+            if(chapter=="milan")
+            {
+                // The route replay drives the bar; stop once the shot is carried to the counter.
+                double deadline=startTime+120;
+                while(!(journey.CurrentNodeId=="milanBar" && !journey.InSequence) && Time.realtimeSinceStartupAsDouble<deadline)yield return null;
+                yield return new WaitForSecondsRealtime(2.4f);
+            }
+            else if(followReplay)
             {
                 double deadline=startTime+900;
                 while(journey.CurrentNodeId!="cabinetArrival" && Time.realtimeSinceStartupAsDouble<deadline)yield return null;
@@ -72,7 +80,7 @@ namespace CaffeineJourney.Remake.Validation
             yield return null;index?.Flush();
             if(sound)sound.Finish(Path.Combine(directory,"player-mix.wav"));
             File.WriteAllText(Path.Combine(directory,"result.txt"),"node="+(journey.CurrentNodeId??"cover")+"\nframes="+count+"\nseconds="+(Time.realtimeSinceStartupAsDouble-startTime).ToString("F3",CultureInfo.InvariantCulture));
-            if(followReplay)Destroy(gameObject);
+            if(chapter=="highlights")Destroy(gameObject);
             else Application.Quit();
         }
         IEnumerator Observe()
@@ -82,7 +90,7 @@ namespace CaffeineJourney.Remake.Validation
             {
                 yield return endOfFrame;
                 double elapsed=Time.realtimeSinceStartupAsDouble-startTime;
-                int nominal=(int)(elapsed*24);
+                int nominal=(int)(elapsed*(chapter=="milan"?30:24));
                 if(nominal<=lastIndex)continue;
                 lastIndex=nominal;
                 var old=RenderTexture.active;
